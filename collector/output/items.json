@@ -1,67 +1,227 @@
 [
   {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Chevrolet faz recall por risco de incêndio no Captiva; possível falha está nas baterias",
+    "d": "Chevrolet Captiva EV Divulgação / GM A General Motors anunciou um recall do Chevrolet Captiva EV no Brasil após identificar um possível defeito nos módulos da bateria de alta voltagem. A convocação envolve os modelos…",
+    "link": "https://g1.globo.com/carros/noticia/2026/11/30/chevrolet-recall-captiva.ghtml",
+    "time": "2026-11-30T12:27:06.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "CNN Brasil",
+    "h": "Dólar cai em início de semana marcada por divulgação do PIB e dados nos EUA",
+    "d": "Mercado financeiro aguarda divulgação da atividade econômica brasileira no terceiro trimestre, que deve ser apresentado IBGE na terça-feira; Estados Unidos divulga relatório de empregos de novembro pelos próximos dias",
+    "link": "https://www.cnnbrasil.com.br/economia/money/mercado/dolar-cai-em-inicio-de-semana-marcada-por-divulgacao-do-pib-e-dados-nos-eua/",
+    "time": "2026-11-30T12:23:45.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Produção agroindustrial tem maior retração desde 2002, aponta FGV",
+    "d": "Produção da agroindústria brasileira caiu 6,6% em setembro, na comparação com o mesmo mês do ano anterior, segundo dados do PIMAgro, elaborado pelo FGV Agro",
+    "link": "https://www.cnnbrasil.com.br/agro/producao-agroindustrial-tem-maior-retracao-desde-2002-aponta-fgv/",
+    "time": "2026-11-30T12:22:48.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Congresso decreta luto de três dias e autoridades lamentam morte de Eunício",
+    "d": "Ex-presidente do Senado e atual deputado federal faleceu no domingo (29); velório será no Salão Negro do Congresso Nacional na terça-feira (1°)",
+    "link": "https://www.cnnbrasil.com.br/politica/congresso-decreta-luto-de-tres-dias-e-autoridades-lamentam-morte-de-eunicio/",
+    "time": "2026-11-30T12:20:53.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Adolescente esfaqueia estudante e próprio pai em frente a escola em SP",
+    "d": "Agressão ocorreu em Santo Amaro, na zona Sul da capital paulista; autor e pai se apresentaram ao 11° DP (Santo Amaro)",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/adolescente-esfaqueia-estudante-e-proprio-pai-em-frente-a-escola-em-sp/",
+    "time": "2026-11-30T12:20:00.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Veja chances de vaga para Libertadores após 37ª rodada do Brasileirão",
+    "d": "Santos tem mais de 70% de chances e depende apenas de si após superar o Vitória fora de casa; Vasco e Red Bull Bragantino seguem vivos na briga",
+    "link": "https://www.cnnbrasil.com.br/esportes/brasileirao/veja-chances-de-vaga-para-libertadores-apos-37a-rodada-do-brasileirao/",
+    "time": "2026-11-30T12:18:49.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Israel aprova envio inicial de força internacional à Faixa de Gaza",
+    "d": "Projeto foi aprovado após pressão do conselho liderado pelos Estados Unidos para encerrar conflito na região",
+    "link": "https://www.cnnbrasil.com.br/internacional/israel-aprova-envio-inicial-de-forca-internacional-a-faixa-de-gaza/",
+    "time": "2026-11-30T12:15:10.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "CNN Brasil",
+    "h": "PIB da Índia tem crescimento anual de 7,9% no trimestre até setembro",
+    "d": "Resultados publicados pelo escritório de estatísticas do país, o Mospi, reperesentaram leve aceleração ante ao avanço registrado no 2º trimestre",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pib-da-india-tem-crescimento-anual-de-79-no-trimestre-ate-setembro/",
+    "time": "2026-11-30T12:15:03.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Para evitar multas, Meta vai facilitar denúncias de conteúdo ilegal na União Europeia",
+    "d": "Mark Zuckerberg, CEO da Meta Drew Angerer / AFP Reguladores da União Europeia informaram nesta segunda-feira (30) que a Meta vai facilitar a denúncia de conteúdo ilegal no Facebook e no Instagram. Os usuários do bloco…",
+    "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/para-evitar-multas-meta-vai-facilitar-denuncias-de-conteudo-ilegal-na-uniao-europeia.ghtml",
+    "time": "2026-11-30T12:13:36.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Apoiadores de Feijóo pedem prisão de Sánchez durante discurso de vitória",
+    "d": "Líder do PP respondeu a gritos da militância contra o primeiro-ministro e afirmou que comandará Espanha com firmeza; partido precisará de coalizão para formar governo",
+    "link": "https://www.cnnbrasil.com.br/internacional/apoiadores-de-feijoo-pedem-prisao-de-sanchez-durante-discurso-de-vitoria/",
+    "time": "2026-11-30T12:12:27.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Culpa no cartório? Mutirão para limpar nome ocorre nesta semana em SP",
+    "d": "Semana Nome Limpo no Cartório oferece atendimento para regularização de pendências financeiras no Centro a partir desta segunda-feira (30)",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/culpa-no-cartorio-mutirao-para-limpar-nome-ocorre-nesta-semana-em-sp/",
+    "time": "2026-11-30T12:10:28.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Reação da base bolsonarista e pressão dos dois lados implodem, por ora, reunião entre Valdemar e Lula",
+    "d": "Reunião entre Valdemar Costa Neto, presidente do PL, e Lula, presidente da República, foi cancelada após pressões das bases bolsonarista e petista. Montagem/g1 A reação da base bolsonarista e a pressão dos dois lados,…",
+    "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/relacao-pl-pt-governo-lula.ghtml",
+    "time": "2026-11-30T12:09:54.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Zona de rebaixamento: veja os critérios de desempate do Brasileirão",
+    "d": "Competição se encaminha para a última rodada, com times na luta pela permanência na Série A. As regras de desempate estabelecidas pela CBF serão decisivas para determinar quais equipes escaparão do Z4",
+    "link": "https://www.cnnbrasil.com.br/esportes/brasileirao/zona-de-rebaixamento-veja-os-criterios-de-desempate-do-brasileirao/",
+    "time": "2026-11-30T12:05:46.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+    "d": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where t…",
+    "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+    "time": "2026-11-30T12:03:53.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Do primeiro contato à assinatura: as etapas da compra de um apartamento MRV",
+    "d": "Da escolha do imóvel à formalização dos contratos, a compra passa por simulação, avaliação de crédito, reserva da unidade e envio de documentos; entenda o que acontece em cada fase e qual é a participação do comprador.",
+    "link": "https://www.cnnbrasil.com.br/economia/money/negocios/do-primeiro-contato-a-assinatura-as-etapas-da-compra-de-um-apartamento-mrv/",
+    "time": "2026-11-30T12:00:42.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Café brasileiro conquista compradores internacionais",
+    "d": "Sistema CNA/Senar aproxima produtores de empresas estrangeiras e promove iniciativas de qualificação e competitividade na Semana Internacional do Café 2026",
+    "link": "https://www.cnnbrasil.com.br/branded-content/nacional/cafe-brasileiro-conquista-compradores-internacionais/",
+    "time": "2026-11-30T12:00:30.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Dólar abre em alta nesta segunda-feira, com dados econômicos e exterior no foco",
+    "d": "Entenda o que faz o preço do dólar subir ou cair 9 O dólar abriu a sessão desta segunda-feira (30) em alta, com avanço de 0,80% perto das 9h, cotado a R$ 5,5589. Já as negociações do Ibovespa, principal índice da bols…",
+    "link": "https://g1.globo.com/economia/noticia/2026/11/30/dolar-ibovespa.ghtml",
+    "time": "2026-11-30T12:00:26.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Venda de ingressos da Copa do Mundo Feminina 2027 começa na terça: tudo que você precisa saber",
+    "d": "Torneio será disputado de 24 de junho a 25 de julho, com abertura e final no Maracanã. Venda de ingressos começa na terça (1º/12), às 10h, com pacotes a partir de R$ 30 por jogo.",
+    "link": "https://www.bbc.com/portuguese/articles/c3qj5y4nwvpwo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T11:36:38.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Lula reverte expectativas negativas com escolha de Trabuco, mas terá que acertar novas medidas fiscais",
+    "d": "Lula tem desgaste de credibilidade para conduzir um ajuste fiscal, dizem analistas, agravado por seu pacote eleitoral com impacto bilionário nas contas públicas EPA/Shutterstock O presidente Luiz Inácio Lula da Silva…",
+    "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/11/30/lula-reverte-expectativas-negativas-com-escolha-de-trabuco-mas-tera-que-acertar-novas-medidas-fiscais.ghtml",
+    "time": "2026-11-30T10:53:41.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Massacre dos Porongos: a história da emboscada que vitimou mais de 100 soldados negros durante a Guerra dos Farrapos",
+    "d": "Iphan aprovou tombamento de local marcado por um dos episódios mais polêmicos da Guerra dos Farrapos.",
+    "link": "https://www.bbc.com/portuguese/articles/cmrlg2z9y26xo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T10:42:49.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+    "d": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+    "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T10:37:42.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Modi revives bill to dramatically redraw India's political map",
+    "d": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T10:07:27.000Z"
+  },
+  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "Kim Jong Un to visit China, says state media",
     "d": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
     "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T02:41:45.000Z"
+    "time": "2026-11-30T09:53:36.000Z"
   },
   {
     "cat": "internacional",
     "src": "BBC News",
-    "h": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-    "d": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
-    "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T02:00:50.000Z"
+    "h": "Powerful Alaska earthquake prompts brief tsunami warning",
+    "d": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
+    "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T09:52:09.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo",
+    "d": "Poder de decisão do partido da direita radical dependerá das pastas que conseguir negociar com o PP.",
+    "link": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T09:37:07.000Z"
   },
   {
     "cat": "internacional",
     "src": "The Guardian",
-    "h": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
-    "d": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region Shortly after the Macau police took him from his home last summer, Au Kam…",
-    "link": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
-    "time": "2026-11-30T01:47:56.000Z"
+    "h": "Xi Jinping invites Kim Jong-un to China for state visit",
+    "d": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries h…",
+    "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+    "time": "2026-11-30T09:13:58.000Z"
   },
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Quem é Alberto Núñez Feijóo, líder da direita que pode governar a Espanha",
-    "d": "Apesar de o Partido Popular ter sido o mais votado nas eleições deste domingo (29), Feijóo precisar compor uma coalizão com o Vox, de ultradireita, para governar",
-    "link": "https://www.cnnbrasil.com.br/internacional/quem-e-alberto-nunez-feijoo-lider-da-direita-que-pode-governar-a-espanha/",
-    "time": "2026-11-30T01:29:11.000Z"
+    "src": "BBC News Brasil",
+    "h": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
+    "d": "Novo ministro da Fazenda nomeado por Lula, Luiz Carlos Trabuco, tem sido comparado a Joaquim Levy, que ocupou a pasta por apenas 11 meses no governo Dilma.",
+    "link": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T08:36:36.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "PP vence as eleições na Espanha, mas depende de aliança com a ultradireita",
-    "d": "Comparecimento às urnas superou 79 por cento e registrou o maior nível desde a reabertura democrática no país",
-    "link": "https://www.cnnbrasil.com.br/internacional/pp-vence-eleicoes-na-espanha-mas-depende-de-alianca-com-a-ultradireita/",
-    "time": "2026-11-30T01:14:57.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Morre o deputado federal Eunício Oliveira, ex-presidente do Senado",
-    "d": "Eunício faleceu aos 74 anos e será velado no Salão Negro do Congresso Nacional",
-    "link": "https://www.cnnbrasil.com.br/politica/morre-o-deputado-federal-eunicio-oliveira-ex-presidente-do-senado/",
-    "time": "2026-11-30T00:55:05.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "“Grandes precisam ceder”: o que a liga de futsal pode ensinar ao futebol",
-    "d": "Fellipe Drommond, presidente da Liga Nacional de Futsal, participou do CNN Esportes S/A deste domingo (29) e deu dicas para a formação de uma liga no futebol brasileiro",
-    "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/grandes-precisam-ceder-o-que-a-liga-de-futsal-pode-ensinar-ao-futebol/",
-    "time": "2026-11-30T00:45:06.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Dirigente prevê futsal na Olimpíada até 2036: “Nunca esteve tão perto”",
-    "d": "Fellipe Drommond, presidente da Liga Nacional de Futsal e CEO do Magnus Futsal, acredita que modalidade será acrescentada aos Jogos Olímpicos nos próximos anos",
-    "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/dirigente-preve-futsal-na-olimpiada-ate-2036-nunca-esteve-tao-perto/",
-    "time": "2026-11-30T00:30:04.000Z"
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Brazil legend Neymar passes 500 career goals",
+    "d": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T08:07:46.000Z"
   },
   {
     "cat": "brasil",
@@ -69,7 +229,7 @@
     "h": "O que muda para brasileiros se direita radical entrar no governo espanhol pela primeira vez?",
     "d": "O Vox, partido de direita radical com forte discurso anti-imigração, tem chances de integrar o governo nacional pela primeira vez em aliança com o PP, o grande vitorioso das eleições deste domingo.",
     "link": "https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T00:18:26.000Z"
+    "time": "2026-11-30T08:03:24.000Z"
   },
   {
     "cat": "brasil",
@@ -77,15 +237,87 @@
     "h": "Conservadores vencem na Espanha e podem governar com direita radical pela primeira vez",
     "d": "Partido Popular (PP), liderado por Alberto Núñez Feijóo, será a principal força do Parlamento e poderá alcançar maioria com Vox, da direita radical; pleito teve participação recorde e era acompanhado com grande expect…",
     "link": "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T00:08:19.000Z"
+    "time": "2026-11-30T08:02:31.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+    "d": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+    "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T06:29:34.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+    "d": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) app…",
+    "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+    "time": "2026-11-30T05:00:30.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Ela notou que não tinha professoras negras na faculdade e criou negócio para mudar cenário no Direito",
+    "d": "Negócio criado para preparar mulheres negras para concursos jurídicos soma mais de 700 aprovações Em um país onde, nos quase 140 anos de história do Supremo Tribunal Federal, apenas três mulheres foram indicadas para…",
+    "link": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/11/30/ela-notou-que-nao-tinha-professoras-negras-na-faculdade-e-criou-negocio-para-mudar-cenario-no-direito.ghtml",
+    "time": "2026-11-30T05:00:00.000Z"
   },
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Vídeo mostra fogo em trem na estação Brás; passageiros andam nos trilhos",
-    "d": "Chamas intensas ocorreram por volta de 19h38 deste domingo (29); Trivia Trens não se pronunciou sobre o ocorrido até o momento",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-mostra-fogo-em-trem-na-estacao-bras-passageiros-andam-nos-trilhos/",
-    "time": "2026-11-29T23:50:46.000Z"
+    "src": "G1",
+    "h": "Luiz Carlos Trabuco: o que pensa o escolhido de Lula para comandar a economia - O Assunto #1855",
+    "d": "Atual presidente do Conselho de Administração do Bradesco, Luiz Carlos Trabuco é, há pelo menos duas décadas, uma das vozes mais importantes da economia brasileira. Neste período, ele participou do debate público para…",
+    "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/11/30/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-1855.ghtml",
+    "time": "2026-11-30T03:30:01.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Blaze at Hong Kong warehouse triggers probe and inspections",
+    "d": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
+    "link": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T03:06:39.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Após prorrogação, inscrições para concurso do IBGE com 27 mil vagas terminam nesta segunda",
+    "d": "IBGE Tocantins Helena Pontes/Agência IBGE Notícias Após terem sido prorrogadas, as inscrições para o processo seletivo temporário do Instituto Brasileiro de Geografia e Estatística (IBGE), que vai contratar profission…",
+    "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/11/30/inscricoes-para-concurso-do-ibge.ghtml",
+    "time": "2026-11-30T03:00:02.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Violência doméstica: 26 mil agressores usaram tornozeleira no primeiro semestre; monitoramento aumentou 191% de janeiro a junho",
+    "d": "Dados da Secretaria Nacional de Políticas Penais (Senappen) do Ministério da Justiça mostram que 26.529 pessoas usaram tornozeleiras eletrônicas em razão de medidas protetivas de urgência relacionadas à violência domé…",
+    "link": "https://g1.globo.com/politica/noticia/2026/11/30/violencia-domestica-26-mil-agressores-usaram-tornozeleira-no-primeiro-semestre-monitoramento-aumentou-191percent-de-janeiro-a-junho.ghtml",
+    "time": "2026-11-30T03:00:01.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "De fora do ajuste fiscal, emendas parlamentares devem crescer R$ 7,8 bilhões em 2027",
+    "d": "A primeira versão do relatório da Lei Orçamentária Anual (PLOA) da União publicado na quinta-feira (26) pelo senador Eduardo Braga (MDB-AM), prevê a destinação de R$ 57,5 bilhões para as emendas parlamentares, sejam e…",
+    "link": "https://g1.globo.com/politica/noticia/2026/11/30/de-fora-do-ajuste-fiscal-emendas-parlamentares-devem-crescer-r-78-bilhoes-em-2027.ghtml",
+    "time": "2026-11-30T03:00:01.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "13º salário: prazo para receber 1ª parcela ou parcela única termina nesta segunda-feira",
+    "d": "13º salário Marcello Casal Jr./Agência Brasil O prazo para o pagamento da primeira parcela ou da parcela única do 13º salário termina nesta segunda-feira (30). Conhecido como um “salário extra”, o benefício é garantid…",
+    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/30/13o-salario-prazo-para-receber.ghtml",
+    "time": "2026-11-30T03:00:01.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Musetti leads Italy to fourth straight Davis Cup",
+    "d": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+    "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-29T23:53:23.000Z"
   },
   {
     "cat": "brasil",
@@ -97,67 +329,11 @@
   },
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Corinthians vence e complica o Grêmio; Inter ganha fôlego no Brasileirão",
-    "d": "Timão venceu por 3 a 1 neste domingo (29), na Neo Química Arena, em São Paulo; Colorado bateu o Red Bull Bragantino por 1 a 0",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians-vence-e-complica-o-gremio-inter-ganha-folego-no-brasileirao/",
-    "time": "2026-11-29T23:34:43.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-    "d": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-    "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T23:19:35.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Ele era o pastor de terno e gravata que defendia a igreja. Hoje, aos 84 anos, ele se define como um “místico comum”",
-    "d": "Após enfrentar a falência, o afastamento da comunidade evangélica e o casamento com uma cientista agnóstica, o ex-pregador Cedric Johnson abandonou a religião institucional para buscar uma espiritualidade sem dogmas",
-    "link": "https://www.cnnbrasil.com.br/curiosidades/ele-era-o-pastor-de-terno-e-gravata-que-defendia-a-igreja-hoje-aos-84-anos-ele-se-define-como-um-mistico-comum/",
-    "time": "2026-11-29T23:00:23.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Sánchez reconhece revés nas eleições da Espanha: “Noite triste para o país”",
-    "d": "Apuração das urnas segue em andamento; partido de centro-direita deve fazer a maior bancada, mas precisará do Vox, de ultradireita, para compor a maioria",
-    "link": "https://www.cnnbrasil.com.br/internacional/sanchez-reconhece-reves-nas-eleicoes-da-espanha-noite-triste-para-o-pais/",
-    "time": "2026-11-29T22:30:02.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Sóstenes diz que PL seguirá como oposição a Lula “com toda certeza”",
-    "d": "À CNN, líder do partido na Câmara minimizou reunião de Valdemar com Lula e descarta possibilidade de a legenda de Bolsonaro compor com o governo do PT",
-    "link": "https://www.cnnbrasil.com.br/politica/sostenes-diz-que-pl-seguira-como-oposicao-a-lula-com-toda-certeza/",
-    "time": "2026-11-29T22:29:03.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Trump celebra resultados na Espanha e critica Sánchez: “Péssimo trabalho”",
-    "d": "Presidente americano chamou avanço do PP de ótima notícia e afirmou que o líder socialista espanhol fez um trabalho péssimo",
-    "link": "https://www.cnnbrasil.com.br/internacional/trump-celebra-resultados-na-espanha-e-critica-sanchez-pessimo-trabalho/",
-    "time": "2026-11-29T22:20:09.000Z"
-  },
-  {
-    "cat": "brasil",
     "src": "G1",
     "h": "Valdemar cancela reunião com Lula e diz que PL não fará parte da base do governo",
     "d": "O presidente nacional do PL, Valdemar Costa Neto Beto Barata/PL/Divulgação O presidente nacional do PL, Valdemar Costa Neto, anunciou ao blog neste domingo (29) o cancelamento da reunião com o presidente Luiz Inácio L…",
     "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml",
     "time": "2026-11-29T22:09:26.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Eleições na Espanha: Sánchez liga para Feijóo e reconhece vitória do PP",
-    "d": "Apuração das urnas segue em andamento; partido de centro-direita deve fazer a maior bancada, mas precisará do Vox, de ultradireita, para compor a maioria",
-    "link": "https://www.cnnbrasil.com.br/internacional/eleicoes-na-espanha-sanchez-liga-para-feijoo-e-reconhece-vitoria-do-pp/",
-    "time": "2026-11-29T22:06:12.000Z"
   },
   {
     "cat": "internacional",
@@ -190,14 +366,6 @@
     "d": "Sessão plenária do STF. Em destaque na foto, Edson Fachin, presidente do STF Alejandro Zambrana/STF O presidente do Supremo Tribunal Federal (STF), Edson Fachin, afirmou neste domingo (29) que considera inadequada a p…",
     "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
     "time": "2026-11-29T18:33:54.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Democrats to question Jensen Huang on what information he gave Alice Huang",
-    "d": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged…",
-    "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
-    "time": "2026-11-29T17:48:30.000Z"
   },
   {
     "cat": "internacional",
@@ -241,22 +409,6 @@
   },
   {
     "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Por que fazer refeições com outras pessoas faz tão bem à saúde?",
-    "d": "La comensalía, el acto de compartir comidas, puede reducir los riesgos de la depresión y la demencia.",
-    "link": "https://www.bbc.com/portuguese/articles/cqx2xrx7p4pko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T14:29:00.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Switzerland votes to ease strict arms export rules",
-    "d": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-    "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T14:09:46.000Z"
-  },
-  {
-    "cat": "brasil",
     "src": "G1",
     "h": "Edinho diz que Lula dialoga com todos, mas que anistia a golpistas é inegociável para o PT",
     "d": "O presidente nacional do PT, Edinho Silva. Divulgação Um dia depois de o presidente do PL, Valdemar Costa Neto, confirmar que vai se reunir com o presidente Lula na próxima terça-feira, revelado pelo blog, e afirmar q…",
@@ -273,22 +425,6 @@
   },
   {
     "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "'Últimos na fila': os brasileiros afetados pela crise habitacional espanhola que levou às eleições antecipadas",
-    "d": "Problema atinge desproporcionalmente imigrantes e foi agravado por quebra de empresas do setor em 2007 e pelo boom do turismo e da imigração. Em cinco anos, os preços dos aluguéis no país subiram 45%.",
-    "link": "https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T12:31:39.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Dois homens em minha vida: como um acidente de carro me ensinou novas formas de amor",
-    "d": "Brandon era o amor da adolescência de Kris e seu \"Príncipe Encantado\", mas, quando ele sofreu um acidente automobilístico catastrófico, ela teve que encontrar uma nova forma de amá-lo.",
-    "link": "https://www.bbc.com/portuguese/articles/cqwy4nr40wvvo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T11:44:18.000Z"
-  },
-  {
-    "cat": "brasil",
     "src": "G1",
     "h": "Associação Brasileira de Alzheimer reage à fala de Lula sobre FHC: 'Pessoa com demência vive e merece viver com dignidade'",
     "d": "Lula comenta saúde de FHC e chama de 'morto-vivo' A Associação Brasileira de Alzheimer (ABRAz) reagiu à declaração do presidente Luiz Inácio Lula da Silva (PT) sobre o estado de saúde do ex-presidente Fernando Henriqu…",
@@ -302,14 +438,6 @@
     "d": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co…",
     "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
     "time": "2026-11-29T11:00:07.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "The Beach Boys co-founder Mike Love dies aged 85",
-    "d": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-    "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T10:50:34.000Z"
   },
   {
     "cat": "economia",
@@ -336,70 +464,6 @@
     "time": "2026-11-29T10:30:00.000Z"
   },
   {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Mel de aroeira, que pode custa até 60% mais, vira shampoo e é estudado contra bactéria do estômago",
-    "d": "Mel de aroeira é estudado por potencial contra bactéria ligada ao câncer de estômago O mel de aroeira pode custar até 60% mais do que outros tipos de mel. A diferença de preço tem uma explicação: o produto tem diverso…",
-    "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/29/mel-de-aroeira-que-pode-custa-ate-60percent-mais-vira-shampoo-e-e-estudado-contra-bacteria-do-estomago.ghtml",
-    "time": "2026-11-29T07:01:48.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Trabuco na Fazenda: após euforia do mercado, veja os desafios para juros, Previdência e emprego",
-    "d": "Luiz Carlos Trabuco durante o Fórum Econômico Mundial em São Paulo Paulo Whitaker/Reuters A chegada de Luiz Carlos Trabuco ao Ministério da Fazenda causou euforia no mercado financeiro. O Ibovespa, principal índice da…",
-    "link": "https://g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml",
-    "time": "2026-11-29T07:01:46.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Preço do tomate dispara no ES com chuvas, falta de mão de obra e alta dos insumos",
-    "d": "Produtores falam sobre as dificuldades na produção do tomate em Venda Nova do Imigrante O preço do tomate disparou no Espírito Santo e chegou a R$ 8,98 o quilo em outubro, uma alta de quase 209% em relação a dezembro…",
-    "link": "https://g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/11/29/preco-do-tomate-dispara-no-es-com-chuvas-falta-de-mao-de-obra-e-alta-dos-insumos.ghtml",
-    "time": "2026-11-29T07:00:00.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Para que serve o carimbo na carne? Preciso tirar antes de comer? Saiba o que ele significa",
-    "d": "Carimbo na carne: saiba o que significa e se ele oferece riscos Você já reparou, ao comprar uma peça inteira de carne suína, que ela vem com um carimbo? O Geraldo da Rosa perguntou ao Globo Rural se é preciso descarta…",
-    "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/29/para-que-serve-o-carimbo-na-carne-preciso-tirar-antes-de-comer-saiba-o-que-ele-significa.ghtml",
-    "time": "2026-11-29T06:01:11.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-    "d": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
-    "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T05:44:25.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "IA no carro vale a pena? O g1 testou o Gemini no Renault Boreal e conta os pontos fortes e fracos",
-    "d": "Renault Boreal André Fogaça/g1 A inteligência artificial já pensa, trabalha, toma decisões por nós e até conversa com você em ligações de telemarketing. Aos poucos, a tecnologia também chega aos carros, mas de forma b…",
-    "link": "https://g1.globo.com/carros/noticia/2026/11/29/ia-no-carro-vale-a-pena-o-g1-testou-o-gemini-no-renault-boreal-e-conta-os-pontos-fortes-e-fracos.ghtml",
-    "time": "2026-11-29T05:10:38.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Minha semana usando o Muse, a grande aposta da Meta na corrida de IA: 'Útil, mas atrapalhado'",
-    "d": "Muse é a grande aposta da Meta na corrida de IA. Getty Images via BBC Acabei de passar uma semana usando o Muse, o agente de inteligência artificial da Meta que será lançado nesta terça-feira (24/11) no Reino Unido. A…",
-    "link": "https://g1.globo.com/inovacao/noticia/2026/11/29/minha-semana-usando-o-muse-a-grande-aposta-da-meta-na-corrida-de-ia-util-mas-atrapalhado.ghtml",
-    "time": "2026-11-29T05:10:29.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "13º salário começa a ser pago até segunda; calculadora do g1 mostra quanto você pode receber",
-    "d": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Os trabalhadores têm até esta segunda-feira (30) para receber a primeira parcela ou a parcela única do 13º salário. Já o pagamento da segunda parcela deve se…",
-    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/29/13o-salario-prazo-calculadora-valores.ghtml",
-    "time": "2026-11-29T05:10:27.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "G1",
     "h": "Atrasos, contratos em risco e até falha de segurança: entenda crise do BRB com tribunais",
@@ -414,62 +478,6 @@
     "d": "A Justiça, escultura localizada em frente ao palácio do Supremo Tribunal Federal (STF) Gustavo Moreno/STF Uma nova reforma do Judiciário deve entrar na agenda do novo governo Lula. A implementação das mudanças, porém,…",
     "link": "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
     "time": "2026-11-29T03:00:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
-    "d": "O Supremo Tribunal Federal (STF) deve começar a julgar na sexta-feira (4) a validade da Lei da Dosimetria, que pode abrir caminho para a redução das penas do ex-presidente Jair Bolsonaro e de condenados pelos ataques…",
-    "link": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
-    "time": "2026-11-29T03:00:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Congresso tem 150 propostas sobre mudanças do judiciário",
-    "d": "Cúpula do Senado Federal e prédio do Congresso Nacional durante o amanhecer. Pedro França/Agência Senado O Congresso Nacional tem em tramitação pelo menos 150 propostas de emenda à Constituição (PECs) que preveem muda…",
-    "link": "https://g1.globo.com/politica/noticia/2026/11/29/congresso-pecs-judiciario-levantamento.ghtml",
-    "time": "2026-11-29T03:00:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Maioridade penal: Congresso já teve mais de 50 propostas sobre o tema desde 1988",
-    "d": "A proposta de redução da maioridade penal, que deve ser analisada nesta semana pela Câmara dos Deputados, não é uma novidade na história do Congresso. Desde a promulgação da Constituição de 1988, ao menos 59 projetos…",
-    "link": "https://g1.globo.com/politica/noticia/2026/11/29/maioridade-penal-congresso-ja-teve-mais-de-50-propostas-sobre-o-tema-desde-1988.ghtml",
-    "time": "2026-11-29T03:00:00.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-    "d": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
-    "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T02:00:28.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-    "d": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-    "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-28T23:14:55.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Augusto Lima, que voltou a ser preso pela PF, é ligado a petistas da Bahia",
-    "d": "PF prende Augusto Lima, ex-CEO do Banco Master O ex-banqueiro Augusto Lima, que voltou a ser preso neste sábado (28) pela Polícia Federal (PF) por descumprimento de medida cautelar que o proibia de \"gerir, dirigir ou…",
-    "link": "https://g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml",
-    "time": "2026-11-28T22:58:51.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Trabuco e Durigan se reúnem na terça; futuro ministro ainda não definiu nomes de sua equipe para transição",
-    "d": "Luiz Carlos Trabuco Cappi, presidente do Conselho de Administração do Bradesco Edilson Rodrigues/Agência Senado O novo ministro da Fazenda, Luiz Carlos Trabuco, se reunirá pela primeira vez com o atual chefe da pasta,…",
-    "link": "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml",
-    "time": "2026-11-28T22:05:17.000Z"
   },
   {
     "cat": "internacional",
@@ -545,14 +553,6 @@
   },
   {
     "cat": "economia",
-    "src": "BBC News Brasil",
-    "h": "Dólar cai e bolsa sobe: a reação do mercado - e de economistas - à escolha de Trabuco para a Fazenda",
-    "d": "Escolha de presidente do Conselho de Administração do Bradesco para a pasta demonstra busca do governo Lula por diálogo com o mercado, avaliam entrevistados.",
-    "link": "https://www.bbc.com/portuguese/articles/cv8e014e88xgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-27T13:53:59.000Z"
-  },
-  {
-    "cat": "economia",
     "src": "The Guardian",
     "h": "‘It’s not helping’: calls for guardrails and regulations as AI use rises at US retailers",
     "d": "Labor leaders and advocates urge protections for workers and consumers as AI use becomes more commonplace As millions of Americans begin holiday shopping this Black Friday, consumers and workers alike are already seei…",
@@ -614,13 +614,5 @@
     "d": "Alain Throo, insurance executive based in London, reportedly gored and later died on hike near Mount Cameroon national park A Swiss tourist has been killed and British and American tourists have been injured when a gr…",
     "link": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
     "time": "2026-11-25T14:03:18.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini",
-    "d": "Kishanth Peramalya was denied entry due to sexual assault convictions and sent to Africa where he had no connections The UK sent a Sri Lankan asylum seeker who had been convicted of sexual assault to Eswatini, a south…",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini",
-    "time": "2026-11-25T11:28:05.000Z"
   }
 ]
