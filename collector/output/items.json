@@ -1,139 +1,499 @@
 [
   {
-    "cat": "economia",
+    "cat": "brasil",
     "src": "G1",
-    "h": "Chevrolet faz recall por risco de incêndio no Captiva; possível falha está nas baterias",
-    "d": "Chevrolet Captiva EV Divulgação / GM A General Motors anunciou um recall do Chevrolet Captiva EV no Brasil após identificar um possível defeito nos módulos da bateria de alta voltagem. A convocação envolve os modelos…",
-    "link": "https://g1.globo.com/carros/noticia/2026/11/30/chevrolet-recall-captiva.ghtml",
-    "time": "2026-11-30T12:27:06.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "CNN Brasil",
-    "h": "Dólar cai em início de semana marcada por divulgação do PIB e dados nos EUA",
-    "d": "Mercado financeiro aguarda divulgação da atividade econômica brasileira no terceiro trimestre, que deve ser apresentado IBGE na terça-feira; Estados Unidos divulga relatório de empregos de novembro pelos próximos dias",
-    "link": "https://www.cnnbrasil.com.br/economia/money/mercado/dolar-cai-em-inicio-de-semana-marcada-por-divulgacao-do-pib-e-dados-nos-eua/",
-    "time": "2026-11-30T12:23:45.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Produção agroindustrial tem maior retração desde 2002, aponta FGV",
-    "d": "Produção da agroindústria brasileira caiu 6,6% em setembro, na comparação com o mesmo mês do ano anterior, segundo dados do PIMAgro, elaborado pelo FGV Agro",
-    "link": "https://www.cnnbrasil.com.br/agro/producao-agroindustrial-tem-maior-retracao-desde-2002-aponta-fgv/",
-    "time": "2026-11-30T12:22:48.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Congresso decreta luto de três dias e autoridades lamentam morte de Eunício",
-    "d": "Ex-presidente do Senado e atual deputado federal faleceu no domingo (29); velório será no Salão Negro do Congresso Nacional na terça-feira (1°)",
-    "link": "https://www.cnnbrasil.com.br/politica/congresso-decreta-luto-de-tres-dias-e-autoridades-lamentam-morte-de-eunicio/",
-    "time": "2026-11-30T12:20:53.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Adolescente esfaqueia estudante e próprio pai em frente a escola em SP",
-    "d": "Agressão ocorreu em Santo Amaro, na zona Sul da capital paulista; autor e pai se apresentaram ao 11° DP (Santo Amaro)",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/adolescente-esfaqueia-estudante-e-proprio-pai-em-frente-a-escola-em-sp/",
-    "time": "2026-11-30T12:20:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Veja chances de vaga para Libertadores após 37ª rodada do Brasileirão",
-    "d": "Santos tem mais de 70% de chances e depende apenas de si após superar o Vitória fora de casa; Vasco e Red Bull Bragantino seguem vivos na briga",
-    "link": "https://www.cnnbrasil.com.br/esportes/brasileirao/veja-chances-de-vaga-para-libertadores-apos-37a-rodada-do-brasileirao/",
-    "time": "2026-11-30T12:18:49.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Israel aprova envio inicial de força internacional à Faixa de Gaza",
-    "d": "Projeto foi aprovado após pressão do conselho liderado pelos Estados Unidos para encerrar conflito na região",
-    "link": "https://www.cnnbrasil.com.br/internacional/israel-aprova-envio-inicial-de-forca-internacional-a-faixa-de-gaza/",
-    "time": "2026-11-30T12:15:10.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "CNN Brasil",
-    "h": "PIB da Índia tem crescimento anual de 7,9% no trimestre até setembro",
-    "d": "Resultados publicados pelo escritório de estatísticas do país, o Mospi, reperesentaram leve aceleração ante ao avanço registrado no 2º trimestre",
-    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pib-da-india-tem-crescimento-anual-de-79-no-trimestre-ate-setembro/",
-    "time": "2026-11-30T12:15:03.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Para evitar multas, Meta vai facilitar denúncias de conteúdo ilegal na União Europeia",
-    "d": "Mark Zuckerberg, CEO da Meta Drew Angerer / AFP Reguladores da União Europeia informaram nesta segunda-feira (30) que a Meta vai facilitar a denúncia de conteúdo ilegal no Facebook e no Instagram. Os usuários do bloco…",
-    "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/para-evitar-multas-meta-vai-facilitar-denuncias-de-conteudo-ilegal-na-uniao-europeia.ghtml",
-    "time": "2026-11-30T12:13:36.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Apoiadores de Feijóo pedem prisão de Sánchez durante discurso de vitória",
-    "d": "Líder do PP respondeu a gritos da militância contra o primeiro-ministro e afirmou que comandará Espanha com firmeza; partido precisará de coalizão para formar governo",
-    "link": "https://www.cnnbrasil.com.br/internacional/apoiadores-de-feijoo-pedem-prisao-de-sanchez-durante-discurso-de-vitoria/",
-    "time": "2026-11-30T12:12:27.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Culpa no cartório? Mutirão para limpar nome ocorre nesta semana em SP",
-    "d": "Semana Nome Limpo no Cartório oferece atendimento para regularização de pendências financeiras no Centro a partir desta segunda-feira (30)",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/culpa-no-cartorio-mutirao-para-limpar-nome-ocorre-nesta-semana-em-sp/",
-    "time": "2026-11-30T12:10:28.000Z"
+    "h": "Vaga no STF está aberta há mais de 400 dias, e Senado ainda aguarda indicação de Lula",
+    "d": "Advogado-geral da União e indicado ao Supremo Tribunal Federal, Jorge Messias, e presidente da República, Luiz Inácio Lula da Silva (PT). Ricardo Stuckert / PR A poucas semanas do fim do ano legislativo, previsto para…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/01/vaga-no-stf-esta-aberta-ha-mais-de-400-dias-e-senado-ainda-aguarda-indicacao-de-lula.ghtml",
+    "time": "2026-12-01T03:00:00.000Z"
   },
   {
     "cat": "brasil",
     "src": "G1",
-    "h": "Reação da base bolsonarista e pressão dos dois lados implodem, por ora, reunião entre Valdemar e Lula",
-    "d": "Reunião entre Valdemar Costa Neto, presidente do PL, e Lula, presidente da República, foi cancelada após pressões das bases bolsonarista e petista. Montagem/g1 A reação da base bolsonarista e a pressão dos dois lados,…",
-    "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/relacao-pl-pt-governo-lula.ghtml",
-    "time": "2026-11-30T12:09:54.000Z"
+    "h": "Do avanço das facções à diversificação da atividade criminosa: os desafios de Alckmin na Segurança Pública",
+    "d": "Geraldo Alckmin Globo Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o futuro Ministério da Segurança Pública, Geraldo Alckmin terá o desafio de lidar com o avanço do crime pelo território bras…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/01/do-avanco-das-faccoes-a-diversificacao-da-atividade-criminosa-os-desafios-de-alckmin-na-seguranca-publica.ghtml",
+    "time": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Junto com governadores, Alckmin terá que encontrar soluções para combater  crime organizado e feminicídios",
+    "d": "O vice-presidente da República, Geraldo Alckmin. Cadu Gomes/VPR Anunciado, nesta segunda-feira (30), novo ministro da Segurança Pública, Geraldo Alckmin terá que lidar, junto com governadores, com o avanço das facções…",
+    "link": "https://g1.globo.com/politica/blog/camila-bomfim/post/2026/12/01/junto-com-governadores-alckmin-tera-que-encontrar-solucoes-para-combater-crime-organizado-e-feminicidios.ghtml",
+    "time": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Saque-aniversário FGTS dezembro: veja calendário e quem pode sacar",
+    "d": "Saque-aniversário FGTS dezembro. Reprodução/Jornal Nacional O saque-aniversário do FGTS de dezembro de 2026 já está disponível para os trabalhadores que nasceram neste mês e aderiram à modalidade. O dinheiro pode ser…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/01/saque-aniversario-fgts-dezembro-veja-calendario-e-quem-pode-sacar.ghtml",
+    "time": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Calendário BPC/Loas dezembro 2026: veja datas de pagamento",
+    "d": "Calendário BPC/Loas dezembro 2026. Divulgação O calendário de pagamento do BPC/Loas de dezembro de 2026 já está disponível. Os beneficiários que recebem até um salário mínimo terão os valores liberados entre 22 de dez…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/01/calendario-bpcloas-dezembro-2026-veja-datas-de-pagamento.ghtml",
+    "time": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Mega-Sena pode pagar R$ 88 milhões nesta terça-feira; g1 transmite ao vivo",
+    "d": "Como funciona a Mega-Sena? O concurso 3.093 da Mega-Sena pode pagar um prêmio de R$ 88 milhões para os apostadores que acertarem as seis dezenas. O sorteio ocorre às 21h desta terça-feira (1º), em São Paulo. 📱Favorit…",
+    "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/01/mega-sena-pode-pagar-r-88-milhoes-nesta-terca-feira-g1-transmite-ao-vivo.ghtml",
+    "time": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Quinto dia útil de dezembro de 2026: veja a data do pagamento",
+    "d": "Carteira de trabalho Geraldo Bubniak/AEN Para quem trabalha com carteira assinada, o quinto dia útil de dezembro de 2026 cai no sábado, dia 5. A data é o prazo máximo para o pagamento do salário referente ao mês anter…",
+    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/quinto-dia-util-de-dezembro-de-2026.ghtml",
+    "time": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "13º salário: não recebeu a 1ª parcela? Veja o que fazer",
+    "d": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? O prazo para o pagamento da primeira parcela ou do valor integral do 13º salário aos trabalhadores com carteira assinada terminou nesta segunda-feira (30). T…",
+    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/13o-salario-o-que-fazer-se-nao-recebeu-1a-parcela.ghtml",
+    "time": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Bolsa Família 2026: veja calendário de pagamentos em dezembro",
+    "d": "Governo antecipa pagamento do Bolsa Família A Caixa Econômica Federal inicia os pagamentos de dezembro do Bolsa Família no dia 10. Os primeiros a receber serão os beneficiários com Número de Identificação Social (NIS)…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/01/bolsa-familia-2026-veja-calendario-de-pagamentos-em-dezembro.ghtml",
+    "time": "2026-12-01T03:00:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Pagamento do INSS de dezembro: veja calendário e datas",
+    "d": "Simulador do INSS mostra valores e tempo de contribuição pelas novas regras de aposentados O pagamento do INSS de dezembro de 2026 começa no dia 22 para os beneficiários que recebem até um salário mínimo. Os depósitos…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/01/pagamento-do-inss-de-dezembro-veja-calendario-e-datas.ghtml",
+    "time": "2026-12-01T03:00:00.000Z"
   },
   {
     "cat": "brasil",
     "src": "CNN Brasil",
-    "h": "Zona de rebaixamento: veja os critérios de desempate do Brasileirão",
-    "d": "Competição se encaminha para a última rodada, com times na luta pela permanência na Série A. As regras de desempate estabelecidas pela CBF serão decisivas para determinar quais equipes escaparão do Z4",
-    "link": "https://www.cnnbrasil.com.br/esportes/brasileirao/zona-de-rebaixamento-veja-os-criterios-de-desempate-do-brasileirao/",
-    "time": "2026-11-30T12:05:46.000Z"
+    "h": "Incêndios no Pará crescem e registram segundo pior novembro da história",
+    "d": "Foram quase 14 mil focos de fogo florestal neste mês de novembro, perdendo apenas para novembro de 2004; MPF afirma que a maioria dos incêndios é de origem criminosa",
+    "link": "https://www.cnnbrasil.com.br/nacional/norte/pa/incendios-no-para-crescem-e-registram-segundo-pior-novembro-da-historia/",
+    "time": "2026-12-01T02:44:06.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica do governo",
+    "d": "Geraldo Alckmin (PSB) foi anunciado nesta segunda-feira (30/11) como o futuro ministro da Segurança Pública, uma nova pasta a ser criada a partir de 2027, no quarto mandato do presidente Luiz Inácio Lula da Silva (PT).",
+    "link": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-01T02:34:41.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Venezuela se compromete a renegociar dívida de R$ 6,3 bilhões com Brasil",
+    "d": "O Ministro Mauro Vieira recebe o Ministro das Relações Exteriores e Comércio Internacional da República Bolivariana da Venezuela, Oliver Blanco. Carlos Cruz/MRE A Venezuela se comprometeu a renegociar sua dívida com o…",
+    "link": "https://g1.globo.com/economia/noticia/2026/11/30/venezuela-se-compromete-a-renegociar-divida-de-r-63-bilhoes-com-brasil.ghtml",
+    "time": "2026-12-01T02:34:36.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Governo detalha liberação de R$ 3,4 bi; veja como fica cada ministério",
+    "d": "Ministérios da Defesa, Fazenda e Educação mantêm maiores contenções de recursos no Orçamento de 2026 após relatório do quinto bimestre",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/educacao-e-defesa-tem-maiores-liberacoes-de-verba-veja-detalhamento/",
+    "time": "2026-12-01T02:19:08.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Los Angeles braces for 'life-threatening' storms and flash floods",
+    "d": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+    "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-01T02:05:08.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Vídeo: primeiro paquistanês em órbita retorna à Terra após missão inédita na estação espacial chinesa",
+    "d": "Muhammad Zeeshan Ali passou cinco dias na estação Tiangong e se tornou o primeiro estrangeiro a visitar a estrutura; cápsula Shenzhou-23 pousou nesta segunda-feira (30), na China, com outros dois astronautas",
+    "link": "https://www.cnnbrasil.com.br/ciencia/video-primeiro-paquistanes-em-orbita-retorna-a-terra-apos-missao-inedita-na-estacao-espacial-chinesa/",
+    "time": "2026-12-01T02:01:50.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Chuva acumulada chega a 165 mm em SP; Defesa Civil renova alerta",
+    "d": "Tambaú registrou o maior volume de precipitação nas últimas 72 horas; São José do Rio Pardo acumulou 95 mm e instituiu gabinete de crise. Previsão indica chuva persistente até terça-feira (1º)",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-acumulada-chega-a-165-mm-em-sp-defesa-civil-renova-alerta/",
+    "time": "2026-12-01T01:56:05.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Quase 60 mil pessoas usaram PrEP em SP; grupo é prioritário para vacinação contra Mpox",
+    "d": "Foram contabilizados 58.852 usuários da profilaxia pré-exposição ao HIV até outubro de 2026; capital paulista tem apenas 600 doses do medicamento para distribuição",
+    "link": "https://www.cnnbrasil.com.br/saude/quase-60-mil-pessoas-usaram-prep-em-sp-grupo-e-prioritario-para-vacinacao-contra-mpox/",
+    "time": "2026-12-01T01:49:31.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Brasil demorou a ter indicador nacional de homicídios, diz especialista",
+    "d": "Rafael Alcadipani, da FGV, avalia criação do Ministério da Segurança Pública e destaca desafios para Geraldo Alckmin à frente da pasta",
+    "link": "https://www.cnnbrasil.com.br/politica/brasil-demorou-a-ter-indicador-nacional-de-homicidios-diz-especialista/",
+    "time": "2026-12-01T01:29:11.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Brasil domina, vence o México e confirma vaga na Copa do Mundo de Basquete",
+    "d": "Seleção Brasileira se mostrou forte de novo no Ginásio do Ibirapuera, fechou a Data Fiba com duas vitórias e a classificação para a Copa do Mundo",
+    "link": "https://www.cnnbrasil.com.br/esportes/basquete/brasil-domina-vence-o-mexico-e-confirma-vaga-na-copa-do-mundo-de-basquete/",
+    "time": "2026-12-01T01:26:01.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Palmeiras oficializa contratação de Jonas Urias para comandar time feminino",
+    "d": "Treinador chega às Palestrinas após uma passagem histórica pelo Cruzeiro. Ele substituirá Rosana Augusto no Alviverde, que assumirá seu lugar nas Cabulosas",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-oficializa-contratacao-de-jonas-urias-para-comandar-time-feminino/",
+    "time": "2026-12-01T01:25:27.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Waack: PCC volta a cruzar o caminho político de Alckmin",
+    "d": "Ao longo das gestões de Alckmin em São Paulo, o PCC deixou de ser apenas uma facção focada no sistema carcerário paulista e transformou-se em um imenso império criminoso internacional",
+    "link": "https://www.cnnbrasil.com.br/politica/waack-pcc-volta-a-cruzar-o-caminho-politico-de-alckmin/",
+    "time": "2026-12-01T01:05:11.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+    "d": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-01T00:57:54.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "RJ ativa gabinete de crise após temporal e monitora previsão de mais chuva",
+    "d": "Comendador Levy Gasparian decretou estado de calamidade pública após transbordamento do Rio Paraibuna; em Itaocara, nível do Rio Paraíba do Sul chegou a 5,35 metros nesta segunda-feira (30)",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rj-ativa-gabinete-de-crise-apos-temporal-e-monitora-previsao-de-mais-chuva/",
+    "time": "2026-12-01T00:57:34.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Buscas por menino de cinco anos chegam ao quarto dia em SP",
+    "d": "Garoto de cinco anos desapareceu no último sábado (28), após forte chuva atingir o município e ele ser levado pela enxurrada; Corpo de Bombeiros retoma as buscas por volta das 6h da manhã",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/buscas-por-menino-de-cinco-anos-chegam-ao-quarto-dia-em-sp/",
+    "time": "2026-12-01T00:55:26.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Professor de ballet é encontrado morto em Porto Alegre; polícia investiga",
+    "d": "Corporação aponta suspeita inicial de homicídio por facadas em Porto Alegre mas não descarta a hipótese de suicídio",
+    "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/professor-de-ballet-e-encontrado-morto-em-porto-alegre-policia-investiga/",
+    "time": "2026-12-01T00:53:19.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Nvidia coloca direção de conformidade sob Huang em meio a pressão com supostos envios de chips à China",
+    "d": "Jensen Huang, CEO da Nvidia. Evelyn Hockstein/Reuters A Nvidia afirmou nesta segunda-feira (30) que seu novo diretor de conformidade se reportará ao CEO, Jensen Huang, e ao seu conselho de administração. A decisão mud…",
+    "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/nvidia-diretor-conformidade-jensen-huang.ghtml",
+    "time": "2026-12-01T00:35:57.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Eight people arrested for allegedly assisting fugitive who gunned down police",
+    "d": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-01T00:28:30.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "US judge pauses planned firing squad execution of Fort Hood attacker",
+    "d": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
+    "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-01T00:21:48.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Alcolumbre parabeniza Geraldo Alckmin após vice-presidente ser indicado a ministro da Segurança Pública",
+    "d": "Os presidentes da Câmara, Hugo Motta, e do Senado, Davi Alcolumbre, junto com Geraldo Alckmin Pedro Gontijo/Senado O presidente do Senado e do Congresso, Davi Alcolumbre (União-AP), parabenizou o vice-presidente Geral…",
+    "link": "https://g1.globo.com/politica/noticia/2026/11/30/alcolumbre-parabeniza-geraldo-alckmin-apos-vice-presidente-ser-indicado-a-ministro-da-seguranca-publica.ghtml",
+    "time": "2026-11-30T23:36:14.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "BRB assina acordo de confidencialidade com Caixa para avaliar possível investimento ou parceria financeira",
+    "d": "Sede do Banco de Brasília (BRB), na capital TV Globo O Banco de Brasília (BRB) informou, em notícia de fato, nesta segunda-feira (30) que assinou um acordo de confidencialidade com a Caixa Econômica Federal para avali…",
+    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/30/brb-assina-acordo-de-confidencialidade-com-caixa-para-avaliar-possivel-investimento-ou-parceria-financeira.ghtml",
+    "time": "2026-11-30T23:34:08.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Em 14 anos à frente do governo de SP, Alckmin lidou com facções criminosas; homicídios caíram no período",
+    "d": "O vice-presidente da República, Geraldo Alckmin Cadu Gomes/VPR Lula e Alckmin em cerimônia Ricardo Stuckert/PR Anunciado pelo governo do presidente Luiz Inácio Lula da Silva (PT) como futuro ministro da Segurança Públ…",
+    "link": "https://g1.globo.com/politica/noticia/2026/11/30/no-governo-de-sp-por-14-anos-alckmin-combateu-acoes-de-faccoes-criminosas-e-reduziu-indices-de-homicidios-no-estado.ghtml",
+    "time": "2026-11-30T22:12:40.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Lula anuncia Geraldo Alckmin como ministro da Segurança Pública",
+    "d": "O vice-presidente da República, Geraldo Alckmin. Cadu Gomes/VPR O presidente Luiz Inácio Lula da Silva (PT) anunciou, nesta segunda-feira (30), que o vice-presidente da República, Geraldo Alckmin, será o novo ministro…",
+    "link": "https://g1.globo.com/politica/noticia/2026/11/30/lula-anuncia-geraldo-alckmin-como-ministro-da-seguranca-publica.ghtml",
+    "time": "2026-11-30T22:09:34.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Estonia's border shutdown with Russia poses dilemma for families",
+    "d": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+    "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T22:03:24.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Primeira Turma do STF tem maioria para manter medidas cautelares impostas a Flávio Bolsonaro",
+    "d": "Flávio Bolsonaro desembarca nos EUA Eva Marie Uzcategui/Reuters Primeira Turma do Supremo Tribunal Federal (STF) formou maioria para manter as medidas cautelares impostas ao senador Flávio Bolsonaro (PL-RJ), o proibin…",
+    "link": "https://g1.globo.com/politica/noticia/2026/11/30/primeira-turma-do-stf-tem-maioria-para-manter-medidas-cautelares-impostas-a-flavio-bolsonaro.ghtml",
+    "time": "2026-11-30T21:58:00.000Z"
   },
   {
     "cat": "internacional",
     "src": "The Guardian",
-    "h": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-    "d": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where t…",
-    "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-    "time": "2026-11-30T12:03:53.000Z"
+    "h": "Trump officials warn US companies of China risks amid Nvidia scandal",
+    "d": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that rec…",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+    "time": "2026-11-30T21:23:57.000Z"
   },
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Do primeiro contato à assinatura: as etapas da compra de um apartamento MRV",
-    "d": "Da escolha do imóvel à formalização dos contratos, a compra passa por simulação, avaliação de crédito, reserva da unidade e envio de documentos; entenda o que acontece em cada fase e qual é a participação do comprador.",
-    "link": "https://www.cnnbrasil.com.br/economia/money/negocios/do-primeiro-contato-a-assinatura-as-etapas-da-compra-de-um-apartamento-mrv/",
-    "time": "2026-11-30T12:00:42.000Z"
+    "src": "G1",
+    "h": "Em ato pela igualdade racial, Lula ouve pedidos de ministra negra no STF",
+    "d": "Em ato pela igualdade racial, Lula ouve pedidos de ministra negra no STF Integrantes do movimento negro participaram nesta segunda-feira (30) de uma cerimônia no Palácio do Planalto pela igualdade racial e cobraram do…",
+    "link": "https://g1.globo.com/politica/noticia/2026/11/30/em-ato-pela-igualdade-racial-lula-ouve-pedidos-de-ministra-negra-no-stf.ghtml",
+    "time": "2026-11-30T21:12:31.000Z"
   },
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Café brasileiro conquista compradores internacionais",
-    "d": "Sistema CNA/Senar aproxima produtores de empresas estrangeiras e promove iniciativas de qualificação e competitividade na Semana Internacional do Café 2026",
-    "link": "https://www.cnnbrasil.com.br/branded-content/nacional/cafe-brasileiro-conquista-compradores-internacionais/",
-    "time": "2026-11-30T12:00:30.000Z"
+    "src": "G1",
+    "h": "Quarto mandato: Lula fala em mudar 'patamar' e em tratar mais da agenda econômica",
+    "d": "Presidente da República, Luiz Inácio Lula da Silva, durante 1ª Reunião do Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos (CIMCE), no Palácio do Planalto, Brasília - DF Ricardo Stuckert O p…",
+    "link": "https://g1.globo.com/politica/noticia/2026/11/30/quarto-mandato-lula-fala-em-mudar-patamar-e-em-tratar-mais-da-agenda-economica.ghtml",
+    "time": "2026-11-30T20:51:53.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+    "d": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+    "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T20:25:07.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Deborah Secco diz que 'Bruna Surfistinha 2' é sua despedida de personagens do tipo: 'Foi no set, junto da minha filha, que entendi que não quero mais'",
+    "d": "Atriz convidou a filha, de 10 anos, para ir ao set de filmagens. 'Para que ela se lembre do quanto o set era respeitoso, do quanto eu era feliz trabalhando e de que aquilo era o meu ofício', diz.",
+    "link": "https://www.bbc.com/portuguese/articles/cmqlq9k4dv06o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T20:23:09.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "O 'cogumelo mágico sombrio e psicodélico' descoberto por estudante nos EUA",
+    "d": "A curiosidade de um estudante sobre um modesto e pequeno cogumelo marrom levou a uma descoberta que mudou o conhecimento dos cientistas sobre os fungos.",
+    "link": "https://www.bbc.com/portuguese/articles/cwg5r1e7yvn0o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T20:09:26.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
+    "d": "Opposition leader sets out blueprint for her country’s future after returning from exile Venezuela’s main opposition leader, María Corina Machado, called on millions of fellow citizens to return home as she launched h…",
+    "link": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+    "time": "2026-11-30T19:51:44.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "O nobre e a plebeia: por que casamento de 'príncipe' brasileiro sacudiu as tradições da antiga família imperial",
+    "d": "Casamento de Rafael de Orleans e Bragança com aristocrata italiana reacende disputa histórica sobre regras de sucessão e expõe divergências dentro da antiga família imperial brasileira.",
+    "link": "https://www.bbc.com/portuguese/articles/cqly4z27d4e0o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T19:48:02.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Moraes autoriza ex-comandante do Exército condenado pela trama golpista a fazer Enem em Brasília",
+    "d": "Ex-ministro Paulo Sérgio Nogueira chega ao julgamento da trama golpista. Jorge Silva/Reuters O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorizou o ex-comandante do Exército Paulo Sérgio Noguei…",
+    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/30/moraes-autoriza-ex-comandante-do-exercito-condenado-pela-trama-golpista-a-fazer-enem-em-brasilia.ghtml",
+    "time": "2026-11-30T19:37:33.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+    "d": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+    "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T19:37:09.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "What Spain's election means for Europe",
+    "d": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+    "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T19:23:04.000Z"
   },
   {
     "cat": "economia",
     "src": "G1",
-    "h": "Dólar abre em alta nesta segunda-feira, com dados econômicos e exterior no foco",
-    "d": "Entenda o que faz o preço do dólar subir ou cair 9 O dólar abriu a sessão desta segunda-feira (30) em alta, com avanço de 0,80% perto das 9h, cotado a R$ 5,5589. Já as negociações do Ibovespa, principal índice da bols…",
-    "link": "https://g1.globo.com/economia/noticia/2026/11/30/dolar-ibovespa.ghtml",
-    "time": "2026-11-30T12:00:26.000Z"
+    "h": "Dívida pública federal cresce R$ 117 bi em outubro e atinge R$ 9,5 trilhões no ano",
+    "d": "Tesouro Nacional Ministério da Fazenda/Reprodução A dívida pública federal cresceu R$ 117,62 bilhões somente em outubro de 2026, uma alta de 1,25%, atingindo R$ 9,5 trilhões, informou nesta segunda-feira (30) a Secret…",
+    "link": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml",
+    "time": "2026-11-30T19:11:26.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "PF indicia Vorcaro e outras 13 pessoas no inquérito da 'Turma'",
+    "d": "PF indicia Vorcaro e outras 13 pessoas no inquérito da Turma A Polícia Federal (PF) indiciou nesta segunda-feira (30) Daniel Vorcaro e outras 13 pessoas no inquérito sobre a \"Turma\", grupo ligado ao banqueiro, suspeit…",
+    "link": "https://g1.globo.com/politica/noticia/2026/11/30/pf-indicia-vorcaro-e-outras-13-pessoas-no-inquerito-da-turma.ghtml",
+    "time": "2026-11-30T19:02:49.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+    "d": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+    "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T18:41:40.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Meta glasses thief gave himself away by recording his face, Canadian police say",
+    "d": "Police say they got a ‘clear view’ of a man who allegedly stole smart glasses after he recorded a video of his face Police in Canada say they got a “clear view” of a man whose ploy to swipe a pair of Meta smart glasse…",
+    "link": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+    "time": "2026-11-30T18:21:19.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Brasil tem pior outubro na geração de novos empregos durante governo Lula",
+    "d": "O presidente Luiz Inácio Lula da Silva e o ministro do Trabalho e Emprego, Luiz Marinho, durante cerimônia de assinatura das regras sobre a escala 5x2 TV Brasil/Reprodução O Brasil registrou a menor quantidade de nova…",
+    "link": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml",
+    "time": "2026-11-30T17:43:23.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+    "d": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+    "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T17:12:42.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Agência de cibersegurança alemã investiga se criptografia usada por bancos foi comprometida",
+    "d": "A cibersegurança continua sendo uma preocupação. Freepik O Escritório Federal de Segurança da Informação da Alemanha (BSI) informou nesta segunda-feira (30) que seus especialistas em criptografia investigam alegações…",
+    "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/ciberseguranca-criptografia.ghtml",
+    "time": "2026-11-30T17:06:53.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
+    "d": "Ministro da Fazenda escolhido por Lula, Luiz Carlos Trabuco fez sua carreira no Bradesco e tem sido comparado a Joaquim Levy, que ocupou a pasta por apenas 11 meses no governo Dilma.",
+    "link": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T16:04:53.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
+    "d": "Investigation will look into if private equity investments into $40bn US market have increased costs to families California’s new consumer agency has opened an investigation into whether private equity’s multibillion-…",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
+    "time": "2026-11-30T16:00:01.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+    "d": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+    "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T15:46:43.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Court rejects Sarkozy appeal in Libya campaign financing case",
+    "d": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+    "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T15:42:06.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Quem é Santiago Abascal, que levou direita radical ao centro da política espanhola com discurso contra imigração",
+    "d": "O presidente do partido espanhol de direita radical Vox, Santiago Abascal, cresceu no País Basco ameaçado pelo ETA e criou seu partido há pouco mais de uma década.",
+    "link": "https://www.bbc.com/portuguese/articles/ckg5r1er73ejo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T15:19:53.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Xi Jinping invites Kim Jong-un to China for state visit",
+    "d": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries r…",
+    "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+    "time": "2026-11-30T15:10:33.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "4 movimentos que você deve evitar para manter sua coluna saudável",
+    "d": "A nossa coluna é a principal estrutura do corpo humano. Ainda assim, costumamos dedicar pouca atenção a ela — até que surgem os problemas.",
+    "link": "https://www.bbc.com/portuguese/articles/cr4gn0l4l226o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T13:53:14.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo",
+    "d": "Poder de decisão do partido da direita radical dependerá das pastas que conseguir negociar com o PP.",
+    "link": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-11-30T12:40:37.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
+    "d": "‘Earth’s most customer-centric company’ faces allegations of price fixing and consumer rip-offs Paul Saunders believed in Amazon. Thanks to the online shopping giant, his home goods business had transformed from a gar…",
+    "link": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
+    "time": "2026-11-30T12:00:53.000Z"
   },
   {
     "cat": "brasil",
@@ -144,12 +504,12 @@
     "time": "2026-11-30T11:36:38.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Lula reverte expectativas negativas com escolha de Trabuco, mas terá que acertar novas medidas fiscais",
-    "d": "Lula tem desgaste de credibilidade para conduzir um ajuste fiscal, dizem analistas, agravado por seu pacote eleitoral com impacto bilionário nas contas públicas EPA/Shutterstock O presidente Luiz Inácio Lula da Silva…",
-    "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/11/30/lula-reverte-expectativas-negativas-com-escolha-de-trabuco-mas-tera-que-acertar-novas-medidas-fiscais.ghtml",
-    "time": "2026-11-30T10:53:41.000Z"
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+    "d": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang, the recently reinstated CEO of Nvidia, is set to face questions from lawmakers this week a…",
+    "link": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+    "time": "2026-11-30T11:00:58.000Z"
   },
   {
     "cat": "brasil",
@@ -161,227 +521,11 @@
   },
   {
     "cat": "internacional",
-    "src": "BBC News",
-    "h": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-    "d": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
-    "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T10:37:42.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Modi revives bill to dramatically redraw India's political map",
-    "d": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T10:07:27.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Kim Jong Un to visit China, says state media",
-    "d": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T09:53:36.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Powerful Alaska earthquake prompts brief tsunami warning",
-    "d": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
-    "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T09:52:09.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo",
-    "d": "Poder de decisão do partido da direita radical dependerá das pastas que conseguir negociar com o PP.",
-    "link": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T09:37:07.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Xi Jinping invites Kim Jong-un to China for state visit",
-    "d": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries h…",
-    "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-    "time": "2026-11-30T09:13:58.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
-    "d": "Novo ministro da Fazenda nomeado por Lula, Luiz Carlos Trabuco, tem sido comparado a Joaquim Levy, que ocupou a pasta por apenas 11 meses no governo Dilma.",
-    "link": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T08:36:36.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Brazil legend Neymar passes 500 career goals",
-    "d": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T08:07:46.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "O que muda para brasileiros se direita radical entrar no governo espanhol pela primeira vez?",
-    "d": "O Vox, partido de direita radical com forte discurso anti-imigração, tem chances de integrar o governo nacional pela primeira vez em aliança com o PP, o grande vitorioso das eleições deste domingo.",
-    "link": "https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T08:03:24.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Conservadores vencem na Espanha e podem governar com direita radical pela primeira vez",
-    "d": "Partido Popular (PP), liderado por Alberto Núñez Feijóo, será a principal força do Parlamento e poderá alcançar maioria com Vox, da direita radical; pleito teve participação recorde e era acompanhado com grande expect…",
-    "link": "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T08:02:31.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-    "d": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
-    "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T06:29:34.000Z"
-  },
-  {
-    "cat": "internacional",
     "src": "The Guardian",
     "h": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
     "d": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) app…",
     "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
     "time": "2026-11-30T05:00:30.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Ela notou que não tinha professoras negras na faculdade e criou negócio para mudar cenário no Direito",
-    "d": "Negócio criado para preparar mulheres negras para concursos jurídicos soma mais de 700 aprovações Em um país onde, nos quase 140 anos de história do Supremo Tribunal Federal, apenas três mulheres foram indicadas para…",
-    "link": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/11/30/ela-notou-que-nao-tinha-professoras-negras-na-faculdade-e-criou-negocio-para-mudar-cenario-no-direito.ghtml",
-    "time": "2026-11-30T05:00:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Luiz Carlos Trabuco: o que pensa o escolhido de Lula para comandar a economia - O Assunto #1855",
-    "d": "Atual presidente do Conselho de Administração do Bradesco, Luiz Carlos Trabuco é, há pelo menos duas décadas, uma das vozes mais importantes da economia brasileira. Neste período, ele participou do debate público para…",
-    "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/11/30/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-1855.ghtml",
-    "time": "2026-11-30T03:30:01.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Blaze at Hong Kong warehouse triggers probe and inspections",
-    "d": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
-    "link": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-30T03:06:39.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Após prorrogação, inscrições para concurso do IBGE com 27 mil vagas terminam nesta segunda",
-    "d": "IBGE Tocantins Helena Pontes/Agência IBGE Notícias Após terem sido prorrogadas, as inscrições para o processo seletivo temporário do Instituto Brasileiro de Geografia e Estatística (IBGE), que vai contratar profission…",
-    "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/11/30/inscricoes-para-concurso-do-ibge.ghtml",
-    "time": "2026-11-30T03:00:02.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Violência doméstica: 26 mil agressores usaram tornozeleira no primeiro semestre; monitoramento aumentou 191% de janeiro a junho",
-    "d": "Dados da Secretaria Nacional de Políticas Penais (Senappen) do Ministério da Justiça mostram que 26.529 pessoas usaram tornozeleiras eletrônicas em razão de medidas protetivas de urgência relacionadas à violência domé…",
-    "link": "https://g1.globo.com/politica/noticia/2026/11/30/violencia-domestica-26-mil-agressores-usaram-tornozeleira-no-primeiro-semestre-monitoramento-aumentou-191percent-de-janeiro-a-junho.ghtml",
-    "time": "2026-11-30T03:00:01.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "De fora do ajuste fiscal, emendas parlamentares devem crescer R$ 7,8 bilhões em 2027",
-    "d": "A primeira versão do relatório da Lei Orçamentária Anual (PLOA) da União publicado na quinta-feira (26) pelo senador Eduardo Braga (MDB-AM), prevê a destinação de R$ 57,5 bilhões para as emendas parlamentares, sejam e…",
-    "link": "https://g1.globo.com/politica/noticia/2026/11/30/de-fora-do-ajuste-fiscal-emendas-parlamentares-devem-crescer-r-78-bilhoes-em-2027.ghtml",
-    "time": "2026-11-30T03:00:01.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "13º salário: prazo para receber 1ª parcela ou parcela única termina nesta segunda-feira",
-    "d": "13º salário Marcello Casal Jr./Agência Brasil O prazo para o pagamento da primeira parcela ou da parcela única do 13º salário termina nesta segunda-feira (30). Conhecido como um “salário extra”, o benefício é garantid…",
-    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/30/13o-salario-prazo-para-receber.ghtml",
-    "time": "2026-11-30T03:00:01.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Musetti leads Italy to fourth straight Davis Cup",
-    "d": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
-    "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T23:53:23.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "O paradoxo de Alberto Núñez Feijóo, o político moderado que precisa da direita radical para virar primeiro-ministro",
-    "d": "Feijóo construiu toda a sua trajetória política apresentando-se como um gestor moderado, mas, para obter os votos necessários no Parlamento e ser confirmado como primeiro-ministro, terá de negociar com o Vox, de direi…",
-    "link": "https://www.bbc.com/portuguese/articles/c8wy5k3n2n4zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T23:38:29.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Valdemar cancela reunião com Lula e diz que PL não fará parte da base do governo",
-    "d": "O presidente nacional do PL, Valdemar Costa Neto Beto Barata/PL/Divulgação O presidente nacional do PL, Valdemar Costa Neto, anunciou ao blog neste domingo (29) o cancelamento da reunião com o presidente Luiz Inácio L…",
-    "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml",
-    "time": "2026-11-29T22:09:26.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-    "d": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-    "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T21:25:49.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Harry Styles fan injured after falling from balcony at concert",
-    "d": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-    "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T21:00:57.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Como a imprensa sensacionalista do século 19 transformou em mito Jack, o Estripador",
-    "d": "Os crimes ocorreram em uma Londres marcada pelo surgimento da imprensa sensacionalista, dos pasquins com histórias macabras e dos romances de mistério.",
-    "link": "https://www.bbc.com/portuguese/articles/c95y1kn2z2k1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T18:58:14.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Fachin chama de 'inadequada' possibilidade de indicar a Lula nomes para compor o STF",
-    "d": "Sessão plenária do STF. Em destaque na foto, Edson Fachin, presidente do STF Alejandro Zambrana/STF O presidente do Supremo Tribunal Federal (STF), Edson Fachin, afirmou neste domingo (29) que considera inadequada a p…",
-    "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
-    "time": "2026-11-29T18:33:54.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-    "d": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-    "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T17:36:28.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Por que o caçador que sobreviveu a um ataque de urso e inspirou filme com DiCaprio ainda fascina historiadores",
-    "d": "Hugh Glass sobreviveu a um ataque brutal de urso. Sua história foi tema do filme 'O Regresso', ganhador do Oscar.",
-    "link": "https://www.bbc.com/portuguese/articles/cw987d8plejzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T16:39:04.000Z"
   },
   {
     "cat": "internacional",
@@ -393,43 +537,11 @@
   },
   {
     "cat": "economia",
-    "src": "G1",
-    "h": "Mega-Sena 3092 acumula e prêmio vai a R$ 88 milhões; confira os números sorteados",
-    "d": "Mega-Sena, concurso 3092: confira os números sorteados O sorteio do concurso 3.092 da Mega-Sena foi realizado na manhã deste domingo (29), em São Paulo. O prêmio para as apostas que acertassem as seis dezenas era esti…",
-    "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml",
-    "time": "2026-11-29T14:50:44.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-    "d": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-29T14:47:03.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Edinho diz que Lula dialoga com todos, mas que anistia a golpistas é inegociável para o PT",
-    "d": "O presidente nacional do PT, Edinho Silva. Divulgação Um dia depois de o presidente do PL, Valdemar Costa Neto, confirmar que vai se reunir com o presidente Lula na próxima terça-feira, revelado pelo blog, e afirmar q…",
-    "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/edinho-diz-que-lula-dialoga-com-todos-mas-que-anistia-a-golpistas-e-inegociavel-para-o-pt.ghtml",
-    "time": "2026-11-29T13:33:28.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Lula participa de corrida do MEC e diz que vai continuar investindo em educação no quarto mandato: 'Será o mandato da minha vida'",
-    "d": "Lula deve anunciar ministros nos próximos dias O presidente Luiz Inácio Lula da Silva (PT) participou de uma corrida e caminhada do Ministério da Educação (MEC) em Brasília neste domingo (29). Após o evento, o preside…",
-    "link": "https://g1.globo.com/politica/noticia/2026/11/29/lula-participa-de-corrida-do-mec-e-diz-que-vai-continuar-investindo-em-educacao-no-quarto-mandato-sera-o-mandato-da-minha-vida.ghtml",
-    "time": "2026-11-29T13:10:14.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Associação Brasileira de Alzheimer reage à fala de Lula sobre FHC: 'Pessoa com demência vive e merece viver com dignidade'",
-    "d": "Lula comenta saúde de FHC e chama de 'morto-vivo' A Associação Brasileira de Alzheimer (ABRAz) reagiu à declaração do presidente Luiz Inácio Lula da Silva (PT) sobre o estado de saúde do ex-presidente Fernando Henriqu…",
-    "link": "https://g1.globo.com/saude/noticia/2026/11/29/associacao-brasileira-de-alzheimer-reage-a-fala-de-lula-sobre-fhc.ghtml",
-    "time": "2026-11-29T11:04:24.000Z"
+    "src": "The Guardian",
+    "h": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+    "d": "It seems inevitable that AI will force companies like Gund’s in St Louis to cut staff. But tech replaces jobs, not people The Gund Company is a St Louis manufacturer that has gone more than 75 years without laying off…",
+    "link": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+    "time": "2026-11-29T15:00:11.000Z"
   },
   {
     "cat": "economia",
@@ -440,46 +552,6 @@
     "time": "2026-11-29T11:00:07.000Z"
   },
   {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Prazo para renegociar dívidas com Ibama termina em 30 de novembro",
-    "d": "Servidor do Ibama Divulgação/Ibama Termina na segunda-feira (30) o prazo para renegociar dívidas com o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) em todo o país. A medida vale par…",
-    "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/prazo-para-renegociar-dividas-com-ibama-termina-em-30-de-novembro.ghtml",
-    "time": "2026-11-29T10:30:00.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Viajantes relaxam e contemplam a beleza de cachoeiras do oeste paulista",
-    "d": "Viajantes relaxam e contemplam a beleza de cachoeiras do oeste paulista Nosso Campo Em Iepê (SP), uma cachoeira escondida entre plantações de soja atrai turistas que buscam tranquilidade e beleza rural. Mensalmente, 4…",
-    "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/viajantes-relaxam-e-contemplam-a-beleza-de-cachoeiras-do-oeste-paulista.ghtml",
-    "time": "2026-11-29T10:30:00.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Produtores de abacaxi do noroeste paulista reclamam de baixa margem de lucro",
-    "d": "Produtores de abacaxi do noroeste paulista reclamam de baixa margem de lucro Reprodução / TV TEM Agricultores de Guaraçaí (SP), maior polo produtor de abacaxi do estado, enfrentam dificuldades para obter lucro no fim…",
-    "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/produtores-de-abacaxi-do-noroeste-paulista-reclamam-de-baixa-margem-de-lucro.ghtml",
-    "time": "2026-11-29T10:30:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Atrasos, contratos em risco e até falha de segurança: entenda crise do BRB com tribunais",
-    "d": "Sede do Banco de Brasília (BRB), na capital TV Globo Além da crise envolvendo as operações com o Banco Master, o Banco de Brasília (BRB) enfrenta questionamentos sobre contratos para administrar depósitos judiciais de…",
-    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/29/atrasos-contratos-em-risco-e-ate-falha-de-seguranca-entenda-crise-do-brb-com-tribunais.ghtml",
-    "time": "2026-11-29T04:06:52.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Reforma do Judiciário: mudança dependerá de acordo entre Lula e novo Congresso, dizem especialistas",
-    "d": "A Justiça, escultura localizada em frente ao palácio do Supremo Tribunal Federal (STF) Gustavo Moreno/STF Uma nova reforma do Judiciário deve entrar na agenda do novo governo Lula. A implementação das mudanças, porém,…",
-    "link": "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
-    "time": "2026-11-29T03:00:00.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "The Guardian",
     "h": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
@@ -488,28 +560,12 @@
     "time": "2026-11-28T21:47:53.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Por que clínica dedicada a reavaliar diagnósticos de TDAH e autismo está gerando controvérsias",
-    "d": "Embora muitas pessoas considerem permanentes os diagnósticos de TDAH ou autismo, uma clínica financiada pelo governo na Suécia está reavaliando pessoas que sentem que as condições não as representam.",
-    "link": "https://www.bbc.com/portuguese/articles/c69w9dvnrnxro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-11-28T21:18:11.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "The Guardian",
     "h": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
     "d": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories…",
     "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
     "time": "2026-11-28T18:44:41.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-    "d": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village…",
-    "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-    "time": "2026-11-28T16:00:44.000Z"
   },
   {
     "cat": "comercio",
@@ -526,14 +582,6 @@
     "d": "Autodeclarado comunista radical, Jones Manoel critica ajuste nas contas feito por governo Lula e faz alerta sobre risco de repetir \"erros\" do governo de Dilma Rousseff.",
     "link": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss",
     "time": "2026-11-28T13:31:27.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Argentina fails to block oil drilling off Falkland Islands",
-    "d": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires fa…",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-    "time": "2026-11-28T13:22:10.000Z"
   },
   {
     "cat": "economia",
@@ -582,37 +630,5 @@
     "d": "Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’ Trump proposing new tariffs on 14 partners including China and EU Beijing has said it reserves the right…",
     "link": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
     "time": "2026-11-26T12:00:22.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Judge blocks Brendan Carr-led FCC from taking any further action against ABC’s licenses",
-    "d": "Federal judge Loren L AliKhan grants preliminary injunction in ABC’s favor after network sued FCC in August The federal judge Loren L AliKhan on Wednesday granted a preliminary injunction blocking the Brendan Carr-led…",
-    "link": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses",
-    "time": "2026-11-26T02:52:47.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-    "d": "Blaze on ring road surrounding Egyptian capital injures at least 21 people and leaves cars and motorcycles charred A crash involving a fuel tanker ignited a huge fire on a highway surrounding Cairo on Wednesday, killi…",
-    "link": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
-    "time": "2026-11-26T00:39:10.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "US inflation hits highest since May after prices climb 3.8% over the last year",
-    "d": "Rise occurs amid soaring energy prices, according to last inflation reading before a crucial Fed board meeting The sell-off in US tech stocks continued on Wednesday as investors reacted to continued concern over the A…",
-    "link": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation",
-    "time": "2026-11-25T15:46:15.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-    "d": "Alain Throo, insurance executive based in London, reportedly gored and later died on hike near Mount Cameroon national park A Swiss tourist has been killed and British and American tourists have been injured when a gr…",
-    "link": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
-    "time": "2026-11-25T14:03:18.000Z"
   }
 ]
