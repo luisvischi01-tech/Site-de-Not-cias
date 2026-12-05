@@ -1,27 +1,251 @@
 [
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Ted Bundy: Investigadores identificam vítima 37 anos depois de assassinato",
-    "d": "Tubo preservado desde 1978 permitiu extrair DNA do assassino em série e esclarecer homicídio ocorrido em Utah em 1974",
-    "link": "https://www.cnnbrasil.com.br/internacional/avanco-na-tecnologia-de-dna-relaciona-novo-homicidio-a-ted-bundy/",
-    "time": "2026-12-05T09:00:54.000Z"
+    "src": "BBC News Brasil",
+    "h": "O experimento que tentou criar um 'supercão' — e por que fracassou",
+    "d": "Na década de 1940, no Estado americano do Maine, um grupo de cientistas construiu uma Escola de Cachorros — uma enorme instalação destinada a criar um \"supercão\". Mas os planos não saíram conforme o previsto.",
+    "link": "https://www.bbc.com/portuguese/articles/c37029d7qkr2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T18:18:08.000Z"
   },
   {
     "cat": "brasil",
     "src": "CNN Brasil",
-    "h": "Ansiedade crônica causa inflamação? Kalil e psiquiatras explicam quadro",
-    "d": "Em entrevista ao CNN Sinais Vitais, especialistas contam como ansiedade eleva marcadores inflamatórios, afeta o cérebro e pode ser confundida com infarto",
-    "link": "https://www.cnnbrasil.com.br/saude/ansiedade-cronica-causa-inflamacao-kalil-e-psiquiatras-explicam-quadro/",
-    "time": "2026-12-05T09:00:34.000Z"
+    "h": "Google divulgou propaganda eleitoral e descumpriu regras do TSE, diz estudo",
+    "d": "Justiça determina que plataformas digitais se credenciem para vender serviços de propaganda nas redes, além de exigir regras de transparência para conteúdos impulsionados; pesquisa é do laboratório NetLab da UFRJ",
+    "link": "https://www.cnnbrasil.com.br/eleicoes/google-divulgou-propaganda-eleitoral-e-descumpriu-regras-do-tse-diz-estudo/",
+    "time": "2026-12-05T18:16:00.000Z"
   },
   {
     "cat": "brasil",
     "src": "CNN Brasil",
-    "h": "Aneurisma cerebral: o que é e quando é possível tratar antes do rompimento",
-    "d": "Exames solicitados para investigar dores de cabeça ou problemas de memória podem revelar a dilatação em vasos sanguíneos antes do rompimento",
-    "link": "https://www.cnnbrasil.com.br/saude/aneurisma-cerebral-o-que-e-e-quando-e-possivel-tratar-antes-do-rompimento/",
-    "time": "2026-12-05T09:00:09.000Z"
+    "h": "Conitec aprova novo protocolo para tratamento de câncer de pulmão",
+    "d": "Documento substitui diretrizes de 2014 e prevê ampliação de exames, inclusão de medicamentos e medidas de reabilitação; Brasil deve registrar 35,3 mil novos casos por ano até 2028",
+    "link": "https://www.cnnbrasil.com.br/saude/conitec-aprova-novo-protocolo-para-tratamento-de-cancer-de-pulmao/",
+    "time": "2026-12-05T18:13:30.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "d": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T18:08:07.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Secretário do Comércio dos EUA entra na mira de senadores sobre caso Nvidia",
+    "d": "Integrantes de comissão no Senado americano ameaçaram intimar Howard Lutnick, caso ele se recusasse prestar esclarecimentos abertos sobre o escândalo envolvendo o CEO Jensen Huang",
+    "link": "https://www.cnnbrasil.com.br/internacional/secretario-do-comercio-dos-eua-entra-na-mira-de-senadores-sobre-caso-nvidia/",
+    "time": "2026-12-05T18:02:50.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Faixa de Gaza emite alerta de emergência por surto de meningite",
+    "d": "Casos da doença subiram até dez vezes acima do normal devido ao colapso do saneamento e à superlotação dos acampamentos",
+    "link": "https://www.cnnbrasil.com.br/internacional/gaza-emite-alerta-de-emergencia-apos-surto-de-meningite/",
+    "time": "2026-12-05T18:00:45.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Mercosul deve seguir regras para driblar ameaças tarifárias, diz professora",
+    "d": "Em entrevista ao CNN Agora, especialista da Unifesp analisa discurso de Lula na Cúpula do Mercosul e defende manutenção da união aduaneira diante das pressões americanas",
+    "link": "https://www.cnnbrasil.com.br/internacional/mercosul-deve-seguir-regras-para-driblar-ameacas-tarifarias-diz-professora/",
+    "time": "2026-12-05T17:58:19.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
+    "d": "Mercado de criptomoedas derrete e perde US$ 200 bilhões em um dia; bitcoin se aproxima dos US$ 40 mil Jornal Nacional/ Reprodução O mercado de criptomoedas perdeu US$ 242 bilhões em menos de 24 horas depois que o gove…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
+    "time": "2026-12-05T17:51:06.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Binance anuncia US$ 10 milhões para preparar setor contra ameaças da IA",
+    "d": "Agência de Segurança Nacional dos EUA alertou que descobertas recentes feitas por empresas líderes em IA representavam uma “ameaça significativa” aos sistemas criptográficos",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/binance-anuncia-us-10-milhoes-para-preparar-setor-contra-ameacas-da-ia/",
+    "time": "2026-12-05T17:48:04.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
+    "d": "Enquanto novas infecções cresceram 25% na América Latina entre 2010 e 2025, o Brasil registrou, pela primeira vez em 40 anos, queda simultânea de novas infecções, casos de aids e mortalidade. Dados nacionais, porém, r…",
+    "link": "https://www.bbc.com/portuguese/articles/cw23jekdnmexo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T17:47:07.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Sobrinho de Doca, chefão do CV, é preso pelo Bope na Cidade de Deus (RJ)",
+    "d": "Suspeito foi detido durante operação da polícia na madrugada deste sábado (4); segundo a Polícia Militar, homem tem 47 anotações criminais",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/sobrinho-de-doca-chefao-do-cv-e-preso-pelo-bope-na-cidade-de-deus-rj/",
+    "time": "2026-12-05T17:41:43.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "El Niño e El Niño costeiro causam enchentes no norte do Peru",
+    "d": "Aquecimento das águas do Oceano Pacífico provoca temporais no norte do país e mobiliza autoridades locais; moradores das áreas afetadas foram resgatados por barco",
+    "link": "https://www.cnnbrasil.com.br/internacional/el-nino-e-el-nino-costeiro-causam-enchentes-no-norte-do-peru/",
+    "time": "2026-12-05T17:37:24.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "'Não há como se preparar': os relatos de americanos que testemunharam execuções por fuzilamento",
+    "d": "A execução por fuzilamento do autor do ataque em Fort Hood, marcada para sábado, será a primeira execução militar por fuzilamento desde 1945.",
+    "link": "https://www.bbc.com/portuguese/articles/cm702k99n1e4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T17:33:31.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Vou matar o criminoso e ressuscitar o homem, diz Cleitinho sobre segurança",
+    "d": "Governador eleito de Minas Gerais disse que não vai \"recuar\" e que será \"pior que o Bukele\" em sistema prisional",
+    "link": "https://www.cnnbrasil.com.br/politica/vou-matar-o-criminoso-e-ressuscitar-o-homem-diz-cleitinho-sobre-seguranca/",
+    "time": "2026-12-05T17:22:43.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "GP de Abu Dhabi: Hadjar conquista primeira pole da carreira na Fórmula 1",
+    "d": "Prova será disputada a partir das 10h (de Brasília), no Circuito de Yas Marina, pela última corrida da temporada",
+    "link": "https://www.cnnbrasil.com.br/esportes/automobilismo/gp-de-abu-dhabi-hadjar-conquista-primeira-pole-da-carreira-na-formula-1/",
+    "time": "2026-12-05T17:14:09.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Autor de ataque nos EUA tenta recurso de última hora para barrar execução",
+    "d": "Nidal Hasan foi condenado à morte pelo ataque que matou 13 pessoas na base de Fort Hood em 2009; ele deve ser executdo por fuzilamento nas próximas horas",
+    "link": "https://www.cnnbrasil.com.br/internacional/autor-de-ataque-nos-eua-tenta-recurso-de-ultima-hora-para-barrar-execucao/",
+    "time": "2026-12-05T17:07:08.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Moraes pede vista e suspende julgamento sobre escola cívico-militar em SP",
+    "d": "Placar no STF está empatado em 1 a 1; ações apresentadas por PSOL e PT questionam modelo implementado pelo governo Tarcísio de Freitas",
+    "link": "https://www.cnnbrasil.com.br/politica/moraes-pede-vista-e-suspende-julgamento-sobre-escola-civico-militar-em-sp/",
+    "time": "2026-12-05T17:03:32.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Trump renames California forest after film star John Wayne",
+    "d": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+    "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T16:59:38.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Como você pode desenvolver alergias depois de adulto",
+    "d": "É comum pensarmos que as alergias são resultado de falta de sorte na infância ou até antes do nascimento. Mas \"qualquer pessoa, em qualquer momento da vida, pode desenvolver uma nova alergia\", diz a alergista Kelly Co…",
+    "link": "https://www.bbc.com/portuguese/articles/cwm25jv1r3vdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T16:33:12.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Cofundador do Skype e investidor da Anthropic alerta para risco de extinção pela IA",
+    "d": "O bilionário Jaan Tallinn disse à BBC que, se os governos não agirem em relação à inteligência artificial, ele prevê a \"extinção humana nos próximos anos\".",
+    "link": "https://www.bbc.com/portuguese/articles/cqevr7z7wpdmo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T16:00:41.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+    "d": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T15:55:50.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+    "d": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T15:11:37.000Z"
+  },
+  {
+    "cat": "comercio",
+    "src": "BBC News Brasil",
+    "h": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
+    "d": "Em poucos anos, a empresa fabricante de chips cresceu até se tornar uma das empresas de tecnologia mais importantes do mundo. A BBC detalha como tudo isso aconteceu.",
+    "link": "https://www.bbc.com/portuguese/articles/cmlywdjn8j5wo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T15:08:29.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Quem é Nidal Hasan, ex-major que deve ser o 1º militar fuzilado pelas Forças Armadas dos EUA desde 1945",
+    "d": "Nidal Malik Hasan matou 13 soldados desarmados e feriu outros 32 no ataque não relacionado a combate mais mortal já registrado contra uma base militar americana.",
+    "link": "https://www.bbc.com/portuguese/articles/ck8795e395jzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T13:55:43.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+    "d": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a t…",
+    "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+    "time": "2026-12-05T13:01:34.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "d": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T12:28:39.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+    "d": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they ex…",
+    "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+    "time": "2026-12-05T11:00:24.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "d": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T10:59:40.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Brasil precisa de um Ministério do Idoso ou do Cuidado? Como governo Lula deve enfrentar o desafio do envelhecimento",
+    "d": "Proposta de Lula abre debate sobre como organizar políticas para a população idosa sem comprometer a Política Nacional de Cuidados. Especialistas apontam desafios de orçamento e coordenação.",
+    "link": "https://www.bbc.com/portuguese/articles/c84gnv3ww3zzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T10:33:02.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+    "d": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-05T10:04:08.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+    "d": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger. When the artific…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+    "time": "2026-12-05T10:00:24.000Z"
   },
   {
     "cat": "internacional",
@@ -40,92 +264,12 @@
     "time": "2026-12-05T08:42:44.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "d": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-05T08:40:39.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Mutirão nacional faz exames gratuitos de câncer de pele neste sábado (4)",
-    "d": "Ação da Sociedade Brasileira de Dermatologia terá 2 mil médicos voluntários em mais de 100 postos pelo país; pesquisa aponta que 32% dos brasileiros nunca verificam pintas e manchas",
-    "link": "https://www.cnnbrasil.com.br/saude/mutirao-nacional-faz-exames-gratuitos-de-cancer-de-pele-neste-sabado-4/",
-    "time": "2026-12-05T08:30:12.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Futebol feminino: Brasil perde para Japão por 4 a 3 no último jogo de 2026",
-    "d": "Brasileiras buscaram empate no segundo tempo, mas sofreram gol nos minutos finais; amistoso foi o último compromisso da seleção no ano",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-feminino-brasil-perde-para-japao-por-4-a-3-no-ultimo-jogo-de-2026/",
-    "time": "2026-12-05T08:29:04.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Jorginho, do Flamengo, pode pegar gancho de até 4 anos por doping; entenda",
-    "d": "Meio-campista do clube carioca testou positivo em dois exames para diuréticos antes das semifinais da Libertadores contra o Estudiantes",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/jorginho-do-flamengo-pode-pegar-gancho-de-ate-4-anos-por-doping-entenda/",
-    "time": "2026-12-05T08:00:50.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "G1",
     "h": "Um banqueiro na Fazenda: como Trabuco pode ajudar o governo a reduzir o endividamento?",
     "d": "Luiz Carlos Trabuco faz primeiro discurso depois de ser escolhido ministro da Fazenda A escolha de Luiz Carlos Trabuco como ministro da Fazenda repercutiu positivamente no mercado financeiro e entre economistas, que e…",
     "link": "https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml",
     "time": "2026-12-05T08:00:01.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Leilões de baterias contratam quase 3 mil MW e movimentam R$ 20,4 bilhões",
-    "d": "Certames inéditos foram realizados nesta quarta e sexta, contratando 93 projetos em 11 estados, com deságio médio de 53,45%",
-    "link": "https://www.cnnbrasil.com.br/infra/leiloes-de-baterias-contratam-quase-3-mil-mw-e-movimentam-r-204-bilhoes/",
-    "time": "2026-12-05T07:30:14.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Declaração de Lula pode ser mudança de visão sobre Mercosul, diz professora",
-    "d": "Em entrevista ao WW, Denilde Holzhacker, professora de Relações Internacionais da ESPM, afirmou que o Brasil pode estar mudando o seu entendimento sobre o papel do bloco econômico para o país",
-    "link": "https://www.cnnbrasil.com.br/internacional/declaracao-de-lula-pode-ser-mudanca-de-visao-sobre-mercosul-diz-professora/",
-    "time": "2026-12-05T07:15:13.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Às vésperas do Natal, Brasil lidera uso de IA para descoberta de produtos",
-    "d": "Maioria dos brasileiros estão dispostos a usar inteligência artificial para compras de fim de ano, acima de média mundial",
-    "link": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/as-vesperas-do-natal-brasil-lidera-uso-de-ia-para-descoberta-de-produtos/",
-    "time": "2026-12-05T07:10:54.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Lei da Dosimetria: voto de Moraes sinaliza limites à redução de penas",
-    "d": "Embora tenha votado pela validade integral da norma, ministro defende a análise individual da conduta dos condenados e aponta circunstâncias em que as penas pelos crimes da trama golpista poderão continuar sendo somadas",
-    "link": "https://www.cnnbrasil.com.br/politica/lei-da-dosimetria-voto-de-moraes-sinaliza-limites-a-reducao-de-penas/",
-    "time": "2026-12-05T07:05:29.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Planalto tenta mudar regras para agências para ampliar apoio do centrão",
-    "d": "Senado deve analisar na próxima semana projeto que afrouxa restrições a indicações políticas; texto aprovado pela Câmara reduz prazo de quarentena de 36 meses para 30 dias",
-    "link": "https://www.cnnbrasil.com.br/politica/planalto-tenta-mudar-regras-para-agencias-para-ampliar-apoio-do-centrao/",
-    "time": "2026-12-05T07:00:53.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Brasil precisa ir além do combate ao desmatamento, alerta Izabella Teixeira",
-    "d": "No WW Especial, ex-ministra do Meio Ambiente afirma que crise climática já afeta a economia global e defende reposicionamento estratégico do agronegócio diante das mudanças geopolíticas, tecnológicas e comerciais",
-    "link": "https://www.cnnbrasil.com.br/agro/brasil-precisa-ir-alem-do-combate-ao-desmatamento-alerta-izabella-teixeira/",
-    "time": "2026-12-05T07:00:32.000Z"
   },
   {
     "cat": "economia",
@@ -142,14 +286,6 @@
     "d": "Warren Buffett começou a investir com 11 anos — e, ao se aposentar, tinha fortuna de mais de US$ 140 bilhões REUTERS Warren Buffett, o investidor mais famoso do mundo, morreu na terça-feira (1º), aos 96 anos. Ele deix…",
     "link": "https://g1.globo.com/guia/guia-de-compras/lazer/livros/quer-investir-como-warren-buffett-4-livros-e-1-leitura-de-graca-explicam-o-metodo-dele.ghtml",
     "time": "2026-12-05T07:00:01.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "d": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-05T06:57:02.000Z"
   },
   {
     "cat": "internacional",
@@ -190,14 +326,6 @@
     "d": "Sigla em inglês para inteligência artificial. Aly Song/Reuters Surgiram recentemente novos alertas de governos e grandes empresas de tecnologia sobre a segurança de computadores. Desta vez, o assunto é o complexo tema…",
     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml",
     "time": "2026-12-05T06:00:00.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-    "d": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
-    "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-05T05:25:10.000Z"
   },
   {
     "cat": "brasil",
@@ -248,22 +376,6 @@
     "time": "2026-12-05T03:00:00.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "The biggest revelations of Jensen Huang's week in Washington",
-    "d": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-05T02:08:26.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "US Supreme Court will not stop Fort Hood attacker's execution",
-    "d": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-05T02:00:24.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "G1",
     "h": "Lula, Alckmin e Janones participam de jantar do grupo Prerrogativas em São Paulo",
@@ -288,14 +400,6 @@
     "time": "2026-12-05T01:42:21.000Z"
   },
   {
-    "cat": "comercio",
-    "src": "BBC News Brasil",
-    "h": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
-    "d": "Uma importante instalação de pesquisa na cidade fechada de Sarov informou a ocorrência de uma situação de emergência, mas autoridades locais afirmam que não há motivo para preocupação.",
-    "link": "https://www.bbc.com/portuguese/articles/c6vg2plxwnzzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-04T23:13:51.000Z"
-  },
-  {
     "cat": "economia",
     "src": "The Guardian",
     "h": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
@@ -310,14 +414,6 @@
     "d": "Javier Milei fala em cúpula do Mercosul REUTERS A cúpula do Mercosul acabou nesta sexta-feira (4) sem apontar uma conclusão sobre o tema que dominou o encontro: a possibilidade de os países-membros negociarem ou não a…",
     "link": "https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml",
     "time": "2026-12-04T22:18:27.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "China tenta proibir que pessoas se apaixonem por robôs",
-    "d": "As regras propostas buscam impedir que as pessoas se apaixonem por robôs e conter o que as autoridades chamam de 'acompanhamento emocional excessivo'",
-    "link": "https://www.bbc.com/portuguese/articles/c6kgdn0jnqjpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-04T21:15:53.000Z"
   },
   {
     "cat": "economia",
@@ -352,22 +448,6 @@
     "time": "2026-12-04T19:11:53.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "She spent millions on her ex-husband and his family - then they brutally killed her",
-    "d": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-    "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-04T19:02:19.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Jensen Huang admite que chips de IA da Nvidia podem ter entrado ilegalmente na China",
-    "d": "O presidente da Nvidia foi duramente questionado por parlamentares dos EUA sobre o contrabando de chips de IA, seu relacionamento com uma mulher suspeita de ser espiã chinesa e possíveis riscos à segurança nacional.",
-    "link": "https://www.bbc.com/portuguese/articles/c3n0lylvxqqjo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-04T19:00:44.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "G1",
     "h": "Lula acusa Europa de difamar carne do Mercosul para mascarar baixa competitividade",
@@ -400,14 +480,6 @@
     "time": "2026-12-04T18:35:29.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-    "d": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-    "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-04T18:34:47.000Z"
-  },
-  {
     "cat": "economia",
     "src": "The Guardian",
     "h": "World chess president hit with US fraud suit during $2.5m title match his company sponsors",
@@ -424,36 +496,12 @@
     "time": "2026-12-04T18:30:37.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
-    "d": "O governo dos Estados Unidos publicou um alerta para que as empresas atualizem suas medidas de cibersegurança, em resposta aos avanços cada vez mais rápidos da tecnologia.",
-    "link": "https://www.bbc.com/portuguese/articles/cm7021n84pyko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-04T17:16:33.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "'Faltam superlativos para descrevê-lo': o fenômeno El Niño de 2026 torna-se o mais forte já registrado, segundo a ONU",
-    "d": "Chuva frequente e risco de temporais em parte do Centro-Sul e chuva irregular, com períodos prolongados de tempo seco em áreas do Norte, Centro-Oeste e da Bahia estão previstos para os próximos meses.",
-    "link": "https://www.bbc.com/portuguese/articles/c5x2wgnlyl4ko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-04T17:11:45.000Z"
-  },
-  {
     "cat": "economia",
     "src": "The Guardian",
     "h": "Cable channel MS Now reaches last-minute labor deal, avoiding potential strike",
     "d": "Zohran Mamdani had joined with network’s biggest stars in pushing Versant Media management to come to agreement The union representing about 300 writers, producers, bookers and other editorial staffers at the cable ne…",
     "link": "https://www.theguardian.com/media/2026/dec/04/ms-now-reaches-deal-avoiding-employee-strike-zohran-mamdani",
     "time": "2026-12-04T15:37:27.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-    "d": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64…",
-    "link": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-    "time": "2026-12-04T14:46:45.000Z"
   },
   {
     "cat": "internacional",
@@ -496,28 +544,12 @@
     "time": "2026-12-04T12:00:51.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "A nova punição do Vaticano a grupo ultraconservador presente no Brasil: 'Grave ferida na unidade da Igreja'",
-    "d": "O Vaticano confirmou que a ordenação de quatro novos bispos sem autorização do papa Leão 14 representa um 'ato cismático' dentro da Igreja Católica.",
-    "link": "https://www.bbc.com/portuguese/articles/c6y4jg0zgnl3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-04T11:09:02.000Z"
-  },
-  {
     "cat": "economia",
     "src": "The Guardian",
     "h": "Why unhappy US consumers are spending $17.5m every minute",
     "d": "The psychology of money and spending is complicated, so the reason for the gap is complex Americans have never felt worse about the economy, but that hasn’t stopped a rush of spending this holiday season. Consumer sen…",
     "link": "https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy",
     "time": "2026-12-04T11:00:42.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
-    "d": "Algumas das maiores empresas de tecnologia do mundo têm instado as organizações a atualizarem seus sistemas de criptografia.",
-    "link": "https://www.bbc.com/portuguese/articles/ckj05nppm9v0o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-04T09:32:56.000Z"
   },
   {
     "cat": "brasil",
@@ -534,22 +566,6 @@
     "d": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive…",
     "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
     "time": "2026-12-04T07:00:39.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
-    "d": "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty…",
-    "link": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
-    "time": "2026-12-04T05:24:48.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Modelo de segurança pública do Brasil  facilita a expansão das facções e novo ministério precisa mudar essa concepção, diz sociólogo",
-    "d": "Gabriel Feltran, professor na Sciences Po, espera que o novo ministério imprima uma nova forma de pensar segurança no Brasil. Para ele, o modelo de Bukele em El Salvador, defendido pela direita, é tudo o que Brasil fe…",
-    "link": "https://www.bbc.com/portuguese/articles/cqjd7rg48zd4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-03T21:15:45.000Z"
   },
   {
     "cat": "internacional",
@@ -590,14 +606,6 @@
     "d": "Company said public pushback hadn’t hurt it, despite outrage over privacy infringement from advocacy groups A year’s worth of intense public backlash against Flock Safety, a major US maker of surveillance cameras and…",
     "link": "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash",
     "time": "2026-12-02T22:24:38.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
-    "d": "Marking its third round of job cuts this year, an internal memo sent to staff said the company is ‘making significant changes’ Business Insider has announced plans to cut approximately 25% of its workforce, marking it…",
-    "link": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
-    "time": "2026-12-02T20:01:10.000Z"
   },
   {
     "cat": "internacional",
