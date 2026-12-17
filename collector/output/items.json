@@ -1,123 +1,275 @@
 [
   {
     "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "A corrida por vacina de mpox em meio a surto de casos e novas mortes: 'Não é desespero, mas preocupação'",
+    "d": "Ministério da Saúde ressaltou que a vacinação contra a mpox não é destinada à população em geral. O público-alvo prioritário é restrito a pessoas vivendo com HIV e com indicador de imunodepressão grave.",
+    "link": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T23:37:09.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Acelen Renováveis projeta atingir capacidade plena em 2030, diz novo CEO",
+    "d": "Segundo o CEO, os contratos de compra e venda já firmados cobrem cerca de 90% da capacidade produtiva planejada; Samartzis menciona que, entre os compradores, estão empresas globais do setor de aviação",
+    "link": "https://www.cnnbrasil.com.br/infra/acelen-renovaveis-projeta-atingir-capacidade-plena-em-2030-diz-novo-ceo/",
+    "time": "2026-12-17T23:27:18.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+    "d": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T23:22:33.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Erika Hilton deixa PSOL e anuncia filiação ao PT após reunião com Lula",
+    "d": "Anúncio foi feito pela deputada federal reeleita em suas redes sociais nesta quinta-feira (17)",
+    "link": "https://www.cnnbrasil.com.br/politica/erika-hilton-deixa-psol-e-anuncia-filiacao-ao-pt-apos-reuniao-com-lula/",
+    "time": "2026-12-17T23:22:19.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Suzano reduz gastos com manutenção e prevê investir R$ 10 bi em 2027",
+    "d": "Valor representa redução em relação aos R$ 11,3 bilhões estimados para 2026; companhia destinará R$ 1 bilhão à expansão da base florestal e R$ 600 milhões à estratégia de hedge florestal",
+    "link": "https://www.cnnbrasil.com.br/agro/suzano-reduz-capex-e-preve-investir-r-10-bi-em-2027/",
+    "time": "2026-12-17T23:21:39.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Cleitinho é diplomado governador de Minas Gerais pelo TRE",
+    "d": "Vice-governador, senadores e deputados federais e estaduais também tiveram seus cargos oficializados",
+    "link": "https://www.cnnbrasil.com.br/politica/cleitinho-e-diplomado-governador-de-minas-gerais-pelo-tre/",
+    "time": "2026-12-17T23:18:49.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "EUA realizam planejamento militar para possível operação em Cuba, diz fonte",
+    "d": "Informação foi confirmada por três autoridades americanas e um ex-membro a par das discussões; detalhes permanecem incertos",
+    "link": "https://www.cnnbrasil.com.br/internacional/eua-realizam-planejamento-militar-para-possivel-operacao-em-cuba-diz-fonte/",
+    "time": "2026-12-17T23:14:11.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Petrobras estuda dados sísmicos no Golfo do México para parceria com Pemex",
+    "d": "Chambriard acrescentou que recebeu um telefonema do presidente Luiz Inácio Lula da Silva no dia anterior, no qual ele perguntou sobre o andamento das negociações",
+    "link": "https://www.cnnbrasil.com.br/infra/petrobras-estuda-dados-sismicos-no-golfo-do-mexico-para-parceria-com-pemex/",
+    "time": "2026-12-17T23:08:54.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
+    "d": "Ex-procurador chegou a ser diplomado pelo TRE do Paraná nesta quinta-feira (17/12), mas no mesmo dia os efeitos dessa cerimônia foram suspensos por liminar no TSE.",
+    "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T23:08:22.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Conselho de Paz de Trump firma acordo para treinar força policial em Gaza",
+    "d": "Egito deverá treinar cerca de 3.000 palestinos para integrar o grupo de segurança; Hamas afirma estar pronto para transferir o poder do território",
+    "link": "https://www.cnnbrasil.com.br/internacional/conselho-de-paz-de-trump-firma-acordo-para-treinar-forca-policial-em-gaza/",
+    "time": "2026-12-17T23:04:29.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "CVM vai à Justiça para restabelecer OPA da Oncoclínicas",
+    "d": "Em defesa assinada pela Advocacia-Geral da União, órgão diz que a suspensão prejudica os acionistas da empresa e quer que o caso seja decidido em Brasília",
+    "link": "https://www.cnnbrasil.com.br/economia/money/negocios/cvm-vai-a-justica-para-restabelecer-opa-da-oncoclinicas/",
+    "time": "2026-12-17T23:03:42.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Com aval da Austrália, JBS sela parceria com fundo soberano da Indonésia",
+    "d": "Acordo prevê investimento de US$ 2,5 bilhões por participação de 25% em joint venture que reunirá operações da companhia na Austrália e na Nova Zelândia",
+    "link": "https://www.cnnbrasil.com.br/agro/com-aval-da-australia-jbs-sela-parceria-com-fundo-soberano-da-indonesia/",
+    "time": "2026-12-17T23:00:47.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Ele nasceu no ‘povoado do chocolate’ e provou ao Vaticano que duas mãos não são necessárias para consagrar o pão",
+    "d": "Sacerdote espanhol Mariano Pérez nasceu com aqueiria e desafia visões sobre deficiência, pregando normalidade e gratidão; padre acompanha fiéis em diversas paróquias, como Fermoselle e Cibanal",
+    "link": "https://www.cnnbrasil.com.br/curiosidades/ele-nasceu-no-povoado-do-chocolate-e-provou-ao-vaticano-que-duas-maos-nao-sao-necessarias-para-consagrar-o-pao/",
+    "time": "2026-12-17T23:00:43.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Renegociação de dívidas rurais passa a incluir débitos desde 2021",
+    "d": "CMN amplia operações contempladas, inclui financiamentos em dia e flexibiliza a comprovação de perdas; conselho também atualizou preços de garantia da agricultura familiar",
+    "link": "https://www.cnnbrasil.com.br/agro/renegociacao-de-dividas-rurais-passa-a-incluir-debitos-desde-2021/",
+    "time": "2026-12-17T22:58:09.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Inmet emite alertas de tempestade para o centro-sul para o fim de semana",
+    "d": "Avisos meteorológicos abrangem diversas regiões brasileiras entre sexta-feira (18) e domingo (20)",
+    "link": "https://www.cnnbrasil.com.br/nacional/brasil/inmet-emite-alertas-de-tempestade-para-o-centro-sul-para-o-fim-de-semana/",
+    "time": "2026-12-17T22:58:08.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+    "d": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email, free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will…",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+    "time": "2026-12-17T22:51:33.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Congresso derruba 11 vetos de Lula incluindo reajustes para o Poder Judiciário e regras de portes de armas para policiais",
+    "d": "Na última sessão do Congresso Nacional de 2026, deputados e senadores derrubaram 11 vetos do presidente Luiz Inácio Lula da Silva (PT). A sessão marcou também a última do terceiro mandato do petista, antes de sua quar…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml",
+    "time": "2026-12-17T22:25:28.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Congresso derruba veto e permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
+    "d": "Sessão do Congresso votou vetos presidenciais nesta quinta-feira (17) Vinicius Loures/Câmara dos Deputados O Congresso Nacional derrubou o veto do presidente Luiz Inácio Lula da Silva (PT) que impedia que municípios q…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml",
+    "time": "2026-12-17T22:24:10.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "d": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T22:21:37.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+    "d": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T22:13:02.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo",
+    "d": "Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo. Reprodução/Redes sociais Mark Zuckerberg, CEO da Meta, e a médica Priscilla Chan tiveram seu quarto filho nesta quinta-feira (17). O bebê se chama…",
+    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/mark-zuckerberg-e-priscilla-chan-tem-quarto-filho-bebe-se-chama-leo.ghtml",
+    "time": "2026-12-17T22:10:02.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Erika Hilton confirma filiação ao PT após encontro com Lula: 'O futuro é nosso'",
+    "d": "Lula e Erika Hilton Divulgação A deputada federal Erika Hilton (PSOL-SP) confirmou nesta quinta-feira (17) que vai deixar o PSOL e se filiar ao Partido dos Trabalhadores (PT), após uma reunião com o presidente Luiz In…",
+    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/erika-hilton-confirma-filiacao-ao-pt-apos-encontro-com-lula-o-futuro-e-nosso.ghtml",
+    "time": "2026-12-17T22:07:13.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+    "d": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egyp…",
+    "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+    "time": "2026-12-17T21:58:47.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
+    "d": "Dados do Departamento do Censo dos Estados Unidos abrangem período em que o presidente Donald Trump conduziu uma campanha contra a migração.",
+    "link": "https://www.bbc.com/portuguese/articles/c6lymm1lp9pno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T21:57:20.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Dino pede ao TRE-PR explicações sobre diplomação e 'documento' entregue a Deltan Dallagnol",
+    "d": "Flávio Dino pede ao TRE-PR explicações sobre diplomação de Deltan Dallagnol; entenda O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu 24 horas para que o Tribunal Regional Eleitoral do Paraná (TRE-PR) dê…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/dino-pede-que-tre-pr-explique-documento-entregue-a-dallagnol-apos-decisoes-sobre-diplomacao.ghtml",
+    "time": "2026-12-17T21:19:54.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "TSE suspende diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura",
+    "d": "TSE suspende diplomação de Deltan Dallagnol como senador no Paraná O Tribunal Superior Eleitoral (TSE) suspendeu os efeitos da diplomação do senador eleito Deltan Dallagnol (NOVO-PR) nesta quinta-feira (17), após o pl…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/tse-barra-diplomacao-de-deltan-dallagnol-apos-ministros-formarem-maioria-para-rejeitar-candidatura.ghtml",
+    "time": "2026-12-17T21:13:20.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Inframerica dá único lance, vence leilão e mantém administração do Aeroporto de Brasília",
+    "d": "Vista aérea do Aeroporto de Brasília Bento Viana/Inframerica A Inframerica, atual administradora do Aeroporto Internacional de Brasília — Presidente Juscelino Kubitschek, venceu nesta quinta-feira (17) o leilão para a…",
+    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/inframerica-da-unico-lance-vence-leilao-e-mantem-administracao-do-aeroporto-de-brasilia.ghtml",
+    "time": "2026-12-17T21:10:21.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Musk e SpaceX são processados após Grok supostamente orientar homem endividado a cometer suicídio",
+    "d": "Grok, inteligência artificial criada por Elon Musk REUTERS/Dado Ruvic/Illustration Elon Musk e a SpaceX foram processados nesta quinta-feira (17) sob a acusação de que o Grok, chatbot de inteligência artificial (IA) d…",
+    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/musk-e-spacex-sao-processados-apos-grok-supostamente-orientar-homem-endividado-a-cometer-suicidio.ghtml",
+    "time": "2026-12-17T20:52:25.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "At least 13 killed by mudslide in Peruvian Andes",
+    "d": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T20:51:07.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Fúria com veto de Trump à divulgação de novos documentos de Epstein une republicanos e democratas para derrotá-lo no Congresso",
+    "d": "Na Câmara dos Representantes, foram 415 votos a 5 para derrubar o veto de Trump ao projeto de lei que amplia acesso de vítimas e Estados aos arquivos de Epstein. No Senado, o placar foi 98 a 1.",
+    "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T20:43:26.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para imóveis",
+    "d": "Casas do programa habitacional Minha Casa, Minha Vida, do governo federal Semuc/Divulgação O Conselho Curador do FGTS aprovou nesta quinta-feira (17) a redução dos juros de financiamentos do Minha Casa, Minha Vida par…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml",
+    "time": "2026-12-17T20:41:25.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "'Vamos lutar até o fim por esse mandato', diz Deltan Dallagnol após diplomação no Paraná",
+    "d": "Deltan Dallagnol ajoelha ao ser diplomado senador do Paraná Deltan Dallagnol (Novo) se manifestou depois de ser diplomado como senador do Paraná nesta quinta-feira (17). Ele disse que a formação de uma maioria no Trib…",
+    "link": "https://g1.globo.com/pr/parana/noticia/2026/12/17/vamos-lutar-ate-o-fim-por-esse-mandato-diz-deltan-dallagnol-apos-diplomacao-no-parana.ghtml",
+    "time": "2026-12-17T20:22:34.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
+    "d": "Reservar um período de férias pode expor detalhes sigilosos sobre as nossas vidas, como números de passaporte até informações médicas. Com o aumento dos ciberataques, especialistas explicam como podemos limitar os ris…",
+    "link": "https://www.bbc.com/portuguese/articles/cm702ppn1yejo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T20:15:53.000Z"
+  },
+  {
+    "cat": "brasil",
     "src": "G1",
     "h": "Guerra de liminares no STF: Gilmar Mendes pede sessão extraordinária para discutir regras que evitem decisões individuais conflitantes",
     "d": "Gilmar Mendes pede sessão extraordinária para discutir regras que evitem decisões individuais conflitantes O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), pediu nesta quinta-feira (17) a convocação de uma…",
     "link": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-no-stf-gilmar-mendes-pede-sessao-extraordinaria-para-discutir-regras-que-evitem-conflitos.ghtml",
     "time": "2026-12-17T19:51:23.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Após frustração com Flamengo, André Jardine é anunciado por time da MLS",
-    "d": "Negociação avançada com o Rubro-Negro melou por alta pedida salarial e tempo de contrato",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/apos-frustracao-com-flamengo-andre-jardine-e-anunciado-por-time-da-mls/",
-    "time": "2026-12-17T19:49:12.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Ministério da Saúde inicia distribuição de 25 mil novas doses contra a Mpox",
-    "d": "São Paulo, Rio de Janeiro e Ceará lideram ranking nacional e vão receber a maior parte das remessas a partir desta sexta-feira; pasta solicita aquisição de mais 127 mil doses",
-    "link": "https://www.cnnbrasil.com.br/saude/ministerio-da-saude-inicia-distribuicao-de-25-mil-novas-doses-contra-a-mpox/",
-    "time": "2026-12-17T19:47:38.000Z"
-  },
-  {
-    "cat": "comercio",
-    "src": "CNN Brasil",
-    "h": "Lutnick defende regra de exportação suspensa por Trump em acordo com China",
-    "d": "Norma criada em 2025 ampliava restrições a empresas ligadas a entidades sancionadas; suspensão pode facilitar o acesso de afiliadas da Megaspeed aos chips mais avançados da fabricante",
-    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lutnick-defende-regra-de-exportacao-suspensa-por-trump-em-acordo-com-china/",
-    "time": "2026-12-17T19:43:58.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Análise: Veto de Trump no caso Epstein mostra modo “destruição total”",
-    "d": "Postura do presidente dos EUA é claramente prejudicial a ele e ao seu partido. Pesquisas mostram que a grande maioria dos americanos já acredita que existe um escândalo oculto e que o governo estaria tentando encobri-lo",
-    "link": "https://www.cnnbrasil.com.br/internacional/analise-veto-de-trump-no-caso-epstein-mostra-modo-destruicao-total/",
-    "time": "2026-12-17T19:41:59.000Z"
-  },
-  {
-    "cat": "comercio",
-    "src": "CNN Brasil",
-    "h": "Lutnick tenta se eximir de responsabilidade por política de chips",
-    "d": "Durante audiência no Comitê Bancário do Senado, secretário atribuiu a Scott Bessent e Jamieson Greer a condução dos controles de exportação para a China; Elizabeth Warren questionou sua atuação na área de segurança na…",
-    "link": "https://www.cnnbrasil.com.br/economia/money/tecnologia/lutnick-tenta-se-eximir-de-responsabilidade-por-politica-de-chips/",
-    "time": "2026-12-17T19:38:44.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Procuradora-geral de Nova York abriu investigação contra Nvidia",
-    "d": "Procuradoria quer saber o que o conselho administrativo da empresa sabia sobre casos extraconjugais de Jensen Huang",
-    "link": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/procuradora-geral-de-nova-york-abriu-investigacao-contra-nvidia/",
-    "time": "2026-12-17T19:38:10.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "TSE tem maioria para impedir posse de Deltan Dallagnol como senador, mas Mendonça suspende julgamento e parlamentar é diplomado",
-    "d": "Ex-procurador foi diplomado pelo TRE do Paraná, mas tendência é que perca mandato",
-    "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T19:37:15.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Alesp aprova proibição de aposentadoria compulsória como forma de punição",
-    "d": "Projeto de lei abrange funcionários públicos do Três Poderes do Estado e do Ministério Público; texto segue para sanção do governador Tarcísio de Freitas",
-    "link": "https://www.cnnbrasil.com.br/politica/alesp-aprova-proibicao-de-aposentadoria-compulsoria-como-forma-de-punicao/",
-    "time": "2026-12-17T19:35:19.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Câmara de SP aprova em 1º turno venda de bebidas alcoólicas em estádios",
-    "d": "Comercialização, proibida por lei estadual desde 1996, ainda precisa passar por uma segunda votação, prevista para 2027",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/camara-de-sp-aprova-em-1o-turno-venda-de-bebidas-alcoolicas-em-estadios/",
-    "time": "2026-12-17T19:34:25.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "SP: Rio Tietê atinge volume gigante e provoca alagamentos em Salto",
-    "d": "Vazão do corpo d'água chegou a atingir 1310 m³/s na tarde desta quinta-feira (17); diversos pontos turísticos e avenidas do município foram interditados em razão das tempestades",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sp-rio-tiete-atinge-volume-gigante-e-provoca-alagamentos-em-salto/",
-    "time": "2026-12-17T19:33:54.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Micron investirá US$ 1 bi para expansão na Virgínia em acordo com a Apple",
-    "d": "Produção é voltada para modems celulares 5G e deve começar em 2028",
-    "link": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/micron-investira-us-1-bi-para-expansao-na-virginia-em-acordo-com-a-apple/",
-    "time": "2026-12-17T19:30:14.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "d": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
-    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T19:29:17.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Ações da Nvidia disparam após depoimento de Lutnick sem provas decisivas",
-    "d": "Papéis da fabricante de chips avançavam 10% e adicionavam US$ 300 bilhões ao valor de mercado da companhia em um único pregão; outros índices americanos também registravam ganhos expressivos",
-    "link": "https://www.cnnbrasil.com.br/economia/money/mercado/acoes-da-nvidia-disparam-apos-depoimento-de-lutnick-sem-provas-decisivas/",
-    "time": "2026-12-17T19:28:28.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "CNN Brasil",
-    "h": "Nvidia impulsiona bolsas dos EUA após depoimento de Lutnick",
-    "d": "Fabricante de chips ganhou cerca de US$ 300 bilhões em valor de mercado no dia; apesar da recuperação, o S&P 500 ainda está 8% abaixo do recorde de outubro",
-    "link": "https://www.cnnbrasil.com.br/economia/money/mercado/nvidia-impulsiona-bolsas-dos-eua-apos-depoimento-de-lutnick/",
-    "time": "2026-12-17T19:22:54.000Z"
   },
   {
     "cat": "internacional",
@@ -137,16 +289,8 @@
   },
   {
     "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "A corrida por vacina de mpox em meio a surto de casos e novas mortes: 'Não é desespero, mas preocupação'",
-    "d": "Ministério da Saúde ressaltou que a vacinação contra a mpox não é destinada à população em geral. O público-alvo prioritário é restrito a pessoas vivendo com HIV e com indicador de imunodepressão grave.",
-    "link": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T19:13:15.000Z"
-  },
-  {
-    "cat": "brasil",
     "src": "G1",
-    "h": "Comissão do Congresso aprova Orçamento com R$ 68,7 bilhões para emendas e reforço no Bolsa Família",
+    "h": "Comissão do Congresso aprova Orçamento com R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
     "d": "senador Eduardo Braga (MDB-AM). Ton Molina/Agência Senado A Comissão Mista de Orçamento (CMO) aprovou nesta quinta-feira (17) o Orçamento de 2027. Com previsão de direcionar R$ 68,7 bilhões para emendas parlamentares…",
     "link": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml",
     "time": "2026-12-17T18:10:31.000Z"
@@ -158,14 +302,6 @@
     "d": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal dru…",
     "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
     "time": "2026-12-17T17:52:54.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Nigeria hit by nationwide blackouts after power grid collapse",
-    "d": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T17:46:04.000Z"
   },
   {
     "cat": "brasil",
@@ -240,31 +376,7 @@
     "time": "2026-12-17T15:42:18.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "STF tem 6 votos para aprovar proposta que barra votação de 'pautas-bomba' pelo Congresso",
-    "d": "Sessão do STF realizada em 10/12/2026 Luiz Silveira/STF O Supremo Tribunal Federal (STF) já tem seis votos votos para aprovar uma súmula vinculante com objetivo de combater as chamadas \"pautas-bomba\" no Congresso. A m…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/stf-tem-maioria-para-aprovar-proposta-que-barra-votacao-de-pautas-bomba-pelo-congresso.ghtml",
-    "time": "2026-12-17T15:27:49.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Quem é Alexandre Padilha, ministro da Saúde que permanecerá no cargo no próximo mandato",
-    "d": "O ministro da Saúde, Alexandre Padilha, durante visita a Ribeirão Preto, SP Valdinei Malaguti/EPTV O governo Luiz Inácio Lula da Silva (PT) anunciou que o atual ministro da Saúde, Alexandre Padilha, permanece no cargo…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-alexandre-padilha-ministro-da-saude-que-permanecera-no-cargo-no-proximo-mandato.ghtml",
-    "time": "2026-12-17T15:25:45.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
-    "d": "Padilha segue sendo da saúde e Elias Rosa assume defesa O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quinta-feira (17) que o atual ministro da Saúde, Alexandre Padilha, permanecerá no cargo no próximo ma…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/lula-confirma-alexandre-padilha-como-ministro-da-saude-no-proximo-mandato.ghtml",
-    "time": "2026-12-17T15:25:12.000Z"
-  },
-  {
-    "cat": "brasil",
+    "cat": "economia",
     "src": "G1",
     "h": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
     "d": "Dario Durigan, atual ministro da Fazenda, participa de coletiva sobre o novo ajuste fiscal. Washington Costa/MF O ministro da Fazenda, Dario Durigan, estima que as contas do governo federal vão fechar 2026 com déficit…",
@@ -280,20 +392,12 @@
     "time": "2026-12-17T15:09:39.000Z"
   },
   {
-    "cat": "brasil",
+    "cat": "economia",
     "src": "G1",
     "h": "Banco Central não descarta 'risco de recessão' na economia",
     "d": "O diretor de Política Econômica do Banco Central, Paulo Picchetti, não descartou a possibilidade de recessão na economia brasileira neste final de ano, ou começo de 2027. Questionado por jornalistas, Picchetti afirmou…",
     "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-nao-descarta-risco-de-recessao-na-economia.ghtml",
     "time": "2026-12-17T15:09:12.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Nunes Marques nega que postura do TSE tenha causado 'briga de liminares' no caso Dallagnol",
-    "d": "TSE julga registro de candidatura de Deltan Dallagnol O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, se manifestou nesta quinta-feira (17) sobre as críticas contra a atuação da Corte…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/nunes-marques-nega-que-postura-do-tse-tenha-causado-briga-de-liminares-no-caso-dallagnol.ghtml",
-    "time": "2026-12-17T15:08:27.000Z"
   },
   {
     "cat": "internacional",
@@ -302,22 +406,6 @@
     "d": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
     "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T14:55:05.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-    "d": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-    "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T14:42:20.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "TikTok fined €1.9bn and told to stop 'addictive features'",
-    "d": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T14:03:48.000Z"
   },
   {
     "cat": "economia",
@@ -363,7 +451,7 @@
     "cat": "economia",
     "src": "The Guardian",
     "h": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-    "d": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users Business live – latest updates The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “a…",
+    "d": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered th…",
     "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
     "time": "2026-12-17T13:16:11.000Z"
   },
@@ -392,14 +480,6 @@
     "time": "2026-12-17T12:00:23.000Z"
   },
   {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
-    "d": "Gemini Titanium Reprodução O Google anunciou nesta quarta-feira (16) o lançamento do Gemini Titanium, um modelo de inteligência artificial (IA) desenvolvido especificamente para identificar vulnerabilidades em sistema…",
-    "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/17/google-ia-ciber.ghtml",
-    "time": "2026-12-17T11:59:51.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "BBC News Brasil",
     "h": "Como lidar com a ansiedade social no Natal: 'Entro em pânico em festas'",
@@ -408,44 +488,12 @@
     "time": "2026-12-17T11:57:01.000Z"
   },
   {
-    "cat": "economia",
-    "src": "G1",
-    "h": "BC decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
-    "d": "Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. Raphael Ribeiro/BCB O Banco Central do Brasil (BC) decretou, nesta quinta-feira (17), a liquidação extrajudicial da BK Instituição de Pagamento S.A., conhecida…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-liquidacao-extrajudicial-instituicao-de-pagamento.ghtml",
-    "time": "2026-12-17T11:43:04.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "TikTok é multado em € 1,91 bilhão na União Europeia por recursos 'viciantes'",
-    "d": "Logo do Tik Tok Jornal Nacional A União Europeia multou o TikTok em € 1,91 bilhão (cerca de R$ 12 bilhões) nesta quinta-feira (17) por considerar que recursos da plataforma podem causar dependência e prejudicar o bem-…",
-    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/tik-tok-ue-multa-viciante.ghtml",
-    "time": "2026-12-17T11:34:31.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "Sara Duterte ousted as Philippines vice-president and banned from politics",
     "d": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T11:20:14.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Trump veta projeto de lei sobre arquivos de Epstein minutos antes de entrar em vigor",
-    "d": "O projeto de lei que determina a divulgação de mais documentos ainda pode se tornar lei se o Congresso votar pela derrubada do veto.",
-    "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T11:14:36.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "BC corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em 7 anos, e prevê mais inflação",
-    "d": "O Banco Central (BC) reduziu sua estimativa para o crescimento do Produto Interno Bruto (PIB) neste ano de 1,8% para 1,7%. Para 2027, o primeiro da nova gestão do presidente Luiz Inácio Lula da Silva, a autoridade mon…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml",
-    "time": "2026-12-17T11:01:58.000Z"
   },
   {
     "cat": "internacional",
@@ -504,36 +552,12 @@
     "time": "2026-12-17T05:00:05.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
-    "d": "Comments come after China claimed the US ‘does not support the views and actions of the leader of the Taiwan region’ Taiwan has accused Beijing of “deliberately distorting the facts” regarding US policy on the self-go…",
-    "link": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
-    "time": "2026-12-17T04:40:14.000Z"
-  },
-  {
     "cat": "economia",
     "src": "The Guardian",
     "h": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
     "d": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential election Smartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the votin…",
     "link": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
     "time": "2026-12-16T20:59:39.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Chineses que protestaram na BYD da Bahia foram encontrados em Sergipe",
-    "d": "Imagens do grupo se manifestando contra salários atrasados e jornadas exaustivas correram as redes sociais nos últimos dias. Autoridades ainda apuram como os trabalhadores foram parar em outro Estado.",
-    "link": "https://www.bbc.com/portuguese/articles/c8lyd0d3dqe1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T20:27:36.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "BBC News Brasil",
-    "h": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
-    "d": "A Argentina entrou oficialmente em recessão técnica no segundo trimestre de 2026, conforme os dados divulgados nesta quarta (16/12) pelo órgão que produz as estatísticas oficiais do país. O que está acontecendo com a…",
-    "link": "https://www.bbc.com/portuguese/articles/cqlyjdl97d5zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T19:10:41.000Z"
   },
   {
     "cat": "economia",
@@ -622,14 +646,6 @@
     "d": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the roy…",
     "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
     "time": "2026-12-14T22:54:23.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-    "d": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to a…",
-    "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-    "time": "2026-12-14T13:33:39.000Z"
   },
   {
     "cat": "economia",
