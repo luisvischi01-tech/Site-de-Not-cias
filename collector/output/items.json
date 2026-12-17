@@ -1,35 +1,419 @@
 [
   {
     "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas",
-    "d": "As irmãs receberam diagnósticos iniciais que não identificaram a doença genética. Enquanto a mais nova se recuperou completamente após o tratamento, a mais velha convive com sequelas neurológicas. Entenda a condição e…",
-    "link": "https://www.bbc.com/portuguese/articles/cwm2m35qeerpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T08:50:33.000Z"
+    "src": "CNN Brasil",
+    "h": "Campeão mundial de ciclismo é detido após agredir ex-esposa",
+    "d": "Óscar Freire já tinha sido denunciado pela ex-companheira por ameaças físicas e, em abril, foi intimado por um tribunal a não se aproximar dela",
+    "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/campeao-mundial-de-ciclismo-e-detido-apos-agredir-ex-esposa/",
+    "time": "2026-12-17T15:42:45.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Trump vetoes Epstein files bill minutes before deadline",
-    "d": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
-    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T08:39:29.000Z"
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Após aval à Lei da Dosimetria, Moraes revisa pena de 37 condenados pelo 8 de janeiro",
+    "d": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), começou a revisar as penas dos condenados por atos golpistas, após a Corte confirmar, nesta semana, a validade da Lei da Dosimetria. 🔎A lei aprovada…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/apos-aval-a-lei-da-dosimetria-moraes-revisa-pena-de-37-condenados-pelo-8-de-janeiro.ghtml",
+    "time": "2026-12-17T15:42:18.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-    "d": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-    "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T08:37:35.000Z"
+    "cat": "economia",
+    "src": "CNN Brasil",
+    "h": "Durigan vê déficit de 0,4% em 2026: “Sem guerra, resultado seria positivo”",
+    "d": "Meta de 2026 é de um superávit primário de 0,25% do PIB, ou seja, de R$ 34,3 bilhões",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/durigan-ve-deficit-de-04-em-2026-sem-guerra-resultado-seria-positivo/",
+    "time": "2026-12-17T15:38:10.000Z"
   },
   {
     "cat": "brasil",
     "src": "CNN Brasil",
-    "h": "Temporal no RJ causa alagamentos, queda de árvores e mobiliza Defesa Civil",
-    "d": "Estado recebeu 37 alertas de nível severo para 34 municípios nesta quarta-feira (16). Petrópolis registrou chuva forte, ventania e interdições de ruas; previsão indica novas pancadas na quinta-feira (17)",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/temporal-no-rj-causa-alagamentos-queda-de-arvores-e-mobiliza-defesa-civil/",
-    "time": "2026-12-17T08:35:17.000Z"
+    "h": "Como a IA vem sendo usada para revelar talentos antes da Copa Feminina",
+    "d": "Empresa de tecnologia busca ampliar o acesso de jovens atletas aos clubes e contribuir para o desenvolvimento do futebol feminino além do Mundial de 2027 usando a inteligência artifical como ferramenta",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/como-a-ia-vem-sendo-usada-para-revelar-talentos-antes-da-copa-feminina/",
+    "time": "2026-12-17T15:37:00.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Primeiro leilão de ferrovias em cinco anos é vencido por empresa portuária",
+    "d": "Consórcio Logístico Integrado Minas Angra foi o único proponente e apresentou proposta de R$ 300 mil",
+    "link": "https://www.cnnbrasil.com.br/infra/primeiro-leilao-de-ferrovias-em-cinco-anos-e-vencido-por-empresa-portuaria/",
+    "time": "2026-12-17T15:36:25.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Lula anuncia permanência de Padilha no Ministério da Saúde",
+    "d": "",
+    "link": "https://www.cnnbrasil.com.br/politica/lula-anuncia-permanencia-de-padilha-no-ministerio-da-saude/",
+    "time": "2026-12-17T15:29:59.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "STF tem 6 votos para aprovar proposta que barra votação de 'pautas-bomba' pelo Congresso",
+    "d": "Sessão do STF realizada em 10/12/2026 Luiz Silveira/STF O Supremo Tribunal Federal (STF) já tem seis votos votos para aprovar uma súmula vinculante com objetivo de combater as chamadas \"pautas-bomba\" no Congresso. A m…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/stf-tem-maioria-para-aprovar-proposta-que-barra-votacao-de-pautas-bomba-pelo-congresso.ghtml",
+    "time": "2026-12-17T15:27:49.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Quem é Alexandre Padilha, ministro da Saúde que permanecerá no cargo no próximo mandato",
+    "d": "O governo Luiz Inácio Lula da Silva (PT) anunciou que o atual ministro da Saúde, Alexandre Padilha, permanece no cargo no próximo mandato, a partir de janeiro de 2027. Médico infectologista, Padilha tem 55 anos e é fi…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-alexandre-padilha-ministro-da-saude-que-permanecera-no-cargo-no-proximo-mandato.ghtml",
+    "time": "2026-12-17T15:25:45.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "DF e Fazenda chegam a consenso sobre rombo do BRB e propõem acordo ao STF",
+    "d": "Acordo envolve segregação de passivos podres do banco regional e transferência de depósitos judiciais para o governo distrital",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/df-e-fazenda-chegam-a-consenso-sobre-rombo-do-brb-e-propoem-acordo-ao-stf/",
+    "time": "2026-12-17T15:25:20.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
+    "d": "O ministro da Saúde, Alexandre Padilha (PT). Rafael Nascimento/MS O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quinta-feira (17) que o atual ministro da Saúde, Alexandre Padilha, permanecerá no cargo no…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/lula-confirma-alexandre-padilha-como-ministro-da-saude-no-proximo-mandato.ghtml",
+    "time": "2026-12-17T15:25:12.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
+    "d": "Dario Durigan, atual ministro da Fazenda, participa de coletiva sobre o novo ajuste fiscal. Washington Costa/MF O ministro da Fazenda, Dario Durigan, estima que as contas do governo federal vão fechar 2026 com déficit…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml",
+    "time": "2026-12-17T15:25:08.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "CNN Brasil",
+    "h": "Exposição de entes públicos ao BRB justifica preocupação, diz Galípolo",
+    "d": "Presidente do Banco Central afirma que banco não tem relevância sistêmica e defende a distinção entre a punição de gestores e a preservação de recursos",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/exposicao-de-entes-publicos-ao-brb-justifica-preocupacao-diz-galipolo/",
+    "time": "2026-12-17T15:21:38.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Da invasão soviética ao 11 de setembro: a saga da menina de 4 anos que cresceu e transformou a vida das mulheres no Afeganistão",
+    "d": "Refugiada na infância e educada nos EUA, Rangina Hamidi abandonou a vida americana em 2003 para fundar empresas sociais e se tornar a primeira mulher a liderar a Educação afegã em três décadas",
+    "link": "https://www.cnnbrasil.com.br/curiosidades/da-invasao-sovietica-ao-11-de-setembro-a-saga-da-menina-de-4-anos-que-cresceu-e-transformou-a-vida-das-mulheres-no-afeganistao/",
+    "time": "2026-12-17T15:21:24.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Câmara aprova projeto que altera regras do saneamento básico",
+    "d": "Texto propõe mudanças nos mecanismos de recomposição tarifária para concessionárias e novas garantias aos consumidores",
+    "link": "https://www.cnnbrasil.com.br/infra/camara-aprova-projeto-que-altera-regras-do-saneamento-basico/",
+    "time": "2026-12-17T15:19:46.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "CNN Brasil",
+    "h": "Galípolo: Medidas são positivas, mas desafio fiscal é “muito difícil”",
+    "d": "Presidente do Banco Central aponta dificuldades no debate sobre contas públicas e defende escolhas econômicas maduras no país",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/galipolo-medidas-sao-positivas-mas-desafio-fiscal-e-muito-dificil/",
+    "time": "2026-12-17T15:19:27.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Planalto quer sanção de PL das big techs antes do Natal e sem vetos",
+    "d": "Governo avalia agenda de Lula na semana que vem e quer evento para celebrar proposta",
+    "link": "https://www.cnnbrasil.com.br/politica/planalto-quer-sancao-de-pl-das-big-techs-antes-do-natal-e-sem-vetos/",
+    "time": "2026-12-17T15:15:07.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+    "d": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accum…",
+    "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+    "time": "2026-12-17T15:09:39.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Banco Central não descarta 'risco de recessão' na economia",
+    "d": "O diretor de de Política Econômica do Banco Central, Paulo Picchetti, não descartou a possibilidade de recessão na economia brasileira neste final de ano, ou começo de 2027. Questionado por jornalistas, ele afirmou qu…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-nao-descarta-risco-de-recessao-na-economia.ghtml",
+    "time": "2026-12-17T15:09:12.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Nunes Marques nega que postura do TSE tenha causado 'briga de liminares' no caso Dallagnol",
+    "d": "TSE julga registro de candidatura de Deltan Dallagnol O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, se manifestou nesta quinta-feira (17) sobre as críticas contra a atuação da Corte…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/nunes-marques-nega-que-postura-do-tse-tenha-causado-briga-de-liminares-no-caso-dallagnol.ghtml",
+    "time": "2026-12-17T15:08:27.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Câmara de SP aprova volta da gravata obrigatória em dia de caos na cidade",
+    "d": "Discussão entre vereadores ocorreu enquanto chuva provocava alagamentos e mais de 1.200 km de congestionamento",
+    "link": "https://www.cnnbrasil.com.br/politica/camara-de-sp-aprova-volta-da-gravata-obrigatoria-em-dia-de-caos-na-cidade/",
+    "time": "2026-12-17T15:07:50.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+    "d": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T14:55:05.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+    "d": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+    "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T14:42:20.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Lula deve anunciar permanência de Padilha como ministro da Saúde nesta quinta",
+    "d": "O presidente Luiz Inácio Lula da Silva e o ministro da Saúde, Alexandre Padilha, durante visita ao Hospital de Amor, em Barretos, no interior de São Paulo, no dia 15 de maio de 2026 Wallison Breno/Presidência da Repúb…",
+    "link": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/17/lula-deve-anunciar-permanencia-de-padilha-como-ministro-da-saude-nesta-quinta.ghtml",
+    "time": "2026-12-17T14:42:14.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Governo deve 'entrar para valer' na segurança pública, incluir municípios e fazer parceria com Ministério da Defesa, diz Alckmin",
+    "d": "O vice-presidente Geraldo Alckmin, que será ministro do novo Ministério da Segurança Pública no ano que vem, afirmou nesta quinta (17) que o governo federal deve priorizar essa área, trazer os municípios para as ações…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/governo-deve-priorizar-seguranca-publica-incluir-municipios-e-fazer-parceria-com-ministerio-da-defesa-diz-alckmin.ghtml",
+    "time": "2026-12-17T14:17:14.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "d": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T14:03:48.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Galípolo diz que solução para crise do BRB deve priorizar clientes e credores",
+    "d": "O presidente do Banco Central (BC), Gabriel Galípolo, afirmou nesta quinta-feira (17) que a busca por uma solução para a crise do Banco de Brasília (BRB) deve ter como principal objetivo proteger o dinheiro dos client…",
+    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/encontrar-solucao-para-o-brb-visa-preservar-clientes-e-credores-diz-presidente-do-banco-central.ghtml",
+    "time": "2026-12-17T13:55:51.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Galípolo diz que equilibrar contas públicas é 'muito difícil', mas vê melhora após pacotes fiscais",
+    "d": "O presidente do Banco Central (BC), Gabriel Galípolo, avaliou nesta quinta-feira (17) que o desafio de reequilibrar as contas públicas no Brasil é \"muito difícil\", porque a maior parte do Orçamento já está comprometid…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/17/presidente-do-banco-central-diz-desafio-de-reequilibrar-contas-publicas-e-dificil-mas-aponta-melhora-com-os-pacotes-fiscais.ghtml",
+    "time": "2026-12-17T13:55:42.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Pilots were warned of bad weather before fatal Florida jet crash",
+    "d": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+    "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T13:52:29.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Novo ministro da Defesa é celebrado pelas Forças Armadas",
+    "d": "Lula anuncia Márcio Elias Rosa como ministro da Defesa O novo ministro da Defesa, Márcio Elias Rosa, agradou e foi celebrado positivamente pelas Forças Armadas. Este é o terceiro nome a ser oficializado pelo president…",
+    "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/17/novo-ministro-da-defesa-e-celebrado-pelas-forcas-armadas.ghtml",
+    "time": "2026-12-17T13:41:31.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Governo Lula torna permanente a Força Nacional do SUS",
+    "d": "O presidente Luiz Inácio Lula da Silva (PT) sancionou nesta quinta-feira (17) o projeto que torna a Força Nacional do Sistema Único de Saúde (FN-SUS) uma estrutura permanente do SUS. A força foi criada em 2011, por me…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/governo-lula-torna-permanente-a-forca-nacional-do-sus.ghtml",
+    "time": "2026-12-17T13:35:42.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Relator do Orçamento propõe recorde de R$ 68,7 bilhões emendas parlamentares",
+    "d": "O relator do Orçamento, senador Eduardo Braga (MDB-AM), propôs um valor recorde para emendas parlamentares para o próximo ano: R$ 68,7 bilhões. A proposta ainda precisa ser aprovada pela Comissão Mista de Orçamento (C…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/relator-do-orcamento-propoe-recorde-de-r-687-bilhoes-emendas-parlamentares.ghtml",
+    "time": "2026-12-17T13:32:15.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Ford do Brasil faz recall do SUV Territory por risco de incêndio",
+    "d": "Ford Territory 2024. Divulgação / Ford A Ford anunciou nesta quinta-feira (17) um recall do Territory, modelos 2024 e 2025, por risco de incêndio no compartimento do motor. Uma falha na montagem pode provocar uma trin…",
+    "link": "https://g1.globo.com/carros/noticia/2026/12/17/recall-ford-territory.ghtml",
+    "time": "2026-12-17T13:31:42.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
+    "d": "Imagem ilustrativa jovens usando o celular Reprodução/ RBS TV A Itália aprovou uma lei que proíbe o acesso de menores de 13 anos às redes sociais. A medida segue a tendência de outros países que vêm adotando restriçõe…",
+    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/italia-proibe-redes-sociais-para-menores-de-13-anos.ghtml",
+    "time": "2026-12-17T13:28:16.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+    "d": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T13:27:38.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+    "d": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court…",
+    "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+    "time": "2026-12-17T13:24:54.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+    "d": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users Business live – latest updates The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “a…",
+    "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+    "time": "2026-12-17T13:16:11.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Teacher fined for taping children's mouths in Swedish preschool class",
+    "d": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T12:55:51.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+    "d": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+    "time": "2026-12-17T12:00:38.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Dólar opera em queda, de olho em relatório do BC, petróleo e cenário fiscal; Ibovespa sobe",
+    "d": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novo…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
+    "time": "2026-12-17T12:00:23.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
+    "d": "Gemini Titanium Reprodução O Google anunciou nesta quarta-feira (16) o lançamento do Gemini Titanium, um modelo de inteligência artificial (IA) desenvolvido especificamente para identificar vulnerabilidades em sistema…",
+    "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/17/google-ia-ciber.ghtml",
+    "time": "2026-12-17T11:59:51.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Como lidar com a ansiedade social no Natal: 'Entro em pânico em festas'",
+    "d": "Embora o Natal seja, muitas vezes, uma época emocionante, para quem sofre de ansiedade social, pode ser estressante lidar com essas situações.",
+    "link": "https://www.bbc.com/portuguese/articles/cm8688jngdwzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T11:57:01.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "BC decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
+    "d": "Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. Raphael Ribeiro/BCB O Banco Central do Brasil (BC) decretou, nesta quinta-feira (17), a liquidação extrajudicial da BK Instituição de Pagamento S.A., conhecida…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-liquidacao-extrajudicial-instituicao-de-pagamento.ghtml",
+    "time": "2026-12-17T11:43:04.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "TikTok é multado em € 1,91 bilhão na União Europeia por recursos 'viciantes'",
+    "d": "Logo do Tik Tok Jornal Nacional A União Europeia multou o TikTok em € 1,91 bilhão (cerca de R$ 12 bilhões) nesta quinta-feira (17) por considerar que recursos da plataforma podem causar dependência e prejudicar o bem-…",
+    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/tik-tok-ue-multa-viciante.ghtml",
+    "time": "2026-12-17T11:34:31.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+    "d": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T11:20:14.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Trump veta projeto de lei sobre arquivos de Epstein minutos antes de entrar em vigor",
+    "d": "O projeto de lei que determina a divulgação de mais documentos ainda pode se tornar lei se o Congresso votar pela derrubada do veto.",
+    "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T11:14:36.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "BC corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em 7 anos, e prevê mais inflação",
+    "d": "O Banco Central (BC) reduziu sua estimativa para o crescimento do Produto Interno Bruto (PIB) neste ano de 1,8% para 1,7%. Para 2027, o primeiro da nova gestão do presidente Luiz Inácio Lula da Silva, a autoridade mon…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml",
+    "time": "2026-12-17T11:01:58.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+    "d": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green folia…",
+    "link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+    "time": "2026-12-17T11:00:40.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil",
+    "d": "No G20, Lula diz que aceitar tarifaço 'equivale a usar o comércio como arma' A Organização Mundial do Comércio (OMC) aprovou nesta quinta-feira (17) o pedido do Brasil para abrir um painel que vai analisar as tarifas…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/17/omc-tarifas-eua-brasil.ghtml",
+    "time": "2026-12-17T10:53:43.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "A filha de Kim Jong-un será a próxima líder da Coreia do Norte?",
+    "d": "De acordo com a agência de espionagem da Coreia do Sul, Kim Ju-ae foi escolhida pelo pai para ser a sua sucessora.",
+    "link": "https://www.bbc.com/portuguese/watch/cv62pp4prj40o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T10:18:21.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Por que Londres conseguiu limpar seu maior rio e São Paulo ainda não fez isso com o Tietê",
+    "d": "Londres levou mais de um século para trazer o Tâmisa de volta à vida. São Paulo tenta despoluir o Tietê há mais de 30 anos, com bilhões investidos, e o rio segue impróprio em vários trechos.",
+    "link": "https://www.bbc.com/portuguese/articles/cqrmyr32w2p3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T10:15:27.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+    "d": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T10:12:48.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+    "d": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike…",
+    "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+    "time": "2026-12-17T09:45:09.000Z"
   },
   {
     "cat": "internacional",
@@ -37,31 +421,15 @@
     "h": "Nigeria hit by nationwide blackout after power grid collapse",
     "d": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
     "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T08:13:32.000Z"
+    "time": "2026-12-17T09:33:39.000Z"
   },
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Congresso vota Orçamento de 2027 com R$ 21,6 bi para Agricultura e Pesca",
-    "d": "Proposta inclui R$ 1,2 bilhão para seguro rural, prevê recursos para defesa agropecuária e pesquisa; Congresso também deve analisar relatório que incluiu medidas para proteger os recursos do seguro rural contra contin…",
-    "link": "https://www.cnnbrasil.com.br/agro/congresso-vota-orcamento-de-2027-com-r-216-bi-para-agricultura-e-pesca/",
-    "time": "2026-12-17T08:00:52.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Com clima no radar, São Martinho encerra moagem de cana abaixo do esperado",
-    "d": "Chuvas nas unidades de São Paulo reduziram a disponibilidade de colheita e limitaram o processamento de cana; companhia destinou 52% do ATR à produção de etanol",
-    "link": "https://www.cnnbrasil.com.br/agro/com-clima-no-radar-sao-martinho-encerra-moagem-de-cana-abaixo-do-esperado/",
-    "time": "2026-12-17T08:00:09.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Fim de ano e álcool nas festas: entenda os riscos da mistura com remédios",
-    "d": "Sintomas podem variar dependendo de cada caso, mas, de modo geral, pessoas podem desde tontura até dificuldade respiratória",
-    "link": "https://www.cnnbrasil.com.br/saude/fim-de-ano-e-alcool-nas-festas-entenda-os-riscos-da-mistura-com-remedios/",
-    "time": "2026-12-17T08:00:01.000Z"
+    "src": "BBC News Brasil",
+    "h": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas",
+    "d": "As irmãs receberam diagnósticos iniciais que não identificaram a doença genética. Enquanto a mais nova se recuperou completamente após o tratamento, a mais velha convive com sequelas neurológicas. Entenda a condição e…",
+    "link": "https://www.bbc.com/portuguese/articles/cwm2m35qeerpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T08:50:33.000Z"
   },
   {
     "cat": "internacional",
@@ -72,116 +440,12 @@
     "time": "2026-12-17T07:58:48.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "INB mira autossuficiência em urânio, mas ainda faltam regras para parcerias",
-    "d": "Estatal aposta em capital privado para ampliar a produção e atender ao programa nuclear; projeto no Ceará segue à espera de licença ambiental",
-    "link": "https://www.cnnbrasil.com.br/infra/inb-mira-autossuficiencia-em-uranio-mas-ainda-faltam-regras-para-parcerias/",
-    "time": "2026-12-17T07:30:36.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "INB espera aval do Ibama em 2026 e mina de urânio no Ceará operando em 2031",
-    "d": "Estatal espera parecer favorável para a licença prévia do órgão ambiental; projeto com a Galvani prevê produzir urânio e fertilizantes, mas enfrenta disputa por patente",
-    "link": "https://www.cnnbrasil.com.br/infra/inb-espera-aval-do-ibama-em-2026-e-mina-de-uranio-no-ceara-operando-em-2031/",
-    "time": "2026-12-17T07:30:01.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Congresso vota nesta quinta Orçamento de 2027 com medidas de ajuste fiscal",
-    "d": "Proposta deve incorporar novas receitas, cortes de despesas e mudanças na distribuição de recursos da União para o primeiro ano do novo mandato de Lula",
-    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/congresso-vota-nesta-quinta-orcamento-de-2027-com-medidas-de-ajuste-fiscal/",
-    "time": "2026-12-17T07:20:17.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Disputa de poder no STF passa por cima de qualquer regra, diz especialista",
-    "d": "Em entrevista ao WW, Leandro Gabiati afirma que disputa de poder no Supremo se sobrepõe a qualquer tentativa de regulamentação interna",
-    "link": "https://www.cnnbrasil.com.br/politica/disputa-de-poder-no-stf-passa-por-cima-de-qualquer-regra-diz-especialista/",
-    "time": "2026-12-17T07:12:12.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Número de mortos em explosão em mina de carvão na Índia sobe para 33",
-    "d": "Mais de 20 trabalhadores continuam desaparecidos; equipes de resgate enfrentam gases tóxicos e têm poucas esperanças de encontrar sobreviventes",
-    "link": "https://www.cnnbrasil.com.br/internacional/numero-de-mortos-em-explosao-em-mina-de-carvao-na-india-sobe/",
-    "time": "2026-12-17T07:02:02.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "STF começa a julgar hoje pedidos para adiar nova fase da reforma tributária",
-    "d": "Plenário virtual analisa decisão do ministro Dias Toffoli que negou pedidos de entidades empresariais para suspender as novas regras, previstas para janeiro de 2027",
-    "link": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-hoje-pedidos-para-adiar-nova-fase-da-reforma-tributaria/",
-    "time": "2026-12-17T07:00:35.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Cambuci, uvaia e grumixama: ciência tenta levar frutas nativas da Mata Atlântica para a mesa dos brasileiros",
-    "d": "Aromas e sabores da Mata Atlântica Banana, manga, laranja e maçã estão entre as frutas mais presentes no dia a dia dos brasileiros, mas nenhuma delas nasceu no país. O Brasil tem as suas próprias frutas, e muitas aind…",
-    "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/17/cambuci-uvaia-e-grumixama-ciencia-tenta-levar-frutas-nativas-da-mata-atlantica-para-a-mesa-dos-brasileiros.ghtml",
-    "time": "2026-12-17T07:00:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Congresso faz esforço para aprovar Orçamento de R$ 7,45 trilhões para 2027",
-    "d": "Pauta também inclui 34 vetos presidenciais, quatro projetos de crédito orçamentário e dois projetos de resolução; trechos que tratam da remuneração de servidores têm impacto nas contas públicas",
-    "link": "https://www.cnnbrasil.com.br/politica/congresso-faz-esforco-para-aprovar-orcamento-de-r-745-trilhoes-para-2027/",
-    "time": "2026-12-17T06:50:59.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Kim Jong-un pede ampliação da produção de armas na Coreia do Norte",
-    "d": "Líder inspecionou fábrica de munições e estabeleceu metas para 2027; imagens sugerem fabricação de mísseis antitanque usados na guerra da Ucrânia",
-    "link": "https://www.cnnbrasil.com.br/internacional/kim-jong-un-pede-ampliacao-da-producao-de-armas-na-coreia-do-norte/",
-    "time": "2026-12-17T06:49:58.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Choveu mais ou menos que o normal na sua cidade? Consulte os dados da primavera de 2026",
-    "d": "Brasil dividido: chuva recorde em quase mil cidades, seca histórica em 145 Quanto choveu na sua cidade em 2026? O volume ficou acima ou abaixo do esperado? Foi um dos períodos mais chuvosos ou mais secos dos últimos 2…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/choveu-mais-ou-menos-que-o-normal-na-sua-cidade-consulte-os-dados-da-primavera-de-2026.ghtml",
-    "time": "2026-12-17T06:00:01.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Brasil de extremos: mais de 1,1 mil cidades do Brasil batem recordes de chuva ou seca em 29 anos; VEJA LISTA",
-    "d": "Brasil dividido: chuva recorde em quase mil cidades, seca histórica em 145 Mais de 1,1 mil municípios brasileiros registraram volumes recordes de chuva ou de falta dela entre setembro e novembro de 2026. Os dados são…",
-    "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/17/brasil-de-extremos-mais-de-11-mil-cidades-do-brasil-batem-recordes-de-chuva-ou-seca-em-29-anos-veja-lista.ghtml",
-    "time": "2026-12-17T06:00:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "EXCLUSIVO: Brasil dos extremos: quase mil cidades têm chuva recorde em 29 anos, enquanto outras 145 enfrentam seca histórica",
-    "d": "Brasil dividido: chuva recorde em quase mil cidades, seca histórica em 145 O Brasil está dividido, e a culpa é do El Niño. O fenômeno causado pelo aquecimento do Oceano Pacífico provocou um efeito de \"quebra\" do mapa…",
-    "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/17/exclusivo-brasil-extremos-1000-cidades-chuva-seca.ghtml",
-    "time": "2026-12-17T06:00:00.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Caso BYD: trabalhadores estrangeiros têm os mesmos direitos que os brasileiros? Entenda",
-    "d": "Funcionários chineses da BYD relatam ameaças e acidentes de trabalho Na última sexta-feira (11), um grupo de trabalhadores chineses subiu no telhado de uma estrutura da fábrica da BYD em Camaçari, na Região Metropolit…",
-    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/trabalhadores-estrangeiros-tem-os-mesmos-direitos-que-os-brasileiros-entenda.ghtml",
-    "time": "2026-12-17T06:00:00.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "BBC News",
-    "h": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-    "d": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T05:13:55.000Z"
+    "h": "Former fighter pilot extradited from Australia to face charges in US",
+    "d": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T06:05:08.000Z"
   },
   {
     "cat": "internacional",
@@ -193,14 +457,6 @@
   },
   {
     "cat": "internacional",
-    "src": "BBC News",
-    "h": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-    "d": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T04:43:02.000Z"
-  },
-  {
-    "cat": "internacional",
     "src": "The Guardian",
     "h": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
     "d": "Comments come after China claimed the US ‘does not support the views and actions of the leader of the Taiwan region’ Taiwan has accused Beijing of “deliberately distorting the facts” regarding US policy on the self-go…",
@@ -208,164 +464,12 @@
     "time": "2026-12-17T04:40:14.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Reforma tributária: Senado aprova mudanças para o agro e reciclagem",
-    "d": "Plenário do Senado Federal Divulgação O Senado aprovou nesta quarta-feira (16) dois projetos que mudam regras de cobrança dos impostos criados pela reforma tributária, o Imposto sobre Bens e Serviços (IBS) e a Contrib…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem.ghtml",
-    "time": "2026-12-17T04:17:54.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Defesa pede ao STF redução de pena do ex-presidente Jair Bolsonaro",
-    "d": "O ex-presidente Jair Bolsonaro foi preso de forma preventiva neste sábado (22) Wilton Junior/Estadão Conteúdo Após o Supremo Tribunal Federal (STF) dar aval à Lei da Dosimetria, a defesa de Jair Bolsonaro pediu à Cort…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/defesa-pede-ao-stf-reducao-de-pena-do-ex-presidente-jair-bolsonaro.ghtml",
-    "time": "2026-12-17T03:23:56.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Câmara aprova projeto que reduz para 16 anos idade mínima para dirigir, mas exige acompanhamento",
-    "d": "CNH digital Redes sociais/ Reprodução/Arquivo A Câmara dos Deputados aprovou nesta quarta-feira (16) um projeto de lei que reduz de 18 para 16 anos a idade mínima para conduzir veículos. Dos 16 aos 18 anos, a permissã…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/camara-aprova-projeto-que-reduz-para-16-anos-idade-minima-para-dirigir-mas-exige-acompanhamento.ghtml",
-    "time": "2026-12-17T03:10:52.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Após pedido de Fachin, TSE deve julgar inegibilidade de Deltan Dallagnol nesta quinta",
-    "d": "O Trubunal Superior Eleitoral (TSE) deve julgar nesta quinta-feira (17) a validade do registro de candidatura do senador eleito Deltan Dallagnol (Novo-PR). Dallagnol teve o registro de candidatura aceito no Tribunal R…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/apos-pedido-de-fachin-tse-deve-julgar-inegibilidade-de-deltan-dallagnol-nesta-quinta.ghtml",
-    "time": "2026-12-17T03:00:00.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Consumidores pagarão R$47,8 bilhões em subsídios na conta de energia elétrica em 2027; entenda",
-    "d": "O orçamento da Conta de Desenvolvimento Energético (CDE) para 2027 prevê que os consumidores paguem R$ 47,8 bilhões em subsídios ao setor elétrico. 🔎A CDE é um dos principais encargos incluídos na conta de luz dos br…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/17/consumidores-pagarao-r478-bilhoes-em-subsidios-na-conta-de-energia-eletrica-em-2027-entenda.ghtml",
-    "time": "2026-12-17T03:00:00.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Carro ‘feito no Brasil’ ou só montado aqui? Entenda nova etiqueta que vai revelar origem das peças",
-    "d": "Linha de montagem da fábrica da Volkswagen em Taubaté (SP) divulgação/Volkswagen A partir de janeiro de 2028, carros novos vendidos no Brasil terão uma etiqueta que mostra a origem das peças usadas no veículo. A exigê…",
-    "link": "https://g1.globo.com/carros/noticia/2026/12/17/entenda-nova-etiqueta-que-vai-revelar-origem-das-pecas-dos-carros.ghtml",
-    "time": "2026-12-17T03:00:00.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Vale-refeição, alimentação e transporte vão diminuir com a escala 5x2? Veja o que muda",
-    "d": "Escala 5x2 começa a valer: veja perguntas e respostas sobre as novas regras 🤔 Trabalhar menos dias na semana significa receber menos vale-refeição, vale-alimentação ou vale-transporte? Com a chegada da escala 5x2, es…",
-    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml",
-    "time": "2026-12-17T03:00:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Câmara aprova regras mais rígidas para suplementos; adulteração pode levar a 20 anos de prisão",
-    "d": "Suplementos alimentares Adobe Stock A Câmara dos Deputados aprovou nesta quarta-feira (16) o projeto de lei que muda as regras para fabricação, venda, rotulagem e publicidade de suplementos alimentares. O texto também…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-regras-mais-rigidas-para-suplementos-adulteracao-pode-levar-a-20-anos-de-prisao.ghtml",
-    "time": "2026-12-17T02:54:36.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Para tentar avançar com PL da Misoginia, Tabata cede à pressão da bancada religiosa na Câmara",
-    "d": "Deputada federal Tabata Amaral (PSB-SP) Vinicius Loures/Câmara dos Deputados Na tentativa de votar ainda neste ano o Projeto de Lei (PL) que criminaliza a misoginia, a deputada Tabata Amaral (PSB-SP) tentou um acordo…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/16/para-tentar-avancar-com-pl-da-misoginia-tabata-cede-a-pressao-da-bancada-religiosa-na-camara.ghtml",
-    "time": "2026-12-17T02:25:21.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "Former Bachelor Australia star pleads guilty to strangling wife",
-    "d": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+    "d": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.",
     "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T02:00:49.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "A próxima líder da Coreia do Norte?",
-    "d": "De acordo com a agência de espionagem da Coreia do Sul, Kim Ju-ae foi escolhida pelo pai para ser a sua sucessora.",
-    "link": "https://www.bbc.com/portuguese/watch/cv62pp4prj40o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T01:24:04.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-    "d": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-    "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T00:59:09.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Congresso aprova MP do Desenrola 3.0; medida também prorroga Gás do Povo por cinco anos",
-    "d": "O Congresso Federal aprovou nesta quarta-feira (16) a medida provisória (MP) que cria o programa Desenrola Brasil 3.0, voltado à renegociação de dívidas de consumidores inadimplentes. O texto também prevê a prorrogaçã…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-mp-do-desenrola-30-medida-tambem-prorroga-gas-do-povo-por-cinco-anos.ghtml",
-    "time": "2026-12-17T00:36:10.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-    "d": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T00:18:13.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Justiça dos EUA autoriza venda da Character.AI por US$ 25 mi; chats privados entram em disputa e Brasil é um dos maiores mercados",
-    "d": "Character.AI, plataforma de inteligência artificial para criar personagens que se passam por pessoas reais Divulgação/Character.AI A Justiça dos Estados Unidos autorizou, nesta quarta-feira (16), a venda do negócio de…",
-    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/justica-dos-eua-autoriza-venda-da-characterai-por-us-25-milhoes-em-meio-a-disputa-sobre-chats-privados-de-usuarios.ghtml",
-    "time": "2026-12-16T23:33:14.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Defesa pede ao STF a redução de pena do general Braga Netto para 14 anos",
-    "d": "14 de dezembro - Walter Souza Braga Netto é preso pela Polícia Federal. General da reserva e candidato a vice-presidente na chapa com Jair Bolsonaro na eleição de 2022, ele é alvo do inquérito que apura uma tentativa…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-pede-ao-stf-a-reducao-de-pena-do-general-braga-netto-para-14-anos.ghtml",
-    "time": "2026-12-16T23:29:10.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Senado dos EUA aprova proibição de carros chineses no país até pelo menos 2042",
-    "d": "Toyota nacionaliza montagem de baterias de híbrido no Brasil com criação de centro técnico em Sorocaba (SP) Marcel Scinocca/g1 O Senado dos Estados Unidos aprovou por unanimidade, nesta quarta-feira (16), um projeto d…",
-    "link": "https://g1.globo.com/carros/noticia/2026/12/16/senado-dos-eua-aprova-proibicao-de-carros-chineses-no-pais-ate-pelo-menos-2042.ghtml",
-    "time": "2026-12-16T23:14:23.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Camex prorroga por mais dois meses imposto de 12% de exportação para petróleo",
-    "d": "A Câmara de Comércio Exterior (Camex) prorrogou, por mais dois meses, a cobrança do imposto de 12% sobre a exportação de óleos brutos de petróleo ou de minerais betuminosos. 🔎O Comitê-Executivo de Gestão (Gecex) é o…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/16/camex-prorroga-por-mais-dois-meses-imposto-de-12percent-de-exportacao-para-petroleo.ghtml",
-    "time": "2026-12-16T23:12:26.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "US Supreme Court to review E Jean Carroll judgement against Trump",
-    "d": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T21:50:42.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Câmara aprova projeto que proíbe a recusa de abertura de conta e crédito a políticos, inclusive investigados",
-    "d": "Câmara aprova projeto que proíbe a recusa de abertura de conta e crédito a políticos A Câmara dos Deputados aprovou nesta quarta-feira (16) um projeto de lei que proíbe que bancos recusem a abertura de contas e libera…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-proibe-a-recusa-de-abertura-de-conta-e-credito-a-politicos-inclusive-investigados.ghtml",
-    "time": "2026-12-16T21:41:22.000Z"
   },
   {
     "cat": "economia",
@@ -378,50 +482,26 @@
   {
     "cat": "brasil",
     "src": "BBC News Brasil",
-    "h": "'Vingadores: Doutor Destino': superprodução 'preguiçosa' entrega aos fãs o que eles querem, diz crítica da BBC",
+    "h": "'Vingadores: Doutor Destino' é 'preguiçoso' mas faz o que fãs querem, diz crítica da BBC",
     "d": "Novo filme dos Vingadores traz de volta quase todos os personagens da Marvel que já apareceram nas telas, mas não arrisca.",
     "link": "https://www.bbc.com/portuguese/articles/c6q8lnlp9xzko?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-16T20:57:45.000Z"
   },
   {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
-    "d": "Milei assumiu em 2023 e disputa reeleição em 2027 Jonathan Ernst/Reuters via BBC A Argentina entrou recessão técnica no terceiro trimestre de 2026, conforme os dados divulgados nesta quarta-feira (16/12) pelo Institut…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/16/como-a-argentina-de-milei-foi-do-crescimento-sem-emprego-a-recessao-sem-emprego.ghtml",
-    "time": "2026-12-16T20:50:19.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "The Guardian",
     "h": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-    "d": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada’s spy agency says a gun-for-hire network that targeted synagog…",
+    "d": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia The head of Canada’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toront…",
     "link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
     "time": "2026-12-16T20:48:09.000Z"
   },
   {
     "cat": "brasil",
     "src": "BBC News Brasil",
-    "h": "Trabalhadores chineses que protestaram na BYD da Bahia foram encontrados em Sergipe",
+    "h": "Chineses que protestaram na BYD da Bahia foram encontrados em Sergipe",
     "d": "Imagens do grupo se manifestando contra salários atrasados e jornadas exaustivas correram as redes sociais nos últimos dias. Autoridades ainda apuram como os trabalhadores foram parar em outro Estado.",
     "link": "https://www.bbc.com/portuguese/articles/c8lyd0d3dqe1o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-16T20:27:36.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Justiça prorroga até junho de 2027 suspensão de cobranças contra a Braskem",
-    "d": "Inscrições no Programa de Estágio da Braskem terminam sexta-feira Divulgação A Justiça de São Paulo prorrogou por mais 180 dias a suspensão de cobranças judiciais contra a Braskem e parte de suas subsidiárias. A medid…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/16/justica-prorroga-ate-junho-de-2027-suspensao-de-cobrancas-contra-a-braskem.ghtml",
-    "time": "2026-12-16T20:24:49.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-    "d": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-    "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T19:26:16.000Z"
   },
   {
     "cat": "economia",
@@ -430,22 +510,6 @@
     "d": "A Argentina entrou oficialmente em recessão técnica no segundo trimestre de 2026, conforme os dados divulgados nesta quarta (16/12) pelo órgão que produz as estatísticas oficiais do país. O que está acontecendo com a…",
     "link": "https://www.bbc.com/portuguese/articles/cqlyjdl97d5zo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-16T19:10:41.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Muse, agente de IA da Meta, ganha voz em português no Brasil",
-    "d": "Muse, agente de IA da Meta, ganha voz em português no Brasil. Divulgação A Meta lançou, nesta quarta-feira (16), o Muse Voz, recurso que permite aos usuários conversar com o agente de inteligência artificial (IA) por…",
-    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml",
-    "time": "2026-12-16T19:01:31.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Prêmio Jovem Cientista reconhece pesquisas que usam IA em prol da sociedade; conheça os projetos",
-    "d": "Eloá Vitória da Silva, Manuela Antonelli e Amanda Yumi Ambriola, vencedoras da edição do 32º Prêmio Jovem Cientista Divulgação O Prêmio Jovem Cientista revelou nesta quarta-feira (16) os vencedores de sua 32ª edição.…",
-    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/premio-jovem-cientista-2026.ghtml",
-    "time": "2026-12-16T19:00:01.000Z"
   },
   {
     "cat": "economia",
@@ -458,23 +522,15 @@
   {
     "cat": "brasil",
     "src": "BBC News Brasil",
-    "h": "Oscar 2027: A história do casal que encontrou seu bebê no metrô e inspirou curta que pode representar o Brasil",
+    "h": "O casal que achou bebê no metrô e inspirou curta que pode representar Brasil no Oscar",
     "d": "Curta de animação '18 Months', coprodução entre Brasil e Estados Unidos, foi um dos pré-selecionados para a disputa ao Oscar e conta a história dos pais que encontraram um bebê no metrô de Nova York.",
     "link": "https://www.bbc.com/portuguese/articles/c60qjkkd7lpvo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-16T18:29:14.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-    "d": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T17:45:34.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "BBC News Brasil",
-    "h": "'Como o homem acusado de me estuprar pode afirmar que consenti com o sexo se eu tinha 14 anos?'",
+    "h": "'Como o acusado de me estuprar diz que consenti se eu tinha 14 anos?'",
     "d": "Sadie (nome fictício) afirma ter sido prejudicada pela Justiça quando um homem na casa dos 30 anos pôde defender que ela havia concordado com atos sexuais. Agora, o governo britânico afirma que a legislação será alter…",
     "link": "https://www.bbc.com/portuguese/articles/cmy492klj29go?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-16T17:41:16.000Z"
@@ -486,14 +542,6 @@
     "d": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by…",
     "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
     "time": "2026-12-16T16:31:39.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "A violenta abordagem de trânsito a idosa que levou à renúncia de toda a polícia em cidade dos EUA",
-    "d": "Um policial usou uma arma de choque contra uma mulher de 70 anos, e a repercussão do caso levou ao cancelamento de eventos na cidade.",
-    "link": "https://www.bbc.com/portuguese/articles/cm62pyxynkpeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T14:31:55.000Z"
   },
   {
     "cat": "economia",
@@ -510,14 +558,6 @@
     "d": "Healthcare workers and medical facilities begin to feel impacts of Trump’s cuts to Medicaid and Medicare Angel Hendrickson works in home care in LaPorte, Indiana, caring for clients with debilitating illnesses. In Jan…",
     "link": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
     "time": "2026-12-16T12:00:37.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Lula 'antagonista' adota tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
-    "d": "A agência destacou que Lula evitou cumprimentar Trump durante a cúpula e foi o único líder a não aceitar o convite para um jantar em Mar-a-Lago.",
-    "link": "https://www.bbc.com/portuguese/articles/c6j9mkd021l2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T11:56:27.000Z"
   },
   {
     "cat": "brasil",
@@ -544,22 +584,6 @@
     "time": "2026-12-16T09:25:54.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
-    "d": "Novas regras podem beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro. STF concluiu julgamento da legislação nesta terça-feira (15/12).",
-    "link": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T02:43:14.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-    "d": "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper a…",
-    "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-    "time": "2026-12-16T01:50:29.000Z"
-  },
-  {
     "cat": "economia",
     "src": "The Guardian",
     "h": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
@@ -574,38 +598,6 @@
     "d": "The president will be interviewed for seven hours ‘on the record’ over a two-day period next month After months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump finally…",
     "link": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
     "time": "2026-12-15T17:36:26.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-    "d": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmat…",
-    "link": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-    "time": "2026-12-15T17:31:49.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
-    "d": "Instead of joint communiques, multilateral declarations or policies, this summit was largely a commercial transaction Away from the video call with Vladimir Putin denying he had ever invaded Ukraine and the insistence…",
-    "link": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
-    "time": "2026-12-15T17:03:47.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
-    "d": "UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers Nearly 300 people were recorded to have been killed between 2-10 December in a security operation…",
-    "link": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
-    "time": "2026-12-15T13:59:12.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Three people injured in plane collision on the ground at New York’s JFK airport",
-    "d": "Authorities say two planes, carrying a total of 310 passengers, clipped tails amid conditions of heavy fog Three people were injured in a collision between two planes on the ground at New York’s JFK international airp…",
-    "link": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
-    "time": "2026-12-15T13:55:23.000Z"
   },
   {
     "cat": "internacional",
@@ -646,21 +638,5 @@
     "d": "‘Common Ground’ series, pairing Democrats and Republicans, has become important franchise for NBC After more than three years as moderator of television’s longest-running show, NBC’s Meet the Press, Kristen Welker has…",
     "link": "https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview",
     "time": "2026-12-14T11:00:21.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-    "d": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially…",
-    "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-    "time": "2026-12-14T09:57:54.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "What’s ruining grandma’s recipes? It’s probably Wall Street",
-    "d": "As food companies find new ways to cut costs, US bakers are finding that ingredient changes and shrinking packaging is wreaking havoc on beloved family recipes Bernie remembers when her favorite recipe for a chocolate…",
-    "link": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
-    "time": "2026-12-12T12:00:33.000Z"
   }
 ]
