@@ -1,35 +1,275 @@
 [
   {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "A batalha por justiça após a morte de moderadora de redes sociais na Espanha",
+    "d": "A família de Inés Mendoza afirmou que ela morreu devido ao trauma sofrido em decorrência de seu trabalho como moderadora.",
+    "link": "https://www.bbc.com/portuguese/articles/c6vg220rmm19o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T20:20:10.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Luigi Mangione aguarda sentença nos EUA que pode levar à prisão perpétua",
+    "d": "Mangione se declarou culpado em agosto pelo assassinato de Brian Thompson, em dezembro de 2024. Thompson era CEO da UnitedHealthcare, uma das maiores empresas de plano de saúde dos EUA.",
+    "link": "https://www.bbc.com/portuguese/articles/cmly5y30n137o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T20:07:14.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "d": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T19:57:35.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
+    "d": "A dívida pública mexicana atingiu seu nível máximo em 35 anos, despertando alertas sobre o que poderá acontecer no futuro se o endividamento continuar crescendo no país.",
+    "link": "https://www.bbc.com/portuguese/articles/cqjd7m24kvx4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T19:56:16.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Técnico do Tottenham abre o jogo sobre futuro de Richarlison: “Nada mudou”",
+    "d": "Clube inglês não recebeu propostas oficiais pelo atacante brasileiro, que segue fora dos planos do treinador; Vasco monitora situação",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/tecnico-do-tottenham-abre-o-jogo-sobre-futuro-de-richarlison-nada-mudou/",
+    "time": "2026-12-18T19:51:00.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Caixa concederá linha de crédito de R$ 3 bilhões ao BRB",
+    "d": "Operação terá prazo de dez anos para pagamento; banco público federal também assumirá a administração dos novos depósitos judiciais",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/caixa-concedera-linha-de-credito-de-r-3-bilhoes-ao-brb/",
+    "time": "2026-12-18T19:48:41.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Ucrânia controla 20% da região de Donetsk, diz governo",
+    "d": "Forças russas tentam capturar toda a região, embora os avanços tenham desacelerado com a linha de frente praticamente estagnada",
+    "link": "https://www.cnnbrasil.com.br/internacional/ucrania-controla-20-da-regiao-de-donetsk-diz-governo/",
+    "time": "2026-12-18T19:48:11.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Luiza Helena Trajano lidera lista de empresários mais citados pelo ChatGPT",
+    "d": "Levantamento analisou quase 600 mil respostas da inteligência artificial para identificar as lideranças empresariais brasileiras com maior visibilidade na ferramenta",
+    "link": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/luiza-helena-trajano-lidera-lista-de-empresarios-mais-citados-pelo-chatgpt/",
+    "time": "2026-12-18T19:42:44.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Procon-SC notifica empresas após cancelamento de show de Shakira",
+    "d": "Informação foi confirmada pela diretora do Procon do estado catarinense, Michele Alves, em entrevista ao Bastidores CNN nesta sexta-feira (18); empresas têm até 48h para fornecer informações necessárias sobre o caso a…",
+    "link": "https://www.cnnbrasil.com.br/pop/procon-sc-notifica-empresas-apos-cancelamento-de-show-de-shakira/",
+    "time": "2026-12-18T19:42:04.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Tabata Amaral defende mais mulheres no governo e no STF: 'Você não corrompe uma mulher com charuto e prostituta'",
+    "d": "Deputada evitar criticar petista por não indicar mulheres ao Supremo e espera contar com seu apoio para disputar a Prefeitura de São Paulo em 2028.",
+    "link": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T19:41:21.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "'Espere eu crescer que te mostro': menina que defendeu igualdade de gênero na TV nos anos 70 se torna advogada condecorada",
+    "d": "Polly Weitzman deu entrevista à BBC em 1971, aos 9 anos, defendendo que mulheres devem ter oportunidades iguais aos homens. Cinquenta e cinco anos depois, o vídeo viralizou.",
+    "link": "https://www.bbc.com/portuguese/articles/c3wy0y4nyyvro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T19:35:58.000Z"
+  },
+  {
+    "cat": "comercio",
+    "src": "CNN Brasil",
+    "h": "Curitiba reduz tarifa de ônibus a R$ 5,90 e renova contratos por 15 anos",
+    "d": "Passagem ficará congelada por dois anos a partir de janeiro de 2027 e deve impactar 70 mil usuários; acordo prevê 300 novos veículos e mais de R$ 300 milhões em investimentos",
+    "link": "https://www.cnnbrasil.com.br/infra/curitiba-reduz-tarifa-de-onibus-a-r-590-e-renova-contratos-por-15-anos/",
+    "time": "2026-12-18T19:34:26.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Dois detentos serram grades e escapam de prisão usando lençóis na Bélgica",
+    "d": "Homens compartilhavam uma cela em uma prisão em Mons, cidade no sudoeste do país; polícia fez apelo público por ajuda para localizar os fugitivos",
+    "link": "https://www.cnnbrasil.com.br/internacional/dois-detentos-serram-grades-e-escapam-de-prisao-usando-lencois-na-belgica/",
+    "time": "2026-12-18T19:30:11.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
+    "d": "Megaspeed Reprodução/TV Globo Os Estados Unidos incluíram nesta sexta-feira (18) 47 empresas em sua lista de restrições comerciais. Entre elas, está uma unidade indonésia da Megaspeed, empresa de nuvem sediada em Sing…",
+    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml",
+    "time": "2026-12-18T19:26:46.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+    "d": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their…",
+    "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+    "time": "2026-12-18T19:23:13.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Márcio Canella deixa presídio com tornozeleira após decisão do STF",
+    "d": "Político deixou a cadeia no mesmo dia em que foi diplomado por procuração durante cerimônia realizada pelo TRE-RJ",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/marcio-canella-deixa-presidio-com-tornozeleira-apos-decisao-do-stf/",
+    "time": "2026-12-18T19:22:52.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Internacional inicia reformulação e confirma saída de dois volantes",
+    "d": "Clube gaúcho passa por mudanças na diretoria e no elenco para 2027; Colorado jogará a Série B do Campeonato Brasileiro na próxima temporada",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/internacional-inicia-reformulacao-e-confirma-saida-de-dois-volantes/",
+    "time": "2026-12-18T19:22:30.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Lula sanciona lei com benefícios fiscais para catadores de recicláveis",
+    "d": "Projeto prevê um abatimento automático de imposto na compra de resíduos de catadores e cooperativas do setor",
+    "link": "https://www.cnnbrasil.com.br/politica/lula-sanciona-lei-com-beneficios-fiscais-para-catadores-de-reciclaveis/",
+    "time": "2026-12-18T19:19:53.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Inés Santos: a mulher que transformou a própria casa em refúgio contra a violência em uma das regiões mais perigosas do Equador",
+    "d": "'Não podemos deixar que o medo nos limite', diz a líder comunitária premiada pelo ACNUR, em entrevista à BBC News Brasil. Santos acolhe em sua casa crianças e adolescentes expostos a um ambiente de violência.",
+    "link": "https://www.bbc.com/portuguese/articles/cqrmggmvd93go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T19:17:47.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+    "d": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancell…",
+    "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+    "time": "2026-12-18T19:13:43.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Time inglês é investigado por usar estádio como garantia de empréstimo",
+    "d": "Clube da Premier League é suspeito de não obter autorização prévia do regulador independente do futebol; investigação pode resultar em multa, mas não prevê perda de pontos",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/time-ingles-e-investigado-por-usar-estadio-como-garantia-de-emprestimo/",
+    "time": "2026-12-18T19:12:51.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Portugal agiliza entrada de imigrantes qualificados e investidores",
+    "d": "Empresas atribuem o agravamento da escassez de mão de obra no país às restrições à imigração impostas desde 2024",
+    "link": "https://www.cnnbrasil.com.br/internacional/portugal-agiliza-entrada-de-imigrantes-qualificados-e-investidores/",
+    "time": "2026-12-18T19:11:24.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+    "d": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T19:09:26.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Lula decide que Audo Faleiro assumirá o comando do Itamaraty no lugar de Mauro Vieira",
+    "d": "Palácio do Itamaraty Reprodução/ Agência Brasília O assessor-chefe-adjunto da Assessoria Especial da Presidência, Audo Faleiro, deve assumir o Ministério das Relações Exteriores no próximo governo no lugar de Mauro Vi…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/18/audo-faleiro-deve-assumir-comando-do-itamaraty-no-lugar-de-mauro-vieira-no-novo-mandato-de-lula.ghtml",
+    "time": "2026-12-18T18:58:58.000Z"
+  },
+  {
+    "cat": "comercio",
+    "src": "BBC News Brasil",
+    "h": "Por que o krill antártico é uma das criaturas mais importantes do planeta — e muitos nem ouviram falar dele",
+    "d": "Boa parte da vida da Antártida depende do krill. Ele sustenta uma cadeia alimentar essencial e desempenha papel fundamental para o equilíbrio do planeta.",
+    "link": "https://www.bbc.com/portuguese/articles/cmwy4dek540lo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T18:39:14.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "d": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T18:22:59.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+    "d": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kenne…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+    "time": "2026-12-18T17:58:54.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
+    "d": "A Dívida Pública Federal (DPF) poderá chegar a R$ 11,5 trilhões no fim de 2027, de acordo com projeções divulgadas pelo Tesouro Nacional nesta sexta-feira (18). O órgão trabalha com uma faixa entre R$ 10,9 trilhões e…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
+    "time": "2026-12-18T17:57:36.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+    "d": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their…",
+    "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+    "time": "2026-12-18T17:18:16.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Dosimetria: Moraes reduz pena de prisão de 'Débora do Batom' para 9 anos e seis meses",
+    "d": "Débora Rodrigues dos Santos é ré no STF por crimes como associação criminosa armada e golpe de Estado Reprodução O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta sexta-feira (18) para 9…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/18/moraes-reduz-para-9-anos-e-seis-meses-pena-de-prisao-para-debora-do-batom.ghtml",
+    "time": "2026-12-18T17:14:18.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
+    "d": "Alexandre de Moraes em sessão plenária do STF - 10/12/2026 Sophia Santos/STF O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou o arquivamento do inquérito que investigou suspeitas de interf…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/18/moraes-manda-arquivar-inquerito-sobre-suspeita-de-interferencia-de-bolsonaro-na-pf.ghtml",
+    "time": "2026-12-18T16:58:31.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+    "d": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+    "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T16:24:32.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
+    "d": "O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (18) que é necessário ajustar as contas e \"tomar cuidado\" com o Orçamento para que o Brasil possa voltar a crescer. Lula negou que esteja fazendo c…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
+    "time": "2026-12-18T16:21:14.000Z"
+  },
+  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "German states back commission to assess possible ban on far-right AfD",
     "d": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
     "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T15:51:58.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Confiança do consumidor nos EUA melhora em dezembro",
-    "d": "Indicador da Universidade de Michigan superou as projeções do mercado mas incertezas econômicas ainda preocupam",
-    "link": "https://www.cnnbrasil.com.br/economia/money/negocios/confianca-do-consumidor-nos-eua-melhora-em-dezembro/",
-    "time": "2026-12-18T15:50:32.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Análise: Desastres naturais deixam R$ 19 bilhões de prejuízo ao país",
-    "d": "Desastres naturais atingiram causados pelo El Niño quase 16 milhões de brasileiros entre julho e novembro, segundo a CNM; análise de Pedro Côrtes para o CNN Novo Dia",
-    "link": "https://www.cnnbrasil.com.br/nacional/brasil/analise-desastres-naturais-deixam-r-19-bilhoes-de-prejuizo-ao-pais/",
-    "time": "2026-12-18T15:48:31.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Calor e temporais marcam último fim de semana da primavera; veja previsão",
-    "d": "Instabilidade deve atingir diferentes regiões entre sábado (19) e domingo (20); em São Paulo, chuva forte pode provocar alagamentos",
-    "link": "https://www.cnnbrasil.com.br/nacional/brasil/calor-e-temporais-marcam-ultimo-fim-de-semana-da-primavera-veja-previsao/",
-    "time": "2026-12-18T15:47:23.000Z"
   },
   {
     "cat": "brasil",
@@ -40,100 +280,12 @@
     "time": "2026-12-18T15:45:25.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Ibama investiga manchas de óleo no litoral de três estados do Nordeste",
-    "d": "Órgão ambiental acionou grupos de avaliação de poluição após registros na Paraíba, em Pernambuco e no Rio Grande do Norte",
-    "link": "https://www.cnnbrasil.com.br/nacional/nordeste/ibama-investiga-manchas-de-oleo-no-litoral-de-tres-estados-do-nordeste/",
-    "time": "2026-12-18T15:44:05.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "EUA: Congresso aprova projeto para banir veículos chineses ao menos 15 anos",
-    "d": "Medida aprovada no Congresso segue para sanção do presidente Donald Trump e prevê restrições a partir de 2027",
-    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-congresso-aprova-projeto-para-banir-veiculos-chineses-ao-menos-15-anos/",
-    "time": "2026-12-18T15:39:47.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Sem Wesley, Jornal italiano detalha “sérios apuros” da Roma",
-    "d": "Desde a lesão do lateral ex-Flamengo, o time da capital italiana não venceu mais e viu o desempenho piorar consideravelmente, segundo a imprensa local",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/sem-wesley-jornal-italiano-detalha-serios-apuros-da-roma/",
-    "time": "2026-12-18T15:31:16.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Aeroporto de Confins (MG) deve receber 480 mil passageiros no fim de ano",
-    "d": "Movimentação está prevista entre 19 de dezembro e 5 de janeiro; aeroportos administrados pela mesmo concessionária prevê movimentação próxima aos 1,3 milhão de pessoas",
-    "link": "https://www.cnnbrasil.com.br/infra/aeroporto-de-confins-mg-deve-receber-480-mil-passageiros-no-fim-de-ano/",
-    "time": "2026-12-18T15:30:32.000Z"
-  },
-  {
     "cat": "economia",
     "src": "G1",
     "h": "Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e prepara divisão de negócios",
     "d": "Logo da Raízen Divulgação A Raízen anunciou nesta sexta-feira (18) a conclusão de seu processo de recuperação extrajudicial, iniciado em março deste ano. Com dívidas de R$ 61,4 bilhões, o processo é o maior do tipo já…",
     "link": "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml",
     "time": "2026-12-18T15:28:45.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Fachin espera solução do caso de Deltan no TSE, mas não descarta intervir",
-    "d": "Presidente do Supremo defende que impasse seja resolvido no âmbito da Justiça Eleitoral e sinaliza que poderá agir caso não haja uma solução nos próximos dias",
-    "link": "https://www.cnnbrasil.com.br/politica/fachin-espera-solucao-do-caso-de-deltan-no-tse-mas-nao-descarta-intervir/",
-    "time": "2026-12-18T15:25:23.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Lula sinaliza a aliados manter Luiz Marinho no Ministério do Trabalho",
-    "d": "Guilherme Boulos era cotado para a posição e deve continuar na Secretaria-Geral; presidente ainda avalia desenho da nova Esplanada",
-    "link": "https://www.cnnbrasil.com.br/politica/lula-sinaliza-a-aliados-manter-luiz-marinho-no-ministerio-do-trabalho/",
-    "time": "2026-12-18T15:19:48.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Lula tenta isolar Tarcísio ao montar equipe ministerial, dizem fontes",
-    "d": "Convites a dirigentes partidários do grupo do governador são vistos como estratégicos por interlocutores",
-    "link": "https://www.cnnbrasil.com.br/politica/lula-tenta-isolar-tarcisio-ao-montar-equipe-ministerial-dizem-fontes/",
-    "time": "2026-12-18T15:17:22.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Paralisação dos rodoviários afeta transporte público em Belo Horizonte",
-    "d": "Categoria cobra reajuste salarial e movimento provoca atrasos nos ônibus nesta sexta-feira",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/paralisacao-dos-rodoviarios-afeta-transporte-publico-em-belo-horizonte/",
-    "time": "2026-12-18T15:16:57.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "d": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T15:16:26.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Vídeo: Cratera engole ciclovia na zona Norte de São Paulo",
-    "d": "Asfalto cedeu na avenida Nadir Dias de Figueiredo na Vila Maria e a CET (Companhia de Engenharia de Tráfego) interditou trecho no sentido bairro",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-cratera-engole-ciclovia-na-zona-norte-de-sao-paulo/",
-    "time": "2026-12-18T15:09:11.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
-    "d": "À medida que mais empresas são vítimas de vazamentos de dados, veja o que você pode fazer para se proteger.",
-    "link": "https://www.bbc.com/portuguese/articles/cm5y110zqzzxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T14:48:33.000Z"
   },
   {
     "cat": "internacional",
@@ -250,7 +402,7 @@
   {
     "cat": "economia",
     "src": "G1",
-    "h": "Dólar opera em leve alta, com dados do setor externo e quadro fiscal no radar; Ibovespa cai",
+    "h": "Dólar inverte e passa a cair, com dados do setor externo e quadro fiscal no radar; Ibovespa recua",
     "d": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novo…",
     "link": "https://g1.globo.com/economia/noticia/2026/12/18/dolar-ibovespa.ghtml",
     "time": "2026-12-18T12:14:39.000Z"
@@ -272,36 +424,12 @@
     "time": "2026-12-18T12:03:05.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-    "d": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
-    "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T11:57:00.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "BBC News Brasil",
     "h": "Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha",
     "d": "Uma bebê espanhola recebeu um transplante duplo de pulmão que salvou sua vida, proveniente de um doador considerado um dos doadores mais jovens do mundo.",
     "link": "https://www.bbc.com/portuguese/articles/cqj9mmk4pvggo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T11:54:53.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Como cultivar hortaliças em sistema de hidroponia",
-    "d": "Tomates produzidos por hidroponia em Rondônia. Agrovida/Divulgação O cultivo de hortaliças por hidroponia é uma técnica em que as plantas se desenvolvem sem o uso de terra, recebendo os nutrientes necessários por meio…",
-    "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/18/como-cultivar-hortalicas-em-sistema-de-hidroponia.ghtml",
-    "time": "2026-12-18T11:47:17.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
-    "d": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro O Ministério do Planejamento e Orçamento confirmou que o salário mínimo a partir de janeiro de 2027, com pagamento em fevereiro, será de R$ 1.743. O decr…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml",
-    "time": "2026-12-18T11:29:35.000Z"
   },
   {
     "cat": "brasil",
@@ -313,59 +441,11 @@
   },
   {
     "cat": "economia",
-    "src": "G1",
-    "h": "Banco Central do Japão eleva taxa de juros ao maior nível em 31 anos",
-    "d": "Iene, a moeda do Japão REUTERS/Kim Kyung-Hoon O Banco Central do Japão (BoJ) elevou nesta sexta-feira (18) a taxa básica de juros para 1,5%, o maior nível em 31 anos. A medida, que já era esperada, busca conter a infl…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/18/banco-do-japao-eleva-taxa-de-juros-ao-maior-nivel-em-31-anos.ghtml",
-    "time": "2026-12-18T11:22:06.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Após caso Deltan, Fachin pede em carta que ministros evitem decisões individuais",
-    "d": "Fachin se manifesta sobre diplomação de Dallagnol O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, divulgou nesta sexta-feira (18) uma carta em que pede que os ministros da Corte evitem tomar dec…",
-    "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/18/apos-caso-deltan-fachin-pede-em-carta-que-ministros-evitem-decisoes-individuais.ghtml",
-    "time": "2026-12-18T11:18:09.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-    "d": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds…",
-    "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-    "time": "2026-12-18T11:17:06.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
-    "d": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Robert F Kennedy Jr flew to Samoa in 2019 as p…",
-    "link": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
-    "time": "2026-12-18T11:00:06.000Z"
-  },
-  {
-    "cat": "economia",
     "src": "The Guardian",
     "h": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
     "d": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US Ever since the midterm elections, Lina Khan has been fielding calls from n…",
     "link": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
     "time": "2026-12-18T11:00:05.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Tabata Amaral: 'Tem desembargador que recebe R$ 500 mil por mês, mas a culpa é de quem ganha um salário mínimo?'",
-    "d": "Deputada evitar criticar petista por não indicar mulheres ao STF e espera contar com seu apoio para disputar a prefeitura de São Paulo em 2028.",
-    "link": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T08:26:39.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-    "d": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-    "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T08:22:27.000Z"
   },
   {
     "cat": "internacional",
@@ -378,34 +458,10 @@
   {
     "cat": "internacional",
     "src": "BBC News",
-    "h": "Anthropic unveils hundreds of potential biological AI discoveries",
-    "d": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-    "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T07:06:04.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
     "h": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
     "d": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
     "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T07:05:36.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Quase metade das cidades de SP tem a primavera mais chuvosa em 29 anos; veja situação na sua cidade",
-    "d": "Quase metade das cidades de SP tem a primavera mais chuvosa em 29 anos Metade das cidades do estado de São Paulo registrou a primavera mais chuvosa dos últimos 29 anos. Em algumas delas, choveu mais que o dobro do esp…",
-    "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/18/sp-primavera-recorde-chuvas-cemaden.ghtml",
-    "time": "2026-12-18T05:00:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "A volta das empresas ao financiamento de campanhas eleitorais - O Assunto #1869",
-    "d": "Em 2015, o Supremo Tribunal Federal proibiu doações de empresas a campanhas eleitorais. A decisão veio no auge da Operação Lava Jato, que serviu de gatilho para tentar estancar a engrenagem do toma lá dá cá na polític…",
-    "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/18/a-volta-das-empresas-ao-financiamento-de-campanhas-eleitorais-o-assunto-1869.ghtml",
-    "time": "2026-12-18T03:30:00.000Z"
   },
   {
     "cat": "internacional",
@@ -424,18 +480,10 @@
     "time": "2026-12-18T01:28:32.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "A corrida por vacina de mpox com surto e novas mortes: 'Não é desespero, mas preocupação'",
-    "d": "Ministério da Saúde ressaltou que a vacinação contra a mpox não é destinada à população em geral. O público-alvo prioritário é restrito a pessoas vivendo com HIV e com indicador de imunodepressão grave.",
-    "link": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T23:37:09.000Z"
-  },
-  {
     "cat": "economia",
     "src": "The Guardian",
-    "h": "New York City moves to regulate Amazon deliveries as company threatens new fees",
-    "d": "Bill would limit current practice of hiring outside delivery companies, providing stronger worker protections The New York City council approved legislation Thursday aimed at overhauling Amazon’s delivery operations,…",
+    "h": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
+    "d": "Legislation limits current practice of hiring outside delivery companies, providing stronger worker protections The New York City council approved legislation on Thursday aimed at overhauling Amazon’s delivery operati…",
     "link": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
     "time": "2026-12-17T23:08:01.000Z"
   },
@@ -446,14 +494,6 @@
     "d": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egyp…",
     "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
     "time": "2026-12-17T21:58:47.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
-    "d": "Reservar um período de férias pode expor detalhes sigilosos sobre as nossas vidas, como números de passaporte até informações médicas. Com o aumento dos ciberataques, especialistas explicam como podemos limitar os ris…",
-    "link": "https://www.bbc.com/portuguese/articles/cm702ppn1yejo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T20:15:53.000Z"
   },
   {
     "cat": "internacional",
@@ -514,34 +554,10 @@
   {
     "cat": "internacional",
     "src": "The Guardian",
-    "h": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-    "d": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green folia…",
-    "link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-    "time": "2026-12-17T11:00:40.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Por que Londres conseguiu limpar seu maior rio e São Paulo ainda não fez isso com o Tietê",
-    "d": "Londres levou mais de um século para trazer o Tâmisa de volta à vida. São Paulo tenta despoluir o Tietê há mais de 30 anos, com bilhões investidos, e o rio segue impróprio em vários trechos.",
-    "link": "https://www.bbc.com/portuguese/articles/cqrmyr32w2p3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T10:15:27.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
     "h": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
     "d": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike…",
     "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
     "time": "2026-12-17T09:45:09.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas",
-    "d": "As irmãs receberam diagnósticos iniciais que não identificaram a doença genética. Enquanto a mais nova se recuperou completamente após o tratamento, a mais velha convive com sequelas neurológicas. Entenda a condição e…",
-    "link": "https://www.bbc.com/portuguese/articles/cwm2m35qeerpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T08:50:33.000Z"
   },
   {
     "cat": "internacional",
@@ -550,14 +566,6 @@
     "d": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
     "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T07:52:54.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-    "d": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a se…",
-    "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-    "time": "2026-12-17T05:00:05.000Z"
   },
   {
     "cat": "economia",
@@ -598,14 +606,6 @@
     "d": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US w…",
     "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
     "time": "2026-12-16T11:01:36.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "A química acabou? Como G20 distanciou (ainda mais) Lula e Trump",
-    "d": "Brasil foi o único país a não assinar a declaração final da cúpula, marcada por críticas de Lula às políticas americanas e pelo distanciamento entre os dois.",
-    "link": "https://www.bbc.com/portuguese/articles/cmde18pj724jo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T09:25:54.000Z"
   },
   {
     "cat": "internacional",
