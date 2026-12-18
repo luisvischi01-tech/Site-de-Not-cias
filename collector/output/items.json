@@ -1,19 +1,203 @@
 [
   {
     "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "13º salário: 2º parcela deve ser paga até esta sexta (18)",
+    "d": "Valor do benefício varia de acordo om tempo de serviço e remuneração",
+    "link": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/13o-salario-2o-parcela-deve-ser-paga-ate-esta-sexta-18/",
+    "time": "2026-12-18T03:01:37.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "MPRJ denuncia 11 pessoas pela morte de policial no Rio; três são do CV",
+    "d": "Justiça decreta prisão preventiva de acusados por homicídio qualificado do agente Marcus Vinicius na Operação Contenção, em 28 de outubro de 2025",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/mprj-denuncia-11-pessoas-pela-morte-de-policial-no-rio-tres-sao-do-cv/",
+    "time": "2026-12-18T03:01:11.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Câmara cria bancada cristã e aumenta participação de lideranças religiosas com voto e fala em reunião de líderes",
+    "d": "A Câmara dos Deputados aprovou, em reunião na noite de quarta-feira (16), a criação da bancada cristã. O grupo de parlamentares que deve integrar a bancada vai poder participar, por meio de um líder com direito a voz…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/18/camara-cria-bancada-crista-e-aumenta-participacao-de-liderancas-religiosas-com-voto-e-fala-em-reuniao-de-lideres.ghtml",
+    "time": "2026-12-18T03:00:01.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "13º salário: prazo para pagamento da 2ª parcela termina hoje; calculadora mostra o valor a receber",
+    "d": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Termina nesta sexta-feira (18) o prazo para as empresas pagarem a segunda parcela do 13º salário aos trabalhadores com carteira assinada. Quem ainda não rece…",
+    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/18/13o-salario-pagamento-2a-parcela-calculadora.ghtml",
+    "time": "2026-12-18T03:00:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Recebeu o 13º salário? Veja como organizar as dívidas e as despesas de início de ano",
+    "d": "Empresas têm até esta sexta-feira (18) para pagar a segunda parcela do 13º salário Os trabalhadores que recebem o 13º salário em duas parcelas devem receber a segunda até esta sexta-feira (18). O dinheiro chega em mei…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/18/recebeu-o-13o-salario-veja-como-organizar-as-dividas-e-as-despesas-de-inicio-de-ano.ghtml",
+    "time": "2026-12-18T03:00:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Vorcaro pede para participar de conciliações sobre restituição do BRB e diz ser credor do banco – e não devedor",
+    "d": "Daniel Vorcaro Divulgação A defesa de Daniel Vorcaro, ex-dono do Banco Master, acionou o Supremo Tribunal Federal (STF) nesta quinta-feira (17) para pedir que o ex-banqueiro participe das audiências de conciliação sob…",
+    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/vorcaro-pede-para-participar-de-conciliacoes-sobre-restituicao-do-brb-e-diz-ser-credor-do-banco-e-nao-devedor.ghtml",
+    "time": "2026-12-18T03:00:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "CNN Brasil",
+    "h": "Orçamento de 2027 prevê R$ 826 bi em juros e recorde em emendas",
+    "d": "Aprovada pelo Congresso nesta quinta-feira (17), proposta reserva R$ 7,5 trilhões em despesas, amplia recursos para áreas sociais e estabelece novas regras para o controle dos gastos públicos",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/orcamento-de-2027-preve-r-826-bi-em-juros-e-recorde-em-emendas/",
+    "time": "2026-12-18T02:52:30.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "LDO 2027 incorpora gatilhos de corte de gastos e prevê alta da dívida",
+    "d": "Texto aprovado pelo Congresso detalha redução de emendas, custeio administrativo e benefícios tributários; meta de superávit primário para 2027 é de R$ 73,2 bilhões",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ldo-2027-incorpora-gatilhos-de-corte-de-gastos-e-preve-alta-da-divida/",
+    "time": "2026-12-18T02:44:43.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Endrick dispara sobre momento no Real Madrid: “Quero sair”",
+    "d": "\"Estou muito contente. Vamos ver o que vai acontecer\", limitou-se a dizer o jovem atacante brasileiro sobre o suposto interesse do Milan",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/endrick-dispara-sobre-momento-no-real-madrid-quero-sair/",
+    "time": "2026-12-18T02:43:24.000Z"
+  },
+  {
+    "cat": "comercio",
+    "src": "CNN Brasil",
+    "h": "Santos anuncia renovação de Everton Cebolinha; saiba detalhes",
+    "d": "Atacante chegou ao Peixe no segundo semestre e foi peça importante na campanha de recuperação no Campeonato Brasileiro, terminando com a classificação para a Libertadores",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/santos-anuncia-renovacao-de-everton-cebolinha-saiba-detalhes/",
+    "time": "2026-12-18T02:28:42.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Yago Dora cai em Pipeline, e Medina fica a uma vitória do tetra mundial",
+    "d": "Atual campeão mundial, brasileiro foi eliminado pelo francês Marco Mignot nas oitavas de finald o Lexus Pipe Masters, no Havaí, nos Estados Unidos",
+    "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/yago-dora-cai-em-pipeline-e-medina-fica-a-uma-vitoria-do-tetra-mundial/",
+    "time": "2026-12-18T02:19:49.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Leonardo Valverde, investigado como elo entre Ibaneis e Vorcaro, é preso em Brasília",
+    "d": "Leonardo Valverde, empresário preso no âmbito da operação Compliance Zero, em foto de arquivo LinkedIn/Reprodução O empresário Leonardo Nogueira Valverde de Morais se entregou à Polícia Federal e foi preso na noite de…",
+    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/leonardo-valverde-investigado-como-elo-entre-ibaneis-e-vorcaro-e-detido.ghtml",
+    "time": "2026-12-18T02:14:40.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+    "d": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+    "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T02:02:10.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
+    "d": "Ex-procurador chegou a ser diplomado pelo TRE do Paraná nesta quinta-feira (17/12), mas no mesmo dia os efeitos dessa cerimônia foram suspensos e restabelecidos por decisões no TSE e STF.",
+    "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T01:40:10.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "CNN Brasil",
+    "h": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bi em emendas",
+    "d": "Relatório prevê R$ 68,7 bilhões para emendas, mesmo após corte de 10% aprovado na PEC do ajuste; texto também reforça o Bolsa Família e projeta superávit de R$ 108,5 bilhões",
+    "link": "https://www.cnnbrasil.com.br/politica/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bi-em-emendas/",
+    "time": "2026-12-18T01:40:00.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Congresso aprova orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
+    "d": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas O Congresso Nacional aprovou nesta quinta-feira (17) o orçamento da União para 2027, o primeiro ano do novo mandato do…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml",
+    "time": "2026-12-18T01:39:39.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "CNN Brasil",
+    "h": "Congresso aprova LDO e define regras para cortes de emendas parlamentares",
+    "d": "Texto mantém meta de superávit de 0,5% do PIB, prevê salário mínimo de R$ 1.717 e estabelece critérios para distribuição e execução dos valores retirados de emendas parlamentares definidos pela PEC de ajuste fiscal",
+    "link": "https://www.cnnbrasil.com.br/politica/congresso-aprova-ldo-e-define-regras-para-cortes-de-emendas-parlamentares/",
+    "time": "2026-12-18T01:39:39.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas",
+    "d": "Pedro França/Agência Senado O Congresso Nacional aprovou nesta quinta-feira (17) a Lei de Diretrizes Orçamentárias (LDO) de 2027 em sessão conjunta do Senado Federal e da Câmara dos Deputados. A LDO é a lei que define…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-ldo-de-2027-com-protecao-a-agencias-reguladoras-e-sistema-para-acompanhar-emendas.ghtml",
+    "time": "2026-12-18T01:38:50.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Vídeo: condenado por homicídio zomba da Justiça e ameaça juiz em MG",
+    "d": "Acusado de matar e esquartejar colega de cela em Francisco Sá foi condenado a 21 anos de prisão após prometer fugir para atacar autoridades",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/video-condenado-por-homicidio-zomba-da-justica-e-ameaca-juiz-em-mg/",
+    "time": "2026-12-18T00:58:28.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Justiça manda prefeitura de SP desligar luzes de Natal por risco de choque",
+    "d": "Determinação aponta que enfeites no centro e na Avenida Paulista oferecem riscos para a população; CNN Brasil procurou prefeitura e aguarda retorno",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/justica-manda-prefeitura-de-sp-desligar-luzes-de-natal-por-risco-de-choque/",
+    "time": "2026-12-18T00:43:59.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Rumo à Fazenda, Trabuco exalta educação nos 70 anos da Fundação Bradesco",
+    "d": "Escolhido por Lula, executivo deixará o conselho do banco; evento lançou curta sobre Amador Aguiar",
+    "link": "https://www.cnnbrasil.com.br/educacao/rumo-a-fazenda-trabuco-exalta-educacao-nos-70-anos-da-fundacao-bradesco/",
+    "time": "2026-12-18T00:41:36.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+    "d": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T00:32:48.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "d": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T23:57:19.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Guerra de liminares: Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol",
+    "d": "Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol O ministro Luiz Fux, do Supremo Tribunal Federal (STF), decidiu na noite desta quinta-feira (17) restabelecer a validade da diplomação do senado…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-fux-suspende-decisao-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml",
+    "time": "2026-12-17T23:55:06.000Z"
+  },
+  {
+    "cat": "brasil",
     "src": "BBC News Brasil",
     "h": "A corrida por vacina de mpox em meio a surto de casos e novas mortes: 'Não é desespero, mas preocupação'",
     "d": "Ministério da Saúde ressaltou que a vacinação contra a mpox não é destinada à população em geral. O público-alvo prioritário é restrito a pessoas vivendo com HIV e com indicador de imunodepressão grave.",
     "link": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T23:37:09.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Acelen Renováveis projeta atingir capacidade plena em 2030, diz novo CEO",
-    "d": "Segundo o CEO, os contratos de compra e venda já firmados cobrem cerca de 90% da capacidade produtiva planejada; Samartzis menciona que, entre os compradores, estão empresas globais do setor de aviação",
-    "link": "https://www.cnnbrasil.com.br/infra/acelen-renovaveis-projeta-atingir-capacidade-plena-em-2030-diz-novo-ceo/",
-    "time": "2026-12-17T23:27:18.000Z"
   },
   {
     "cat": "internacional",
@@ -22,102 +206,6 @@
     "d": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T23:22:33.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Erika Hilton deixa PSOL e anuncia filiação ao PT após reunião com Lula",
-    "d": "Anúncio foi feito pela deputada federal reeleita em suas redes sociais nesta quinta-feira (17)",
-    "link": "https://www.cnnbrasil.com.br/politica/erika-hilton-deixa-psol-e-anuncia-filiacao-ao-pt-apos-reuniao-com-lula/",
-    "time": "2026-12-17T23:22:19.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Suzano reduz gastos com manutenção e prevê investir R$ 10 bi em 2027",
-    "d": "Valor representa redução em relação aos R$ 11,3 bilhões estimados para 2026; companhia destinará R$ 1 bilhão à expansão da base florestal e R$ 600 milhões à estratégia de hedge florestal",
-    "link": "https://www.cnnbrasil.com.br/agro/suzano-reduz-capex-e-preve-investir-r-10-bi-em-2027/",
-    "time": "2026-12-17T23:21:39.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Cleitinho é diplomado governador de Minas Gerais pelo TRE",
-    "d": "Vice-governador, senadores e deputados federais e estaduais também tiveram seus cargos oficializados",
-    "link": "https://www.cnnbrasil.com.br/politica/cleitinho-e-diplomado-governador-de-minas-gerais-pelo-tre/",
-    "time": "2026-12-17T23:18:49.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "EUA realizam planejamento militar para possível operação em Cuba, diz fonte",
-    "d": "Informação foi confirmada por três autoridades americanas e um ex-membro a par das discussões; detalhes permanecem incertos",
-    "link": "https://www.cnnbrasil.com.br/internacional/eua-realizam-planejamento-militar-para-possivel-operacao-em-cuba-diz-fonte/",
-    "time": "2026-12-17T23:14:11.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Petrobras estuda dados sísmicos no Golfo do México para parceria com Pemex",
-    "d": "Chambriard acrescentou que recebeu um telefonema do presidente Luiz Inácio Lula da Silva no dia anterior, no qual ele perguntou sobre o andamento das negociações",
-    "link": "https://www.cnnbrasil.com.br/infra/petrobras-estuda-dados-sismicos-no-golfo-do-mexico-para-parceria-com-pemex/",
-    "time": "2026-12-17T23:08:54.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
-    "d": "Ex-procurador chegou a ser diplomado pelo TRE do Paraná nesta quinta-feira (17/12), mas no mesmo dia os efeitos dessa cerimônia foram suspensos por liminar no TSE.",
-    "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T23:08:22.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Conselho de Paz de Trump firma acordo para treinar força policial em Gaza",
-    "d": "Egito deverá treinar cerca de 3.000 palestinos para integrar o grupo de segurança; Hamas afirma estar pronto para transferir o poder do território",
-    "link": "https://www.cnnbrasil.com.br/internacional/conselho-de-paz-de-trump-firma-acordo-para-treinar-forca-policial-em-gaza/",
-    "time": "2026-12-17T23:04:29.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "CVM vai à Justiça para restabelecer OPA da Oncoclínicas",
-    "d": "Em defesa assinada pela Advocacia-Geral da União, órgão diz que a suspensão prejudica os acionistas da empresa e quer que o caso seja decidido em Brasília",
-    "link": "https://www.cnnbrasil.com.br/economia/money/negocios/cvm-vai-a-justica-para-restabelecer-opa-da-oncoclinicas/",
-    "time": "2026-12-17T23:03:42.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Com aval da Austrália, JBS sela parceria com fundo soberano da Indonésia",
-    "d": "Acordo prevê investimento de US$ 2,5 bilhões por participação de 25% em joint venture que reunirá operações da companhia na Austrália e na Nova Zelândia",
-    "link": "https://www.cnnbrasil.com.br/agro/com-aval-da-australia-jbs-sela-parceria-com-fundo-soberano-da-indonesia/",
-    "time": "2026-12-17T23:00:47.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Ele nasceu no ‘povoado do chocolate’ e provou ao Vaticano que duas mãos não são necessárias para consagrar o pão",
-    "d": "Sacerdote espanhol Mariano Pérez nasceu com aqueiria e desafia visões sobre deficiência, pregando normalidade e gratidão; padre acompanha fiéis em diversas paróquias, como Fermoselle e Cibanal",
-    "link": "https://www.cnnbrasil.com.br/curiosidades/ele-nasceu-no-povoado-do-chocolate-e-provou-ao-vaticano-que-duas-maos-nao-sao-necessarias-para-consagrar-o-pao/",
-    "time": "2026-12-17T23:00:43.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Renegociação de dívidas rurais passa a incluir débitos desde 2021",
-    "d": "CMN amplia operações contempladas, inclui financiamentos em dia e flexibiliza a comprovação de perdas; conselho também atualizou preços de garantia da agricultura familiar",
-    "link": "https://www.cnnbrasil.com.br/agro/renegociacao-de-dividas-rurais-passa-a-incluir-debitos-desde-2021/",
-    "time": "2026-12-17T22:58:09.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Inmet emite alertas de tempestade para o centro-sul para o fim de semana",
-    "d": "Avisos meteorológicos abrangem diversas regiões brasileiras entre sexta-feira (18) e domingo (20)",
-    "link": "https://www.cnnbrasil.com.br/nacional/brasil/inmet-emite-alertas-de-tempestade-para-o-centro-sul-para-o-fim-de-semana/",
-    "time": "2026-12-17T22:58:08.000Z"
   },
   {
     "cat": "internacional",
@@ -130,8 +218,8 @@
   {
     "cat": "brasil",
     "src": "G1",
-    "h": "Congresso derruba 11 vetos de Lula incluindo reajustes para o Poder Judiciário e regras de portes de armas para policiais",
-    "d": "Na última sessão do Congresso Nacional de 2026, deputados e senadores derrubaram 11 vetos do presidente Luiz Inácio Lula da Silva (PT). A sessão marcou também a última do terceiro mandato do petista, antes de sua quar…",
+    "h": "Congresso derruba 13 vetos de Lula incluindo reajustes para o Poder Judiciário e regras de portes de armas para policiais",
+    "d": "Na última sessão do Congresso Nacional de 2026, deputados e senadores derrubaram 13 vetos do presidente Luiz Inácio Lula da Silva (PT). A sessão marcou também a última do terceiro mandato do petista, antes de sua quar…",
     "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml",
     "time": "2026-12-17T22:25:28.000Z"
   },
@@ -142,14 +230,6 @@
     "d": "Sessão do Congresso votou vetos presidenciais nesta quinta-feira (17) Vinicius Loures/Câmara dos Deputados O Congresso Nacional derrubou o veto do presidente Luiz Inácio Lula da Silva (PT) que impedia que municípios q…",
     "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml",
     "time": "2026-12-17T22:24:10.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-    "d": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T22:21:37.000Z"
   },
   {
     "cat": "internacional",
@@ -288,14 +368,6 @@
     "time": "2026-12-17T19:15:50.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Comissão do Congresso aprova Orçamento com R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
-    "d": "senador Eduardo Braga (MDB-AM). Ton Molina/Agência Senado A Comissão Mista de Orçamento (CMO) aprovou nesta quinta-feira (17) o Orçamento de 2027. Com previsão de direcionar R$ 68,7 bilhões para emendas parlamentares…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml",
-    "time": "2026-12-17T18:10:31.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "The Guardian",
     "h": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
@@ -328,23 +400,7 @@
     "time": "2026-12-17T16:38:34.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Inquérito das Fake News: Mendonça revoga medidas cautelares impostas por Moraes contra auditor da Receita",
-    "d": "O ministro do STF, André Mendonça Antonio Augusto/STF O ministro André Mendonça, do Supremo Tribunal Federal (STF), revogou, na noite de quarta-feira (16), as principais medidas cautelares impostas ao auditor fiscal d…",
-    "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/17/inquerito-das-fake-news-mendonca-revoga-medidas-cautelares-impostas-por-moraes-contra-auditor-da-receita.ghtml",
-    "time": "2026-12-17T16:26:58.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
-    "d": "O Tribunal Superior Eleitoral (TSE) formou maioria nesta quinta-feira (17) para negar o registro de candidatura de Deltan Dallagnol (Novo-PR), eleito senador pelo Paraná. O julgamento, no entanto, foi suspenso após um…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/tse-mendonca-pede-vista-e-suspende-julgamento-da-candidatura-de-deltan-dallagnol.ghtml",
-    "time": "2026-12-17T16:08:48.000Z"
-  },
-  {
-    "cat": "brasil",
+    "cat": "economia",
     "src": "G1",
     "h": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
     "d": "Dario Durigan, atual ministro da Fazenda. Washington Costa/MF O ministro da Fazenda, Dario Durigan, estimou que a ampliação do limite de faturamento do Simples Nacional, discutida pelo Congresso Nacional, pode provoca…",
@@ -354,26 +410,10 @@
   {
     "cat": "internacional",
     "src": "BBC News",
-    "h": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-    "d": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T15:55:52.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
     "h": "Sicily to offer €500 a month to stop young people leaving",
     "d": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
     "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T15:54:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Após aval à Lei da Dosimetria, Moraes revisa pena de 37 condenados pelo 8 de janeiro",
-    "d": "Alexandre de Moraes em sessão plenária do STF Antonio Augusto/STF O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), determinou nesta quinta-feira (17) a redução da pena de 37 condenados pelos atos gol…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/apos-aval-a-lei-da-dosimetria-moraes-revisa-pena-de-37-condenados-pelo-8-de-janeiro.ghtml",
-    "time": "2026-12-17T15:42:18.000Z"
   },
   {
     "cat": "economia",
@@ -433,22 +473,6 @@
   },
   {
     "cat": "economia",
-    "src": "G1",
-    "h": "Ford do Brasil faz recall do SUV Territory por risco de incêndio",
-    "d": "Ford Territory 2024. Divulgação / Ford A Ford anunciou nesta quinta-feira (17) um recall do Territory, modelos 2024 e 2025, por risco de incêndio no compartimento do motor. Uma falha na montagem pode provocar uma trin…",
-    "link": "https://g1.globo.com/carros/noticia/2026/12/17/recall-ford-territory.ghtml",
-    "time": "2026-12-17T13:31:42.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
-    "d": "Imagem ilustrativa jovens usando o celular Reprodução/ RBS TV A Itália aprovou uma lei que proíbe o acesso de menores de 13 anos às redes sociais. A medida segue a tendência de outros países que vêm adotando restriçõe…",
-    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/italia-proibe-redes-sociais-para-menores-de-13-anos.ghtml",
-    "time": "2026-12-17T13:28:16.000Z"
-  },
-  {
-    "cat": "economia",
     "src": "The Guardian",
     "h": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
     "d": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered th…",
@@ -470,14 +494,6 @@
     "d": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the…",
     "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
     "time": "2026-12-17T12:00:38.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Dólar cai e fecha a R$ 5,67, em linha com o exterior e com falas de Galípolo no radar; Ibovespa sobe",
-    "d": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novo…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
-    "time": "2026-12-17T12:00:23.000Z"
   },
   {
     "cat": "brasil",
@@ -518,14 +534,6 @@
     "d": "Londres levou mais de um século para trazer o Tâmisa de volta à vida. São Paulo tenta despoluir o Tietê há mais de 30 anos, com bilhões investidos, e o rio segue impróprio em vários trechos.",
     "link": "https://www.bbc.com/portuguese/articles/cqrmyr32w2p3o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T10:15:27.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-    "d": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T10:12:48.000Z"
   },
   {
     "cat": "internacional",
