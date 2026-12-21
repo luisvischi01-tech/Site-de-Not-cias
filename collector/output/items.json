@@ -1,43 +1,139 @@
 [
   {
+    "cat": "comercio",
+    "src": "CNN Brasil",
+    "h": "Importações chinesas de soja do Brasil caíram em novembro em meio à fraca demanda",
+    "d": "Queda para 3,79 milhões de toneladas foi impulsionada por margens fracas de esmagamento e menor oferta nacional no período",
+    "link": "https://www.cnnbrasil.com.br/agro/importacoes-chinesas-de-soja-3/",
+    "time": "2026-12-20T23:33:33.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Cuba consegue resistir a um ataque dos EUA? O que se sabe sobre as Forças Armadas da ilha",
+    "d": "Com cerca de 50 mil militares na ativa e arsenal soviético envelhecido, país aposta em mobilização popular e guerra assimétrica para enfrentar eventual ofensiva",
+    "link": "https://www.cnnbrasil.com.br/internacional/cuba-consegue-resistir-a-um-ataque-dos-eua-o-que-se-sabe-sobre-as-forcas-armadas-da-ilha/",
+    "time": "2026-12-20T23:33:07.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Voo da Starship é adiado devido a condições climáticas; saiba nova data",
+    "d": "Elon Musk anunciou o adiamento da missão nas redes sociais e explicou que outros fatores, além do clima, também impediram que a SpaceX completasse o lançamento",
+    "link": "https://www.cnnbrasil.com.br/ciencia/voo-da-starship-e-adiado-devido-a-condicoes-climaticas-saiba-nova-data/",
+    "time": "2026-12-20T23:31:27.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "China e Rússia vão defender Cuba? O que os aliados da ilha podem ou não fazer em meio à pressão dos EUA",
+    "d": "Moscou envia petróleo e promete apoio financeiro enquanto Pequim constrói parques solares e é apontada por Washington como operadora de antenas de espionagem",
+    "link": "https://www.cnnbrasil.com.br/internacional/china-e-russia-vao-defender-cuba-o-que-os-aliados-da-ilha-podem-ou-nao-fazer-em-meio-a-pressao-dos-eua/",
+    "time": "2026-12-20T23:18:24.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+    "d": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration’s “petty an…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+    "time": "2026-12-20T23:07:02.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Rede de supermercados é proibida pela Justiça de usar Natal e Ano Novo como folga de escala no PA",
+    "d": "Decisão do TRT-8 determina que o Mateus Supermercados conceda dois dias de descanso por semana aos funcionários, sem contabilizar os feriados de 25 de dezembro e 1º de janeiro como folgas semanais",
+    "link": "https://www.cnnbrasil.com.br/nacional/norte/pa/rede-de-supermercados-e-proibida-pela-justica-de-usar-natal-e-ano-novo-como-folga-de-escala-no-pa/",
+    "time": "2026-12-20T23:04:22.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Manu Bahtidão sofre queimaduras após ser atingida por fogos em show no AM",
+    "d": "Artista foi atingida durante apresentação no interior do Amazonas; após receber atendimento médico, ela conseguiu concluir o show e tranquilizou os fãs nas redes sociais",
+    "link": "https://www.cnnbrasil.com.br/pop/celebridades/manu-bahtidao-sofre-queimaduras-apos-ser-atingida-por-fogos-em-show-no-am/",
+    "time": "2026-12-20T22:52:35.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Polícia investiga 23 casos de incêndios florestais criminosos no Pará",
+    "d": "Investigações ocorrem em meio à crise de queimadas que já provocou impactos na saúde da população, no oeste do Pará e no Arquipélago do Marajó.",
+    "link": "https://www.cnnbrasil.com.br/nacional/norte/pa/policia-investiga-23-casos-de-incendios-florestais-criminosos-no-para/",
+    "time": "2026-12-20T22:29:58.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "O cubo mágico da política brasileira",
+    "d": "Seria o cubo mágico da política brasileira insolúvel ou faltaria interesse em resolvê-lo?",
+    "link": "https://www.cnnbrasil.com.br/politica/o-cubo-magico-da-politica-brasileira/",
+    "time": "2026-12-20T22:20:40.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "d": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T22:19:15.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Chuvas no RJ: bairros seguem há mais de 24 horas sem luz na capital fluminense",
+    "d": "Localidades estão sem energia elétrica desde a tarde de sábado (19); segundo a concessionária, serviço será restabelecido até meia-noite desta segunda-feira",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/chuvas-no-rj-bairros-seguem-ha-mais-de-24-horas-sem-luz-na-capital-fluminense/",
+    "time": "2026-12-20T22:13:22.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Frigorífico de SC anuncia encerramento das atividades e cita Reforma Tributária e escala 5×2",
+    "d": "Empresa afirma que cenário econômico, Reforma Tributária, redução da jornada de trabalho e adoção da escala 5x2 ampliaram dificuldades para manter as operações",
+    "link": "https://www.cnnbrasil.com.br/agro/frigorifico-de-sc-anuncia-encerramento-das-atividades-e-cita-reforma-tributaria-e-escala-5x2/",
+    "time": "2026-12-20T22:12:29.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Corinthians chega a acordo com Yuri Alberto e evita prejuízo milionário",
+    "d": "Partes acertaram uma saída amigável e, portanto, não há nenhuma pendência financeira entre jogador e clube; Yuri deixa o Timão após 246 partidas disputadas e três títulos conquistados",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-chega-a-acordo-com-yuri-alberto-e-evita-prejuizo-milionario/",
+    "time": "2026-12-20T22:08:35.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Gabriel Medina faz primeiro post após tetra mundial de surfe: “Faria tudo de novo”",
+    "d": "Tetracampeão mundial de surfe, Gabriel Medina fez publicação nas redes sociais neste domingo (20), agradeceu pelo apoio da torcida e refletiu sobre a conquista",
+    "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/gabriel-medina-faz-primeiro-post-apos-tetra-mundial-de-surfe-faria-tudo-de-novo/",
+    "time": "2026-12-20T21:53:10.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Entidades elogiam escolha de novo chanceler e cobram medidas de valorização dos diplomatas profissionais",
+    "d": "Audo Faleiro Vinícius Toledo / FPA Entidades que representam servidores do Ministério das Relações Exteriores (MRE) elogiaram a escolha do presidente Luiz Inácio Lula da Silva de indicar o embaixador Audo Faleiro para…",
+    "link": "https://g1.globo.com/politica/politico/noticia/2026/12/20/entidades-elogiam-escolha-de-novo-chanceler-e-cobram-medidas-de-valorizacao-dos-diplomatas-profissionais.ghtml",
+    "time": "2026-12-20T21:34:34.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "A morte do estudante sul-coreano, que virou referência em provas, após suspeitas de fraude com IA",
+    "d": "A morte do guru dos estudos Lee Jin-woo lança luz sobre o enorme peso dos exames na definição do futuro dos jovens sul-coreanos",
+    "link": "https://www.bbc.com/portuguese/articles/cv5yy85gw8p1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T21:08:12.000Z"
+  },
+  {
     "cat": "brasil",
     "src": "BBC News Brasil",
     "h": "O mistério dos esqueletos de mais de 600 anos achados na Torre de Londres",
     "d": "Os vestígios abrangem 600 anos, desde a construção da Torre no século 11 até o século 17.",
     "link": "https://www.bbc.com/portuguese/articles/c680828eye8zo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-20T20:13:49.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Com assistência de Cristiano Ronaldo, Al-Nassr vence e avança à final da Supercopa Saudita",
-    "d": "Time de Riade venceu o Al-Kholood por 2 a 0, na tarde deste domingo (20), pela semifinal da Supercopa Saudita; CR7 nao balançou as redes, mas contribuiu com assitência para o gol de Mané",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-saudita/com-assistencia-de-cristiano-ronaldo-al-nassr-vence-e-avanca-a-final-da-supercopa-saudita/",
-    "time": "2026-12-20T19:56:48.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Vídeo mostra caminhão sendo derrubado pelo vento na cidade do Rio de Janeiro",
-    "d": "Rajadas intensas de vento provocaram o acidente gravado por motorista que passava pela via durante as chuvas que atingiram a cidade no sábado (19)",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/video-mostra-caminhao-sendo-derrubado-pelo-vento-na-cidade-do-rio-de-janeiro/",
-    "time": "2026-12-20T19:38:31.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Líder, Arsenal vence e afunda Manchester United na lanterna da Premier League",
-    "d": "Gunners fizeram o dever de casa, com mais dificuldade do que o esperado, mas mandaram um de seus maiores rivais para o último lugar do Campeonato Inglês",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/lider-arsenal-vence-e-afunda-manchester-united-na-lanterna-da-premier-league/",
-    "time": "2026-12-20T19:34:48.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Chuvas no RJ: adolescente morre ao ser atingido por raio em Nova Iguaçu, na Baixada Fluminense",
-    "d": "Outras duas pessoas ficaram feridas em um campo de futebol; bairros da capital e de outras cidades continuam sem luz por conta das tempestades",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/chuvas-no-rj-adolescente-morre-ao-ser-atingido-por-raio-em-nova-iguacu-na-baixada-fluminense/",
-    "time": "2026-12-20T19:21:27.000Z"
   },
   {
     "cat": "brasil",
@@ -49,43 +145,11 @@
   },
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Quem foi a ex-“The Voice Brasil” Fabi Oliveira, que morreu aos 48 anos",
-    "d": "Cantora gostava de compartilhar vídeos dos shows que fazia pelo Brasil e seus momentos de beleza; amigos lamentaram a morte nas redes sociais",
-    "link": "https://www.cnnbrasil.com.br/pop/celebridades/quem-foi-a-ex-the-voice-brasil-fabi-oliveira-que-morreu-aos-48-anos/",
-    "time": "2026-12-20T18:50:48.000Z"
-  },
-  {
-    "cat": "brasil",
     "src": "G1",
     "h": "De saída do Itamaraty, Mauro Vieira deseja sorte a sucessor, agradece Lula e diz que Brasil saiu do 'isolamento internacional'",
     "d": "Chanceler Mauro Vieira Mateus Oliveira/MRE O ministro das Relações Exteriores, Mauro Vieira, publicou uma mensagem neste domingo (20) na qual desejou sorte ao seu sucessor, Audo Faleiro, agradeceu o presidente Luiz In…",
     "link": "https://g1.globo.com/politica/politico/noticia/2026/12/20/de-saida-do-itamaraty-mauro-vieira-deseja-sorte-a-sucessor-agradece-lula-e-diz-que-brasil-saiu-do-isolamento-internacional.ghtml",
     "time": "2026-12-20T18:42:27.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "EUA emitem alertas de perigo para voos em zona que inclui espaço aéreo de Cuba",
-    "d": "Avisos são divulgados em meio às tensões entre Washington e Havana, mas não citam atividades militares, apenas um lançamento no local da base da SpaceX",
-    "link": "https://www.cnnbrasil.com.br/internacional/eua-emitem-alertas-de-perigo-para-voos-em-zona-que-inclui-espaco-aereo-de-cuba/",
-    "time": "2026-12-20T18:39:32.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Vídeo: chuva forte derruba árvores e atinge veículos e imóveis em BH",
-    "d": "Aviso válido até a noite deste domingo prevê ventos fortes chuvas intensas e possibilidade de queda de granizo em diversas regiões",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/video-chuva-forte-derruba-arvores-e-atinge-veiculos-e-imoveis-em-bh/",
-    "time": "2026-12-20T18:33:28.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "CNN Brasil",
-    "h": "Juros alto nos EUA ameaça empresas de inteligência artificial",
-    "d": "Alta de 0,25 ponto percentual no taxa dos Estados Unidos encarece o crédito e afeta o financiamento de empresas de inteligência artificial",
-    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/juros-alto-nos-eua-ameaca-empresas-de-inteligencia-artificial/",
-    "time": "2026-12-20T18:20:07.000Z"
   },
   {
     "cat": "brasil",
@@ -104,44 +168,12 @@
     "time": "2026-12-20T18:05:14.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Por dentro das milícias palestinas que trabalham para Israel em Gaza",
-    "d": "Operação por grupos apoiados pelo governo israelense se tornaram rotina na região, apesar do cessar-fogo estabelecido; operações representam ameaça para cerca de dois milhões de habitantes",
-    "link": "https://www.cnnbrasil.com.br/internacional/por-dentro-das-milicias-palestinas-que-trabalham-para-israel-em-gaza/",
-    "time": "2026-12-20T18:00:27.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
     "d": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
     "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-20T17:57:08.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Vieira agradece Lula e se despede do Itamaraty após anúncio de Faleiro: “Profunda gratidão”",
-    "d": "Essa foi a segunda vez que o chanceler liderou o Ministério das Relações Exteriores; ministro também cumprimentou seu sucessor e desejou \"muito êxito\" ao colega",
-    "link": "https://www.cnnbrasil.com.br/politica/vieira-agradece-lula-e-se-despede-do-itamaraty-apos-anuncio-de-faleiro-profunda-gratidao/",
-    "time": "2026-12-20T17:53:03.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Acusado de agredir e manter atriz em cárcere privado vai para prisão domiciliar por decisão da Justiça",
-    "d": "Vander Gaeta teve prisão preventiva pelos crimes de tortura, violência doméstica, ameaça, sequestro, cárcere privado e lesão corporal em novembro. Após decisão do Tribunal de Justiça, passa a cumprir pena domiciliar",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/acusado-de-agredir-e-manter-atriz-em-carcere-privado-vai-para-prisao-domiciliar-por-decisao-da-justica/",
-    "time": "2026-12-20T17:51:29.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Um pedaço dos EUA em Cuba: Por que os americanos controlam a base de Guantánamo há mais de 120 anos",
-    "d": "Possível invasão americana volta a destacar papel fundamental da Baía de Guantánamo, instalação militar que já abrigou milhares de migrantes cubanos e haitianos e suspeitos de terrorismo após o 11 de setembro",
-    "link": "https://www.cnnbrasil.com.br/internacional/um-pedaco-dos-eua-em-cuba-por-que-os-americanos-controlam-a-base-de-guantanamo-ha-mais-de-120-anos/",
-    "time": "2026-12-20T17:46:00.000Z"
   },
   {
     "cat": "internacional",
@@ -176,28 +208,12 @@
     "time": "2026-12-20T15:50:46.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "d": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T15:50:30.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "G1",
     "h": "Ney Matogrosso, Pabllo Vittar e Alceu Valença: governo divulga lista completa de artistas da posse de Lula",
     "d": "A primeira-dama Janja Lula da Silva anunciou neste domingo (20) novos nomes que participarão do Festival do Brasil, evento previsto para a posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro, na Esplan…",
     "link": "https://g1.globo.com/politica/noticia/2026/12/20/janja-anuncia-novas-atracoes-para-posse-de-lula-veja-o-que-se-sabe.ghtml",
     "time": "2026-12-20T15:40:54.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
-    "d": "Carmaker says some I-Pace models now require software update cutting maximum capacity to 90% due to ‘thermal overload’ risk Thousands of Jaguar owners are being stopped from fully charging their electric cars because…",
-    "link": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
-    "time": "2026-12-20T15:33:54.000Z"
   },
   {
     "cat": "internacional",
@@ -250,9 +266,9 @@
   {
     "cat": "economia",
     "src": "The Guardian",
-    "h": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
-    "d": "Salim Patel’s Adhan Group has been more low key than rivals the Issa brothers – but the tough dealer has high hopes With his acquisition of Poundland, Salim Patel is being propelled from low-key Blackburn property inv…",
-    "link": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
+    "h": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+    "d": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop repo…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
     "time": "2026-12-20T14:00:07.000Z"
   },
   {
@@ -264,28 +280,12 @@
     "time": "2026-12-20T13:11:23.000Z"
   },
   {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
-    "d": "The Treasury is soon likely to be fretting about the hit to economic growth as a result of changes to settlement rules “People from overseas have always made a major contribution to the UK, economically and culturally…",
-    "link": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
-    "time": "2026-12-20T13:07:30.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "BBC News Brasil",
     "h": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
     "d": "A inteligência artificial (IA), combinada com um humilde roteador de wi-fi, vem ajudando os cientistas a rastrear os movimentos das pessoas através de paredes.",
     "link": "https://www.bbc.com/portuguese/articles/cwq6eezny8yvo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-20T12:59:01.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "How long can organisations keep your data, and should you be concerned?",
-    "d": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in…",
-    "link": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-    "time": "2026-12-20T12:00:05.000Z"
   },
   {
     "cat": "internacional",
@@ -328,14 +328,6 @@
     "time": "2026-12-20T10:30:00.000Z"
   },
   {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
-    "d": "‘Cinderella’ mode of transport attracting new operators and routes in Great Britain as travellers lured by cheapness, comfort and convenience Come Christmas, there is one mode of transport that sparkles – and it’s not…",
-    "link": "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
-    "time": "2026-12-20T10:00:03.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "Iran bans sale of GTA 6 over violence and nudity",
@@ -374,14 +366,6 @@
     "d": "Além do Airbnb: como imóveis sociais são negociados acima do teto legal em SP “Naquele apartamento, você pega R$ 5 mil por mês. [...] Quanto mais bonito, maior o valor do aluguel.” A promessa de rendimento foi feita p…",
     "link": "https://g1.globo.com/economia/noticia/2026/12/20/teto-legal-imoveis-sociais-em-sp.ghtml",
     "time": "2026-12-20T08:00:00.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-    "d": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145 The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and i…",
-    "link": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
-    "time": "2026-12-20T07:00:02.000Z"
   },
   {
     "cat": "economia",
@@ -441,14 +425,6 @@
   },
   {
     "cat": "economia",
-    "src": "The Guardian",
-    "h": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-    "d": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email, free app or daily news podcast Some Qantas fligh…",
-    "link": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-    "time": "2026-12-20T03:19:54.000Z"
-  },
-  {
-    "cat": "economia",
     "src": "G1",
     "h": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
     "d": "O MEI deve fazer a declaração Anual do Simples Nacional (DASN-SIMEI) Divulgação/Sebrae Termina neste domingo (20) o prazo para micro e pequenas empresas optantes pelo Simples Nacional cancelarem suas escolhas sobre co…",
@@ -488,28 +464,12 @@
     "time": "2026-12-20T02:00:53.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Por que 'O Senhor dos Anéis: A Sociedade do Anel' é uma obra-prima do terror",
-    "d": "Em dezembro de 2021 (25 anos atrás), estreava o primeiro filme da adaptação do clássico de J.R.R. Tolkien para o cinema, produzida por Peter Jackson: um épico, por um lado, e um pesadelo, de outro.",
-    "link": "https://www.bbc.com/portuguese/articles/ckr5g56714qgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T19:45:25.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
     "d": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
     "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T19:12:38.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
-    "d": "O Ministério da Fazenda informou neste sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, representante dos estados, acolheu pedido das Confederações Nacionais representativas de tod…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
-    "time": "2026-12-19T18:35:06.000Z"
   },
   {
     "cat": "internacional",
@@ -526,22 +486,6 @@
     "d": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T17:22:40.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-    "d": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Be…",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-    "time": "2026-12-19T15:19:00.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-    "d": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-gen…",
-    "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-    "time": "2026-12-19T14:00:38.000Z"
   },
   {
     "cat": "economia",
@@ -568,14 +512,6 @@
     "time": "2026-12-19T10:40:03.000Z"
   },
   {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "‘We’re having way too much fun’: the couple behind hit LaplandUK on why they won’t sell it",
-    "d": "Having drawn 400,000 UK visitors a year by opening in Manchester, they are aiming their sleigh further afield “I always say that Father Christmas does not do marketing, so you’ll never see an advert for LaplandUK,” sa…",
-    "link": "https://www.theguardian.com/business/2026/dec/19/laplanduk-manchester-founders-interview",
-    "time": "2026-12-19T10:00:34.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "The Guardian",
     "h": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
@@ -594,26 +530,18 @@
   {
     "cat": "internacional",
     "src": "The Guardian",
-    "h": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-    "d": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days a…",
-    "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-    "time": "2026-12-18T20:48:02.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
     "h": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
     "d": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he i…",
     "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
     "time": "2026-12-18T20:06:26.000Z"
   },
   {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
-    "d": "I spent years trying to ensure we would notice before AIs go rogue. I’m quitting to focus on buying the world time Lead Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown I just resigned…",
-    "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-    "time": "2026-12-18T19:38:03.000Z"
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Tabata Amaral defende mais mulheres no governo e no STF: 'Você não corrompe uma mulher com charuto e prostituta'",
+    "d": "Deputada evitar criticar petista por não indicar mulheres ao Supremo e espera contar com seu apoio para disputar a Prefeitura de São Paulo em 2028.",
+    "link": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T19:41:21.000Z"
   },
   {
     "cat": "internacional",
@@ -624,12 +552,60 @@
     "time": "2026-12-18T19:13:43.000Z"
   },
   {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
+    "d": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US Ever since the midterm elections, Lina Khan has been fielding calls from n…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+    "time": "2026-12-18T11:00:05.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "California passes historic ban on some artificial stone products amid lung disease crisis",
+    "d": "State grappling with dramatic increase in cases of silicosis among mostly Latino workers installing countertops California occupational health officials have approved a first-in-the-nation ban on the fabrication of ce…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+    "time": "2026-12-18T01:28:32.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
+    "d": "Legislation limits current practice of hiring outside delivery companies, providing stronger worker protections The New York City council approved legislation on Thursday aimed at overhauling Amazon’s delivery operati…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+    "time": "2026-12-17T23:08:01.000Z"
+  },
+  {
     "cat": "internacional",
     "src": "The Guardian",
     "h": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
     "d": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egyp…",
     "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
     "time": "2026-12-17T21:58:47.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+    "d": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick, the US commerce secretary and a ke…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+    "time": "2026-12-17T19:15:50.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+    "d": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered th…",
+    "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+    "time": "2026-12-17T13:16:11.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
+    "d": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+    "time": "2026-12-17T12:00:38.000Z"
   },
   {
     "cat": "internacional",
@@ -640,6 +616,14 @@
     "time": "2026-12-17T09:45:09.000Z"
   },
   {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
+    "d": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential election Smartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the votin…",
+    "link": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
+    "time": "2026-12-16T20:59:39.000Z"
+  },
+  {
     "cat": "internacional",
     "src": "The Guardian",
     "h": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
@@ -648,11 +632,19 @@
     "time": "2026-12-16T16:31:39.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "O que a Rússia alega contra os brasileiros presos envolvidos em disputa diplomática por suposto espião",
-    "d": "Além da jogadora Letícia Villar, outros três brasileiros foram condenados por crimes ligados a drogas, com penas que chegam a 12 anos de prisão.",
-    "link": "https://www.bbc.com/portuguese/articles/cwz0kz2132yko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T11:18:01.000Z"
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
+    "d": "Healthcare workers and medical facilities begin to feel impacts of Trump’s cuts to Medicaid and Medicare Angel Hendrickson works in home care in LaPorte, Indiana, caring for clients with debilitating illnesses. In Jan…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
+    "time": "2026-12-16T12:00:37.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+    "d": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US w…",
+    "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+    "time": "2026-12-16T11:01:36.000Z"
   }
 ]
