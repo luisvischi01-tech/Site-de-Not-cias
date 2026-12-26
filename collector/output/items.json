@@ -1,59 +1,179 @@
 [
   {
     "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+    "d": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the…",
+    "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+    "time": "2026-12-26T07:15:27.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Jovens temem que IA está roubando seus empregos – e estudos mostram que eles têm razão",
+    "d": "Embora a devastação em massa do emprego não tenha se concretizado tendências de contratação impõem desafios urgentes a governos, empresas e à sociedade como um todo",
+    "link": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/jovens-temem-que-ia-esta-roubando-seus-empregos-e-estudos-mostram-que-eles-tem-razao/",
+    "time": "2026-12-26T07:10:37.000Z"
+  },
+  {
+    "cat": "internacional",
     "src": "BBC News",
-    "h": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "d": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T01:15:47.000Z"
+    "h": "Al Jazeera network banned from operating in Pakistan",
+    "d": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+    "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T07:05:51.000Z"
   },
   {
     "cat": "brasil",
     "src": "CNN Brasil",
-    "h": "Incêndio em casa de repouso deixa 13 mortos em Porto Belo, Santa Catarina",
-    "d": "Sete pessoas foram resgatadas com vida e encaminhadas a hospitais; bombeiros controlaram as chamas e continuam as buscas no imóvel",
-    "link": "https://www.cnnbrasil.com.br/nacional/sul/sc/incendio-em-casa-de-repouso-deixa-13-mortos-em-porto-belo-santa-catarina/",
-    "time": "2026-12-26T00:43:09.000Z"
+    "h": "De alimentos a produtos de limpeza: relembre o que entrou na mira da Anvisa em 2026",
+    "d": "Fiscalização sanitária levou a recolhimentos e suspensões de itens de marcas conhecidas; casos envolveram suspeitas de contaminação, falhas de fabricação e produtos sem autorização",
+    "link": "https://www.cnnbrasil.com.br/saude/de-alimentos-a-produtos-de-limpeza-relembre-o-que-entrou-na-mira-da-anvisa-em-2026/",
+    "time": "2026-12-26T07:00:41.000Z"
   },
   {
     "cat": "brasil",
     "src": "CNN Brasil",
-    "h": "Aos 52 anos, atriz Hilary Swank anuncia nascimento do terceiro filho em pleno Natal",
-    "d": "Artista publicou foto com o recém-nascido mas manteve o nome e detalhes do bebê em segredo; casada com o empresário Philip Schneider desde 2018, Hilary já é mãe dos gêmeos Aya e Ohm, que nasceram em abril de 2023",
-    "link": "https://www.cnnbrasil.com.br/pop/celebridades/aos-52-anos-atriz-hilary-swank-anuncia-nascimento-do-terceiro-filho-em-pleno-natal/",
-    "time": "2026-12-26T00:17:43.000Z"
+    "h": "Boxing Day: veja os jogos, horários e onde assistir à rodada de Natal da Premier League",
+    "d": "Rodada da liga inglesa terá duelos entre equipes da parte de cima da tabela e craques como Haaland em campo",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/boxing-day-veja-os-jogos-horarios-e-onde-assistir-a-rodada-de-natal-da-premier-league/",
+    "time": "2026-12-26T07:00:04.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
+    "d": "Neste ano, conversas em algumas cidades do Brasil já passaram dos 40°C mesmo antes do verão. Fernando Frazão/Agência Brasil Elineuza Gomes Ferreira, 40, trabalha como mototaxista em Manacapuru, no Amazonas. Todos os d…",
+    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/26/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia.ghtml",
+    "time": "2026-12-26T07:00:01.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Após seis horas de operação, bombeiros encerram trabalhos em incêndio que matou 14 pessoas em SC",
+    "d": "Casa de repouso em Porto Belo foi atingida durante a noite de Natal; sete pessoas foram resgatadas e levadas a hospitais na região",
+    "link": "https://www.cnnbrasil.com.br/nacional/sul/sc/apos-seis-horas-de-operacao-bombeiros-encerram-trabalhos-em-incendio-que-matou-14-pessoas-em-sc/",
+    "time": "2026-12-26T06:47:10.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Onda de calor no Brasil: suor excessivo pode ser sinal de hiperidrose; veja quando procurar um médico e quais são os tratamentos",
+    "d": "Segundo a Sociedade Brasileira de Dermatologia, transpiração que começou há pouco tempo, atinge o corpo todo ou aparece à noite precisa de avaliação médica",
+    "link": "https://www.cnnbrasil.com.br/saude/onda-de-calor-no-brasil-suor-excessivo-pode-ser-sinal-de-hiperidrose-veja-quando-procurar-um-medico-e-quais-sao-os-tratamentos/",
+    "time": "2026-12-26T06:33:45.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Fachin deve se reunir com Mendonça antes de decidir sobre relatoria do caso Master",
+    "d": "Presidente do STF avalia, neste momento, que o ministro tem condições éticas e técnicas para conduzir investigações; Paulo Gonet vê risco de nulidades no processo",
+    "link": "https://www.cnnbrasil.com.br/politica/fachin-deve-se-reunir-com-mendonca-antes-de-decidir-sobre-relatoria-do-caso-master/",
+    "time": "2026-12-26T06:30:03.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Eleições no Congresso serão primeiro teste para coalizão idealizada por Lula",
+    "d": "Estratégia é manter Hugo e Alcolumbre no comando das Casas para blindar governo do avanço da oposição",
+    "link": "https://www.cnnbrasil.com.br/politica/eleicoes-no-congresso-serao-primeiro-teste-para-coalizao-idealizada-por-lula/",
+    "time": "2026-12-26T06:20:13.000Z"
   },
   {
     "cat": "comercio",
     "src": "CNN Brasil",
-    "h": "China ameaça retaliar EUA após Trump anunciar apoio à restrição de chips de IA",
-    "d": "Projeto aprovado por unanimidade no Congresso americano prevê limitar exportação de chips avançados a adversários como China e Rússia",
-    "link": "https://www.cnnbrasil.com.br/internacional/china-ameaca-retaliar-eua-apos-trump-anunciar-apoio-a-restricao-de-chips-de-ia/",
-    "time": "2026-12-26T00:02:36.000Z"
+    "h": "Promessa de Lula, tarifa zero está travada no Congresso há cinco anos",
+    "d": "Sem consenso sobre o financiamento, debate sobre a gratuidade no transporte público fica para 2027 e deve integrar a lista de prioridades do governo federal no próximo ano",
+    "link": "https://www.cnnbrasil.com.br/politica/promessa-de-lula-tarifa-zero-esta-travada-no-congresso-ha-cinco-anos/",
+    "time": "2026-12-26T06:00:00.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "At least 14 die in retirement home fire in Brazil",
+    "d": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government o…",
+    "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+    "time": "2026-12-26T05:27:33.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "At least 14 elderly killed in retirement home fire in southern Brazil",
+    "d": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+    "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T05:23:39.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Japan's defence minister admits communication failures in soldier's death",
+    "d": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+    "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T05:10:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "EUA e China conseguirão manter sua frágil trégua em 2027?",
+    "d": "Em 2026, Trump e Xi passaram a investir em tom mais amigável, depois de hostilidade no âmbito da guerra comercial. Mark Schiefelbein/AP Photo/dpa/picture alliance via DW À medida que 2026 chega ao fim, as declarações…",
+    "link": "https://g1.globo.com/mundo/noticia/2026/12/26/eua-e-china-conseguirao-manter-sua-fragil-tregua-em-2027.ghtml",
+    "time": "2026-12-26T05:00:01.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+    "d": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T04:59:12.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Novas escolhas de Lula podem ampliar espaço do PT no primeiro escalão após queda de participação no último governo",
+    "d": "Vista aérea da Esplanada dos Ministérios Divulgação/Câmara dos Deputados As escolhas do presidente Lula para seu quarto mandato, que começa em janeiro, indicam que o PT pode recuperar parte do espaço perdido no primei…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/26/novas-escolhas-de-lula-podem-ampliar-espaco-do-pt-no-primeiro-escalao-apos-queda-de-participacao-no-ultimo-governo.ghtml",
+    "time": "2026-12-26T03:00:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
+    "d": "Aline e Kelly são irmãs, moram juntas e não pretendem mais casar ou ter filhos Arquivo Pessoal \"Brincamos que casamos uma com a outra\", conta a analista financeira Aline Machinievis, de 38 anos, sobre o fato de morar…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/26/as-mulheres-que-escolheram-comprar-imoveis-com-amigas-e-irmas-confiava-mais-nela-do-que-no-meu-marido.ghtml",
+    "time": "2026-12-26T03:00:00.000Z"
   },
   {
     "cat": "brasil",
     "src": "CNN Brasil",
-    "h": "Brasil enviará ao Paraguai ajuda humanitária especializada em resposta a inundações",
-    "d": "Missão inclui 38 bombeiros de estados brasileiros, além de equipamentos, botes, drones e cães de busca; país declarou calamidade climática após enchentes",
-    "link": "https://www.cnnbrasil.com.br/internacional/brasil-enviara-ao-paraguai-ajuda-humanitaria-especializada-em-resposta-a-inundacoes/",
-    "time": "2026-12-25T23:46:21.000Z"
+    "h": "Santa Catarina vai decretar luto oficial por mortes em casa de repouso",
+    "d": "Ao menos 14 pessoas morreram em decorrência de incêndio que atingiu a casa de repouso Lírios do Campo, em Porto Belo, no litoral de Santa Catarina",
+    "link": "https://www.cnnbrasil.com.br/nacional/sul/sc/santa-catarina-decreto-luto-oficial-mortes-casa-repouso/",
+    "time": "2026-12-26T02:51:05.000Z"
   },
   {
     "cat": "brasil",
     "src": "CNN Brasil",
-    "h": "Nova variante da covid-19 se espalha por todas as regiões do Brasil",
-    "d": "Linhagem PJ.2.1 já está presente em 17 estados e se tornou a mais frequente no país segundo levantamento feito pela Fiocruz",
-    "link": "https://www.cnnbrasil.com.br/saude/nova-variante-da-covid-19-se-espalha-por-todas-as-regioes-do-brasil/",
-    "time": "2026-12-25T23:34:52.000Z"
+    "h": "Vídeo mostra como ficou casa de repouso após incêndio trágico que deixou 14 mortos em SC",
+    "d": "Imagens obtidas pela CNN Brasil mostram, de cima, a destruição no imóvel em Porto Belo após o controle das chamas; agentes trabalham no local",
+    "link": "https://www.cnnbrasil.com.br/nacional/sul/sc/video-mostra-como-ficou-casa-de-repouso-apos-incendio-tragico-que-deixou-14-mortos-em-sc/",
+    "time": "2026-12-26T02:48:53.000Z"
   },
   {
     "cat": "brasil",
     "src": "CNN Brasil",
-    "h": "Rússia retoma ataques com mísseis contra Ucrânia horas após o fim da trégua de Natal",
-    "d": "Prefeito de Kiev relatou explosões e alertou que a capital ucraniana estava sob ataque balístico; trégua foi a primeira de três acordadas para as celebrações de fim de ano",
-    "link": "https://www.cnnbrasil.com.br/internacional/russia-retoma-ataques-com-misseis-contra-ucrania-horas-apos-o-fim-da-tregua-de-natal/",
-    "time": "2026-12-25T23:29:40.000Z"
+    "h": "Vídeo: Navio de guerra dos EUA é avistado perto de Cuba em meio a temores de possível ação militar contra a ilha",
+    "d": "Embarcação foi avistada por passageiros de um navio de cruzeiro e aparece em um vídeo gravado durante o Natal e compartilhado nas redes sociais",
+    "link": "https://www.cnnbrasil.com.br/internacional/navio-de-guerra-dos-eua-e-avistado-perto-de-cuba-em-meio-a-temores-de-possivel-acao-militar-contra-a-ilha/",
+    "time": "2026-12-26T01:40:47.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Vídeo mostra incêndio trágico em casa de repouso com 14 mortos em SC",
+    "d": "Imagens gravadas antes do acionamento da ocorrência mostram uma intensa coluna de fumaça preta saindo do imóvel em Porto Belo, no litoral catarinense; sete pessoas foram resgatadas com vida e encaminhadas à rede hospi…",
+    "link": "https://www.cnnbrasil.com.br/nacional/sul/sc/video-mostra-incendio-de-grandes-proporcoes-em-casa-de-repouso-com-mortos-em-sc/",
+    "time": "2026-12-26T01:20:27.000Z"
   },
   {
     "cat": "brasil",
@@ -64,60 +184,12 @@
     "time": "2026-12-25T22:09:48.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Wembanyama brilha no último quarto, e Spurs vence Knicks em revanche das finais da NBA",
-    "d": "Francês anota 41 pontos, sendo 18 no período decisivo, e comanda vitória de San Antonio por 93 a 91 em Nova York",
-    "link": "https://www.cnnbrasil.com.br/esportes/basquete/wembanyama-brilha-no-ultimo-quarto-e-spurs-vence-knicks-em-revanche-das-finais-da-nba/",
-    "time": "2026-12-25T21:30:02.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "US storms leave thousands without power and travel disrupted on Christmas Day",
     "d": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
     "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-25T21:15:05.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Será que uma reformulação radical das asas dos aviões poderia reduzir drasticamente o consumo de combustível?",
-    "d": "Projeto inovador pode reduzir em até trinta por cento o gasto de querosene em voos comerciais nas próximas décadas",
-    "link": "https://www.cnnbrasil.com.br/ciencia/sera-que-uma-reformulacao-radical-das-asas-dos-avioes-poderia-reduzir-drasticamente-o-consumo-de-combustivel/",
-    "time": "2026-12-25T21:10:07.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Horas após bater recorde de calor, São Paulo registra chuva de granizo com pedras de até 3 cm",
-    "d": "Motoristas relataram chuva de granizo nas proximidades do Pico do Jaraguá, na Rodovia dos Bandeirantes, na zona noroeste; mais cedo, São Paulo registrou 36,6°C, segundo a Defesa Civil estadual",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/horas-apos-bater-recorde-de-calor-sao-paulo-registra-chuva-de-granizo-com-pedras-de-ate-3-cm/",
-    "time": "2026-12-25T21:06:28.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "À medida que o planeta bate recordes de temperatura, o que a ciência climática nos diz sobre 2026?",
-    "d": "Relatório do Programa das Nações Unidas para o Meio Ambiente prevê que o aquecimento global ultrapasse as estimativas divulgadas anteriormente",
-    "link": "https://www.cnnbrasil.com.br/ciencia/a-medida-que-o-planeta-bate-recordes-de-temperatura-o-que-a-ciencia-climatica-nos-diz-sobre-2026/",
-    "time": "2026-12-25T20:10:51.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Fortaleza bate o martelo e renova contrato com Juan Pablo Vojvoda até o fim de 2027",
-    "d": "Comissão técnica do argentino também permanece no clube cearense, que se reapresenta no domingo; grupo foi decisivo para retorno à Série A",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/fortaleza/fortaleza-bate-o-martelo-e-renova-contrato-com-juan-pablo-vojvoda-ate-o-fim-de-2027/",
-    "time": "2026-12-25T20:10:09.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Onda de calor: Defesa Civil alerta para janeiro mais quente que a média em SP",
-    "d": "Previsão é de temperaturas acima da média, mas com eventos de chuva intensa e persistente durante o próximo mês no estado paulista",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/onda-de-calor-defesa-civil-alerta-para-janeiro-mais-quente-que-a-media-em-sp/",
-    "time": "2026-12-25T20:01:15.000Z"
   },
   {
     "cat": "internacional",
@@ -142,6 +214,14 @@
     "d": "Trump reconheceu que a legislação 'provavelmente causaria uma guerra comercial em grande escala e coisas piores'.",
     "link": "https://www.bbc.com/portuguese/articles/c6n0081ekplpo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-25T18:57:22.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Harry Potter fans and critics give their verdicts on new TV show",
+    "d": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+    "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T17:42:42.000Z"
   },
   {
     "cat": "brasil",
@@ -256,14 +336,6 @@
     "time": "2026-12-25T00:22:28.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Australian mainland set for first white Christmas in 20 years",
-    "d": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-    "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T23:45:25.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "G1",
     "h": "Em pronunciamento de Natal, Lula fala em enfrentar facções, fila de espera do SUS e 'custo de vida ainda alto'",
@@ -286,14 +358,6 @@
     "d": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
     "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-24T20:54:43.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Demand for cash jumps in Canada after cyber-attack warning",
-    "d": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T19:16:27.000Z"
   },
   {
     "cat": "brasil",
@@ -320,28 +384,12 @@
     "time": "2026-12-24T17:20:02.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Belgium's king uses Christmas message to call for end to political crisis",
-    "d": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T16:58:08.000Z"
-  },
-  {
     "cat": "economia",
     "src": "G1",
     "h": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
     "d": "Herbicida Roundup a venda em Encinitas, Califórnia, EUA Reuters / Mike Blake Dezenas de pacientes com câncer recorreram à Justiça dos Estados Unidos contra um acordo de US$ 7,25 bilhões da Bayer para encerrar milhares…",
     "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
     "time": "2026-12-24T16:45:19.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Sale of Meta smart glasses banned in Netherlands",
-    "d": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T16:40:54.000Z"
   },
   {
     "cat": "brasil",
@@ -401,35 +449,11 @@
   },
   {
     "cat": "economia",
-    "src": "G1",
-    "h": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
-    "d": "Candidatos a emprego observam um cartaz com vagas disponíveis durante uma feira de empregos em Bengaluru, Índia. REUTERS/Priyanshu Singh Durante três décadas, conseguir um emprego na área de tecnologia da informação (…",
-    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
-    "time": "2026-12-24T08:00:00.000Z"
-  },
-  {
-    "cat": "economia",
     "src": "The Guardian",
     "h": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
     "d": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of…",
     "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
     "time": "2026-12-24T07:00:55.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "As empresas chinesas que estão contratando jovens africanos para jogar videogames",
-    "d": "As empresas chinesas que estão contratando jovens africanos para jogar videogames BBC Importante: esta reportagem contém detalhes que poderão ser considerados ofensivos para alguns leitores. A popularidade dos jogos o…",
-    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/as-empresas-chinesas-que-estao-contratando-jovens-africanos-para-jogar-videogames.ghtml",
-    "time": "2026-12-24T07:00:01.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
-    "d": "US President Trump attends the FBI National Academy graduation ceremony in Quantico Kylie Cooper / Reuters O presidente dos Estados Unidos, Donald Trump, sancionou nesta quarta-feira (23) um pacote agrícola de quase U…",
-    "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/com-campo-pressionado-pela-guerra-no-ira-e-por-disputa-com-a-china-trump-sanciona-pacote-de-us-14-trilhao.ghtml",
-    "time": "2026-12-24T07:00:00.000Z"
   },
   {
     "cat": "internacional",
@@ -513,14 +537,6 @@
   },
   {
     "cat": "brasil",
-    "src": "G1",
-    "h": "Saiba quem é Camilo Santana, senador e ex-governador do Ceará que será ministro da Casa Civil de Lula",
-    "d": "O presidente Luiz Inácio Lula da Silva (PT) anunciou o senador Camilo Santana (PT-CE) como ministro da Casa Civil no seu próximo mandato, o quarto, que inicia em 2027. A indicação estava sendo ventilada desde o segund…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/23/saiba-quem-e-camilo-santana-senador-e-ex-governador-do-ceara-que-sera-ministro-da-casa-civil-de-lula.ghtml",
-    "time": "2026-12-23T19:23:44.000Z"
-  },
-  {
-    "cat": "brasil",
     "src": "BBC News Brasil",
     "h": "Lula anuncia leva de ministros petistas: quem são os nomes que vão compor novo mandato do presidente",
     "d": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidênci…",
@@ -558,14 +574,6 @@
     "d": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and…",
     "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
     "time": "2026-12-23T14:22:17.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "US military kills two people in strike on alleged drug boat in Caribbean",
-    "d": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Se…",
-    "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-    "time": "2026-12-23T13:35:13.000Z"
   },
   {
     "cat": "economia",
@@ -630,14 +638,6 @@
     "d": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schoo…",
     "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
     "time": "2026-12-22T05:00:56.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "King of Egyptian pop Mohamed Mounir dies aged 72",
-    "d": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music…",
-    "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-    "time": "2026-12-21T16:37:32.000Z"
   },
   {
     "cat": "economia",
