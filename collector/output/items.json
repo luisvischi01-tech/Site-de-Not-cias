@@ -1,67 +1,203 @@
 [
   {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "d": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T19:03:59.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Bets não regulamentadas serão proibidas de patrocinar equipes da Premier League",
+    "d": "Proibição afetará uniformes, estádios e anúncios, impactando grandes clubes ingleses a partir de 2027",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/bets-nao-regulamentadas-serao-proibidas-de-patrocinar-equipes-da-premier-league/",
+    "time": "2026-12-26T19:03:05.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Jogador do Real Madrid aconselha Endrick sobre saída e sai em defesa de Vini Jr.",
+    "d": "Zagueiro Raúl Asencio compreende frustração do brasileiro com pouca minutagem, mas o aconselha a \"obedecer\" Mourinho e permanecer no clube",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/jogador-do-real-madrid-aconselha-endrick-sobre-saida-e-sai-em-defesa-de-vini-jr/",
+    "time": "2026-12-26T18:47:13.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Nuvem prateleira passa novamente em cidades no Rio Grande do Sul e é registrada por moradores",
+    "d": "Fenômeno foi registrado na manhã deste sábado e Inmet emitiu alerta de tempestade com ventos intensos e queda de granizo para o estado",
+    "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/nuvem-prateleira-passa-novamente-em-cidades-no-rio-grande-do-sul-e-e-registrada-por-moradores/",
+    "time": "2026-12-26T18:39:43.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Pagamentos em criptomoedas no Brasil saltam 113% em 2026, diz Binance",
+    "d": "Resultado é impulsionado principalmente pela integração dos criptoativos aos meios de pagamento locais, como o Pix",
+    "link": "https://www.cnnbrasil.com.br/economia/money/negocios/pagamentos-em-criptomoedas-no-brasil-saltam-113-em-2026-diz-binance/",
+    "time": "2026-12-26T18:30:09.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "d": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T18:27:47.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Dupla do Palmeiras disputa com Messi o prêmio de Rei da América 2026",
+    "d": "Gustavo Gómez e Flaco López, do Palmeiras, estão entre os quatro finalistas do tradicional prêmio; brasileiros não figuram na lista",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/dupla-do-palmeiras-disputa-com-messi-o-premio-de-rei-da-america-2026/",
+    "time": "2026-12-26T18:26:27.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "d": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T18:18:43.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Ainda em recuperação, João Fonseca treina com proteção no joelho no Rio Janeiro",
+    "d": "Jovem tenista brasileiro não disputará ATP 250 de Brisbane, mas foi flagrado treinando no Rio de Janeiro",
+    "link": "https://www.cnnbrasil.com.br/esportes/tenis/ainda-em-recuperacao-joao-fonseca-treina-com-protecao-no-joelho-no-rio-janeiro/",
+    "time": "2026-12-26T18:17:56.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Goleiro de Portugal sobre saída de CR7: “Impensável dizer que ficamos melhores”",
+    "d": "Goleiro da seleção de Portugal comentou a aposentadoria do atacante da equipe em 2026 e a briga com o técnico Jorge Jesus",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/goleiro-de-portugal-sobre-saida-de-cr7-impensavel-dizer-que-ficamos-melhores/",
+    "time": "2026-12-26T18:07:11.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Como Cuba se preparou por décadas para uma invasão dos EUA",
+    "d": "As notícias sobre uma possível operação militar dos Estados Unidos em Cuba se sucedem nas últimas semanas. É um cenário sempre presente na mente de gerações de cidadãos cubanos.",
+    "link": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T18:04:10.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "“Terror dos Gringos” vende amendoim por R$ 79.500 para turista filipino na praia de Copacabana e é preso pela polícia do Rio",
+    "d": "Homem também conhecido como \"Picolé\" é apontado como líder de esquema de golpes com máquinas de cartão. Ele fez diversas transações bancárias durante venda de um pacote de amendoim que custava R$ 20",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/terror-dos-gringos-vende-amendoim-por-r-79-500-para-turista-filipino-na-praia-de-copacabana-e-preso-pela-policia-do-rio/",
+    "time": "2026-12-26T17:48:43.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Tottenham vence Bournemouth no Boxing Day e interrompe sequência negativa na Premier League",
+    "d": "Spurs garantem vitória por 1 a 0 na 17ª rodada com gol de James Maddison e chegam a 23 pontos; equipe não vencia há cinco rodadas na competição",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/tottenham-vence-bournemouth-no-boxing-day-e-interrompe-sequencia-negativa-na-premier-league/",
+    "time": "2026-12-26T17:44:01.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Produção de robôs humanoides na China deve recorder e ultrapassar 100 mil em 2026",
+    "d": "No primeiro semestre de 2026, empresas chinesas apresentaram mais de 400 modelos",
+    "link": "https://www.cnnbrasil.com.br/economia/money/tecnologia/producao-de-robos-humanoides-na-china-deve-recorder-e-ultrapassar-100-mil-em-2026/",
+    "time": "2026-12-26T17:30:01.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Na Espanha, homem de 73 anos tem mais de 4.300 presépios — e a coleção continua crescendo",
+    "d": "Antonio Basanta tem diversas obras, incluindo uma que possui 100 metros quadrados; acervo tem presépios provenientes de mais de 150 países e totaliza mais de 36 mil figuras",
+    "link": "https://www.cnnbrasil.com.br/internacional/na-espanha-homem-de-73-anos-tem-mais-de-4-300-presepios-e-a-colecao-continua-crescendo/",
+    "time": "2026-12-26T17:00:19.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "d": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T16:48:08.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+    "d": "Serviço oferece planos pré-pagos de 10 GB a 35 GB e dispensa chip",
+    "link": "https://www.cnnbrasil.com.br/economia/money/negocios/banco-do-brasil-passa-a-vender-esim-dos-correios-por-aplicativo/",
+    "time": "2026-12-26T16:31:41.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Lula anuncia Kassab no Ministério das Cidades: quem são os nomes que vão compor novo mandato do presidente",
+    "d": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidênci…",
+    "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T16:29:37.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+    "d": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+    "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T16:14:23.000Z"
+  },
+  {
     "cat": "brasil",
     "src": "G1",
-    "h": "Lula diz que governo está à disposição e promete vistorias em lares de idosos após incêndio em SC",
-    "d": "O presidente Luiz Inácio Lula da Silva (PT) lamentou o incêndio em um lar de idosos deixou pelo menos 14 mortos e pessoas feridas na noite de sexta-feira (25), em Porto Belo, no Litoral Norte de Santa Catarina.",
+    "h": "Lula anuncia a governadora do RN, Fátima Bezerra, como ministra das Mulheres",
+    "d": "Lula ao lado da governadora Fátima Bezerra durante evento no Rio Grande do Norte. Ricardo Stuckert/PR O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (26) a governadora Fátima Bezerra (PT) para o Min…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml",
+    "time": "2026-12-26T16:11:07.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "BBC News Brasil",
+    "h": "Babuínos majestosos e uma elefanta em luto: as melhores fotos da natureza de 2026",
+    "d": "As imagens mais surpreendentes deste ano incluem um bebê tubarão dentro da sua bolsa de sereia, um urso-preto em uma piscina de Los Angeles e um esquilo atacando uma jovem coruja.",
+    "link": "https://www.bbc.com/portuguese/articles/cv0llw6pdenxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T15:54:49.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
+    "d": "O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste sábado (26), que Gilberto Kassab será o ministro das Cidades no próximo mandato, a partir de janeiro. No início de dezembro, a colunista do g1, Natuza Nery,…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-confirma-gilberto-kassab-como-ministro-das-cidades-no-proximo-mandato.ghtml",
+    "time": "2026-12-26T15:50:31.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "d": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+    "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T15:19:58.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Ressaca ou intolerância ao álcool? Saiba como diferenciar",
+    "d": "Dor de cabeça, vermelhidão na pele ou náusea depois de beber? Entenda a diferença entre ressaca, intolerância e alergia ao álcool e saiba quem corre mais risco.",
+    "link": "https://www.bbc.com/portuguese/articles/c6pww2pr0r7yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T14:53:43.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC",
+    "d": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC O presidente Luiz Inácio Lula da Silva (PT) lamentou neste sábado (26) o incêndio em um lar de idosos que deixou pelo menos 14 mortos e out…",
     "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-diz-que-governo-esta-a-disposicao-e-promete-vistorias-em-lares-de-idosos-apos-incendio-em-sc.ghtml",
     "time": "2026-12-26T14:27:49.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Gabriel Jesus integra “máquina de gols” e mira recorde no Barcelona",
-    "d": "Atacante é peça-chave no time de Hansi Flick, recupera destaque e supera craques em eficiência",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/gabriel-jesus-integra-maquina-de-gols-e-mira-recorde-no-barcelona/",
-    "time": "2026-12-26T14:19:54.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Reforço do Botafogo desembarca no Rio e assina por quatro temporadas",
-    "d": "Mateo Peralta, meia de 20 anos, chegou ao Rio no Natal e terá vínculo com o Alvinegro até 2030; ex-Danúbio tem 100 jogos e 11 gols na carreira",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/reforco-do-botafogo-desembarca-e-assina-com-o-clube-por-quatro-temporadas/",
-    "time": "2026-12-26T14:16:17.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Atlético-MG aposta em dupla bilionária para o Mineiro",
-    "d": "Riquelme e Gabriel Veneno, com multas que somam mais de R$ 900 milhões, lideram base do Galo na estreia do Estadual em janeiro",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/atletico-mg-aposta-em-dupla-bilionaria-para-o-mineiro/",
-    "time": "2026-12-26T14:16:05.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Grupo armado apoiado pelo Irã alerta moradores para ficarem longe da Embaixada dos EUA no Iraque",
-    "d": "Kataib Hezbollah tem travado conflito com o governo iraquiano e fez ameaça à representação americana, afirmando que \"é hora de um acerto de contas\"",
-    "link": "https://www.cnnbrasil.com.br/internacional/grupo-armado-apoiado-pelo-ira-alerta-moradores-para-ficarem-longe-da-embaixada-dos-eua-no-iraque/",
-    "time": "2026-12-26T14:11:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Dieguinho, promessa do Corinthians, vira alvo de clubes da Série A",
-    "d": "Jovem atacante de 19 anos busca mais minutos em campo e pode deixar o Timão por empréstimo ou venda, apesar de ter contrato até 2029",
-    "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/",
-    "time": "2026-12-26T14:10:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-    "d": "Medida beneficiará cerca de 4 milhões de contribuintes",
-    "link": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027/",
-    "time": "2026-12-26T14:08:11.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "De “Homem-Aranha” a “Jogos Vorazes”: veja as maiores bilheterias de 2026",
-    "d": "Especialistas consideram um bom ano, mas ainda está cerca de 28% abaixo do resultado de 2019, pré-pandemia",
-    "link": "https://www.cnnbrasil.com.br/pop/cinema/de-homem-aranha-a-jogos-vorazes-veja-as-maiores-bilheterias-de-2026/",
-    "time": "2026-12-26T14:07:08.000Z"
   },
   {
     "cat": "brasil",
@@ -72,65 +208,25 @@
     "time": "2026-12-26T14:06:27.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Cidade paulista registra ventos de 117 km/h durante fortes tempestades geradas pelo calor",
-    "d": "Piraju registrou as maiores rajadas no dia de Natal; Campinas também teve ventos fortes com 96,3 km/h",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/cidade-paulista-registra-ventos-de-117-km-h-durante-fortes-tempestades-geradas-pelo-calor/",
-    "time": "2026-12-26T14:05:28.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Fachin dá cinco dias para Mendonça se manifestar sobre pedido de mudança na relatoria do Master",
-    "d": "Prazo começa a contar em 7 de janeiro de 2027; presidente do STF ressalta que ainda não analisou a admissibilidade, a urgência ou o mérito do pedido da PGR",
-    "link": "https://www.cnnbrasil.com.br/politica/fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-na-relatoria-do-master/",
-    "time": "2026-12-26T14:01:14.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Exército dos EUA instalou aplicativo chinês com falha de segurança comprometedora, diz especialista",
-    "d": "Programa supostamente defeituoso poderia ser usado por hackers para interromper funcionamento de sistemas e inserir uma \"porta dos fundos\" para conseguir acesso contínuo a informações do Pentágono",
-    "link": "https://www.cnnbrasil.com.br/internacional/exercito-dos-eua-instalou-aplicativo-chines-com-falha-de-seguranca-comprometedora-diz-especialista/",
-    "time": "2026-12-26T14:00:37.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Frentes frias podem espalhar temporais pelo país em janeiro após calor acima de 40°C, diz meteorologista",
-    "d": "Alexandre Nascimento, da Nottus, aponta recordes de temperatura em várias regiões e alerta para temporais nas próximas semanas",
-    "link": "https://www.cnnbrasil.com.br/nacional/frentes-frias-podem-espalhar-temporais-pelo-pais-em-janeiro-apos-calor-acima-de-40c-diz-meteorologista/",
-    "time": "2026-12-26T13:53:14.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "BBC News",
-    "h": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "d": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T13:50:26.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Incêndio em SC: autoridades buscam origem do fogo; cilindros de oxigênio podem ter acelerado chamas, dizem bombeiros",
-    "d": "Funcionários do estabelecimento ajudarão na identificação dos corpos; liberação deve levar de dois a três dias, segundo o Corpo de Bombeiros",
-    "link": "https://www.cnnbrasil.com.br/nacional/sul/sc/incendio-em-sc-autoridades-buscam-origem-do-fogo-cilindros-de-oxigenio-podem-ter-acelerado-chamas-dizem-bombeiros/",
-    "time": "2026-12-26T13:28:30.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Russia resumes strikes across Ukraine after ceasefire ends",
-    "d": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+    "h": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "d": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T13:05:14.000Z"
   },
   {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "If AI is so good, why is no one using it? | Eduardo Porter",
+    "d": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at brea…",
+    "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+    "time": "2026-12-26T13:00:23.000Z"
+  },
+  {
     "cat": "brasil",
     "src": "BBC News Brasil",
-    "h": "Influenciadora sul-africana Sbahle Mpisane, de 33 anos, é encontrada morta em Joanesburgo",
+    "h": "Influenciadora de 33 anos com milhões de seguidores é encontrada morta",
     "d": "Segundo a polícia, Mpisane, influenciadora fitness e estrela de reality show, foi esfaqueada",
     "link": "https://www.bbc.com/portuguese/articles/cxnvv364gnjdo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T12:41:13.000Z"
@@ -150,14 +246,6 @@
     "d": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian stat…",
     "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
     "time": "2026-12-26T12:00:22.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "'Mais sombrio e engraçado': O que dizem fãs e críticos de Harry Potter sobre nova série",
-    "d": "Depois de anos de espera, os dois primeiros episódios da nova série de TV de Harry Potter finalmente chegaram.",
-    "link": "https://www.bbc.com/portuguese/articles/cw4ggl9xj130o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T11:34:25.000Z"
   },
   {
     "cat": "brasil",
@@ -184,14 +272,6 @@
     "time": "2026-12-26T10:42:02.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Por que jogadores brasileiros estão abandonando a arte dos apelidos no futebol",
-    "d": "País de Pelé, Garrincha e Zico tem cada vez menos craques conhecidos por apelidos; agentes citam o valor comercial do nome e mudanças culturais.",
-    "link": "https://www.bbc.com/portuguese/articles/cr899lzj70yno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T10:09:50.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "The Guardian",
     "h": "China hopes boosting childcare will address looming demographic crisis",
@@ -206,14 +286,6 @@
     "d": "Interromper as apostas pode provocar ansiedade, irritabilidade e dificuldade de sentir prazer em atividades cotidianas; especialistas explicam como o cérebro se readapta e por que o processo pode levar meses",
     "link": "https://www.bbc.com/portuguese/articles/cm1wrnj44jx8o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T09:34:24.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-    "d": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-    "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T08:34:20.000Z"
   },
   {
     "cat": "economia",
@@ -338,26 +410,10 @@
   {
     "cat": "internacional",
     "src": "BBC News",
-    "h": "US storms leave thousands without power and travel disrupted on Christmas Day",
-    "d": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T21:15:05.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
     "h": "Bruce Willis' wife calls for US dementia registry",
     "d": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
     "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-25T21:01:04.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-    "d": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-    "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T19:26:38.000Z"
   },
   {
     "cat": "brasil",
@@ -368,28 +424,12 @@
     "time": "2026-12-25T18:57:22.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Harry Potter fans and critics give their verdicts on new TV show",
-    "d": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-    "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T17:42:42.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "G1",
     "h": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
     "d": "Fachada do Congresso Nacional, em Brasília Pedro França/Agência Senado Quase um terço dos brasileiros (32%) consideram o trabalho do Congresso Nacional ruim ou péssimo, mostra pesquisa Datafolha divulgada nesta sexta-…",
     "link": "https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml",
     "time": "2026-12-25T16:51:47.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "De lenda medieval a 'Harry Potter': a verdadeira história de Nicolas Flamel e da pedra filosofal",
-    "d": "O mito de Nicolás e Pernelle Flamel, parisienses medievais que supostamente fabricaram ouro com uma \"pedra filosofal\", desencadeou uma obsessão que durou séculos.",
-    "link": "https://www.bbc.com/portuguese/articles/cm899xx08d03o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T16:41:21.000Z"
   },
   {
     "cat": "brasil",
@@ -406,14 +446,6 @@
     "d": "Enquanto J. K. Rowling teve pouco mais de 250 páginas para contar a história, os diretores da produção da HBO dispõem de cerca de oito horas.",
     "link": "https://www.bbc.com/portuguese/articles/cmx22lxpyg77o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-25T11:01:03.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
-    "d": "Diante do custo de adquirir um imóvel e da busca por compromissos de confiança, mulheres têm recorrido a um arranjo não tradicional para construir seu patrimônio.",
-    "link": "https://www.bbc.com/portuguese/articles/cqy4j48jgy0yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T10:37:42.000Z"
   },
   {
     "cat": "economia",
@@ -446,14 +478,6 @@
     "d": "O Bolsa Família é o principal programa federal de transferência de renda do Brasil, destinado a combater a pobreza e a extrema pobreza. Atualmente, famílias com renda mensal de até R$ 218 por pessoa podem solicitar o…",
     "link": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
     "time": "2026-12-25T03:00:00.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-    "d": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T00:22:28.000Z"
   },
   {
     "cat": "brasil",
@@ -544,36 +568,12 @@
     "time": "2026-12-24T03:00:00.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente",
-    "d": "Agora no g1 Governo Lula define novos nomes para ministérios e anuncia equipe econômica A 12 dias de iniciar seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) já anunciou 18 nomes que vão compor o primei…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/24/lula-ja-anunciou-18-ministros-do-proximo-governo-veja-nomes-confirmados-pelo-presidente.ghtml",
-    "time": "2026-12-24T03:00:00.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governadores",
-    "d": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governa A Assembleia Legislativa do Rio de Janeiro (Alerj) aprovou, nesta quarta-feira (16), um projeto de lei que prevê reajuste de 6…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/24/reajuste-salarios-governadores.ghtml",
-    "time": "2026-12-24T03:00:00.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "The Guardian",
     "h": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
     "d": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali…",
     "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
     "time": "2026-12-23T20:55:41.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Lula anuncia leva de ministros petistas: quem são os nomes que vão compor novo mandato do presidente",
-    "d": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidênci…",
-    "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T19:10:53.000Z"
   },
   {
     "cat": "economia",
@@ -638,13 +638,5 @@
     "d": "Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal.…",
     "link": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
     "time": "2026-12-22T12:00:04.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
-    "d": "Veteran broadcaster said Trump’s lame duck period will be a critical time for the country and for her work on MS Now Is Rachel Maddow feeling optimistic about the future of the country after November’s “blue wave” ele…",
-    "link": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
-    "time": "2026-12-22T11:00:02.000Z"
   }
 ]
