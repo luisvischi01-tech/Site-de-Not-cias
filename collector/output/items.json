@@ -1,43 +1,307 @@
 [
   {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Camilo Santana anuncia Chagas Vieira, ex-secretário do Ceará, como número 2 na Casa Civil",
+    "d": "Indicado para comandar a pasta no próximo mandato do presidente Lula também confirmou Gilberto Carvalho como chefe de gabinete",
+    "link": "https://www.cnnbrasil.com.br/politica/camilo-santana-anuncia-chagas-vieira-ex-secretario-do-ceara-como-numero-2-na-casa-civil/",
+    "time": "2026-12-29T16:43:23.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Casa Branca enfrenta pressão sobre ataques a Cuba, e EUA avaliam próximos passos",
+    "d": "Governo Trump já levantou a possibilidade de novas ações militares, mesmo enquanto explora conversas com Havana; presidente cubano rejeita justificativa do líder americano para a ofensiva militar",
+    "link": "https://www.cnnbrasil.com.br/internacional/casa-branca-enfrenta-pressao-sobre-ataques-a-cuba-e-eua-avaliam-proximos-passos/",
+    "time": "2026-12-29T16:38:21.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Miguel Díaz-Canel conversou por telefone com Putin após ataques dos EUA em Cuba, segundo o Kremlin",
+    "d": "Segundo o comunicado, o presidente russo expressou \"firme solidariedade ao governo e ao povo amigo\" da ilha",
+    "link": "https://www.cnnbrasil.com.br/internacional/miguel-diaz-canel-conversou-por-telefone-com-putin-apos-ataques-dos-eua-em-cuba-segundo-o-kremlin/",
+    "time": "2026-12-29T16:33:15.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Putin e Sheinbaum conversam com presidente de Cuba por telefone após ataque dos EUA",
+    "d": "Governo russo prestou solidariedade a Havana e classificou ação militar americana como violação do direito internacional; México seguiu mesma linha",
+    "link": "https://www.cnnbrasil.com.br/internacional/putin-e-sheinbaum-conversam-com-presidente-de-cuba-por-telefone-apos-ataque-dos-eua/",
+    "time": "2026-12-29T16:31:53.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "EUA violaram direito internacional em Cuba? Quais as consequências para Trump?",
+    "d": "Professores de direito internacional dizem que ação militar não se enquadra nas exceções que permitem o uso da força; Congresso dos EUA também questiona operação.",
+    "link": "https://www.bbc.com/portuguese/articles/cmvgge379gp8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T16:31:16.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Análise: Cidades têm dificuldade para enfrentar calor extremo",
+    "d": "Falta de recursos, infraestrutura e equipes especializadas limitam respostas dos municípios ao calor; análise é de Pedro Côrtes ao Live CNN",
+    "link": "https://www.cnnbrasil.com.br/nacional/brasil/analise-cidades-tem-dificuldade-para-enfrentar-calor-extremo/",
+    "time": "2026-12-29T16:29:33.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
+    "d": "Agora no g1 As ações do Banco do Brasil (BB) subiam mais de 1% nesta terça-feira (29), registrando o melhor desempenho entre os bancos que compõem o Ibovespa, principal índice da bolsa brasileira. A alta ocorre em mei…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
+    "time": "2026-12-29T16:27:34.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Trump joga golfe um dia após ataque dos EUA a Cuba",
+    "d": "Presidente dos Estados Unidos também fará reuniões sobre políticas de governo, fechadas à imprensa, e encontrará líderes e representantes de países latino-americanos nesta terça-feira (29)",
+    "link": "https://www.cnnbrasil.com.br/internacional/trump-joga-golfe-um-dia-apos-ataque-dos-eua-a-cuba/",
+    "time": "2026-12-29T16:25:50.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Lula escolhe Joenia Wapichana para Ministério dos Povos Indígenas",
+    "d": "Ex-deputada assume pasta que foi do PSOL no terceiro mandato do petista",
+    "link": "https://www.cnnbrasil.com.br/politica/lula-escolhe-joenia-wapichana-para-ministerio-dos-povos-indigenas/",
+    "time": "2026-12-29T16:21:09.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Cotado para o Ministério da Justiça, Marco Aurélio Carvalho terá desafio de \narticular reforma do Judiciário se assumir pasta",
+    "d": "O advogado Marco Aurélio de Carvalho é visto como nome certo para assumir o Ministério da Justiça no quarto mandato do presidente Lula. Interlocutores afirmam que uma primeira conversa reservada ocorreu com o presiden…",
+    "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/cotado-para-o-ministerio-da-justica-marco-aurelio-carvalho-tera-desafio-de-articular-reforma-do-judiciario-se-assumir-pasta.ghtml",
+    "time": "2026-12-29T16:18:49.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Secretário-geral da ONU condena ataques dos EUA a Cuba como violação do direito internacional",
+    "d": "Em reunião do Conselho de Segurança, António Guterres pede máxima moderação, cobra proteção à população cubana e alerta para consequências indesejadas da ofensiva",
+    "link": "https://www.cnnbrasil.com.br/internacional/secretario-geral-da-onu-condena-ataques-dos-eua-a-cuba-como-violacao-do-direito-internacional/",
+    "time": "2026-12-29T16:14:26.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Seleção Brasileira vai enfrentar Polônia e Suécia em março de 2027",
+    "d": "CBF confirmou os compromissos do time comandado por Carlo Ancelotti na próxima Data Fifa",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/selecao-brasileira-vai-enfrentar-polonia-e-suecia-em-marco-de-2027/",
+    "time": "2026-12-29T16:13:31.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Ações do Magazine Luiza despencam mais de 10% após negar negociações com empresa chinesa",
+    "d": "Analistas afirmaram que a entrada de um acionista estratégico no Magazine Luiza poderia gerar benefícios que vão muito além de uma injeção de capital",
+    "link": "https://www.cnnbrasil.com.br/economia/money/mercado/acoes-do-magazine-luiza-despencam-mais-de-10-apos-negar-negociacoes-com-empresa-chinesa/",
+    "time": "2026-12-29T16:07:17.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Lula acerta troca no comando do Banco do Brasil e convida Rossano Maranhão para presidência",
+    "d": "O presidente Luiz Inácio Lula da Silva (PT) acertou a troca no comando do Banco do Brasil (BB). A atual presidente, Tarciana Medeiros, deixará o cargo, e Rossano Maranhão foi convidado para assumir a instituição finan…",
+    "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-acerta-troca-no-comando-do-banco-do-brasil-e-convida-rossano-maranhao-para-presidencia.ghtml",
+    "time": "2026-12-29T16:06:01.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Palmeiras renova contrato de goleiro por mais 6 meses e aguarda mais uma ampliação de vínculo",
+    "d": "Acordo com Bruno Bertinato, de 28 anos, foi estendido até junho de 2027",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-renova-contrato-de-goleiro-por-mais-6-meses-e-aguarda-mais-uma-ampliacao-de-vinculo/",
+    "time": "2026-12-29T16:04:56.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Ficou doente perto do Réveillon? Veja o que fazer, segundo especialistas",
+    "d": "Os vírus da Covid-19, da gripe e o sincicial respiratório estão circulando e podem causar sintomas como febre, tosse, cansaço, dor de garanta e coriza",
+    "link": "https://www.cnnbrasil.com.br/saude/ficou-doente-perto-do-reveillon-veja-o-que-fazer-segundo-especialistas/",
+    "time": "2026-12-29T15:54:42.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "O inseto 'parecido com Taylor Swift' e outros animais desconhecidos até 2026",
+    "d": "Todos os anos, cientistas ao redor do mundo descobrem novas espécies animais e vegetais. Quais procedimentos são necessários para determinar a identidade dos habitantes recém-descobertos do planeta Terra?",
+    "link": "https://www.bbc.com/portuguese/articles/cwe99gjpx0p3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T15:13:06.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Lula recebe comandante do Exército e deve oficializar ida para o GSI",
+    "d": "O presidente Luiz Inácio Lula da Silva (PT) chamou o comandante do Exército, general Tomás Paiva, para uma reunião nesta terça-feira (29) e deve oficializar sua escolha para assumir, como ministro, o Gabinete de Segur…",
+    "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-recebe-comandante-do-exercito-e-deve-oficializar-ida-para-o-gsi.ghtml",
+    "time": "2026-12-29T15:12:54.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Ações do Magazine Luiza despencam mais de 10% após empresa negar negociações com gigante chinesa",
+    "d": "As ações do Magazine Luiza caíam mais de 10% nesta terça-feira (29), após a varejista negar que esteja negociando a venda de parte da empresa ao grupo chinês de comércio eletrônico JD. Por volta das 11h30, as ações re…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
+    "time": "2026-12-29T15:09:01.000Z"
+  },
+  {
     "cat": "internacional",
     "src": "The Guardian",
-    "h": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
-    "d": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attacks Cuba – live updates The UK cannot support Donald Trump’s military action in Cuba and has not seen any e…",
+    "h": "Burnham stops short of saying US breached international law with strikes on Cuba",
+    "d": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military stri…",
     "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-    "time": "2026-12-29T08:31:59.000Z"
+    "time": "2026-12-29T14:57:07.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+    "d": "Agora no g1 O Banco Central (BC) divulgou nesta segunda-feira (28) novas regras para a oferta de empréstimos na hora de fazer um PIX. As instituições terão de pedir autorização antes de exibir essas ofertas e informar…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
+    "time": "2026-12-29T14:55:53.000Z"
   },
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Indústrias Colombo recebe aprovação de R$ 40,4 milhões do BNDES para desenvolver novas tecnologias agrícolas",
-    "d": "Financiamento vai impulsionar quatro projetos de implementos para as culturas de café, amendoim e feijão e ampliar a capacidade de pesquisa e desenvolvimento da fabricante paulista",
-    "link": "https://www.cnnbrasil.com.br/agro/industrias-colombo-recebe-aprovacao-de-r-404-milhoes-do-bndes-para-desenvolver-novas-tecnologias-agricolas/",
-    "time": "2026-12-29T08:26:10.000Z"
+    "src": "G1",
+    "h": "Senado autoriza uso de cota parlamentar para contratação de serviços de inteligência artificial",
+    "d": "O presidente do Senado, Davi Alcolumbre (União-AP), autorizou os senadores a usar dinheiro público destinado ao pagamento de despesas do mandato para contratar serviços de inteligência artificial (IA) e de computação…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/29/senado-autoriza-uso-de-cota-parlamentar-para-contratacao-de-servicos-de-inteligencia-artificial.ghtml",
+    "time": "2026-12-29T14:45:08.000Z"
   },
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Tecnologia para proteger café do calor ganha espaço diante do risco de El Niño",
-    "d": "Compostos inorgânicos capazes de filtrar a radiação ultravioleta são incorporados a uma película que adere às folhas dos cafeeiros",
-    "link": "https://www.cnnbrasil.com.br/agro/tecnologia-para-proteger-cafe-do-calor-ganha-espaco-diante-do-risco-de-el-nino/",
-    "time": "2026-12-29T08:08:54.000Z"
+    "src": "BBC News Brasil",
+    "h": "Qual é a capacidade militar de Cuba e o que especialistas dizem sobre a ameaça de drones citada por Trump",
+    "d": "Estados Unidos afirmam ter destruído um programa de armamento ofensivo cubano, mas especialistas questionam o alcance da ameaça e destacam a deterioração das Forças Armadas da ilha.",
+    "link": "https://www.bbc.com/portuguese/articles/cm700e4z1l14o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T14:28:00.000Z"
   },
   {
-    "cat": "comercio",
-    "src": "CNN Brasil",
-    "h": "Vai para o litoral nas férias? Veja a importância de checar a balneabilidade das praias",
-    "d": "Contato com água contaminada pode provocar problemas gastrointestinais e infecções; chuvas intensas e despejo de esgoto estão entre os fatores que comprometem a qualidade do mar",
-    "link": "https://www.cnnbrasil.com.br/saude/vai-para-o-litoral-nas-ferias-veja-a-importancia-de-checar-a-balneabilidade-das-praias/",
-    "time": "2026-12-29T08:00:52.000Z"
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "One dead and five injured after California Sikh temple shooting",
+    "d": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+    "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T14:27:41.000Z"
   },
   {
-    "cat": "comercio",
-    "src": "CNN Brasil",
-    "h": "Produtores de alho projetam nova redução da área plantada em 2027 se medidas comerciais não entrarem em vigor",
-    "d": "Concorrência com produto importado, especialmente da China, pressiona rentabilidade e ameaça reduzir participação nacional no abastecimento; Anapa cobra revisão de mecanismos antidumping pelo governo",
-    "link": "https://www.cnnbrasil.com.br/agro/produtores-de-alho-projetam-nova-reducao-da-area-plantada-em-2027-se-medidas-comerciais-nao-entrarem-em-vigor/",
-    "time": "2026-12-29T08:00:50.000Z"
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+    "d": "One survivor was recovered after the plane came down on Monday, authorities say.",
+    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T13:52:30.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "US strike on Havana in maps and images",
+    "d": "Satellite images showed at least one building had been almost entirely destroyed.",
+    "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T13:34:52.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+    "d": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates Faced with what has been widely described by international lawyers…",
+    "link": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+    "time": "2026-12-29T13:28:39.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Misinformation quickly circulates online in hours after US attack on Cuba",
+    "d": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba…",
+    "link": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+    "time": "2026-12-29T13:00:54.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+    "d": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after…",
+    "link": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+    "time": "2026-12-29T13:00:54.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Lula reforça papel de antagonista de Trump, e Brasil vai participar de reunião do Conselho de Segurança da ONU sobre ataque a Cuba",
+    "d": "Conselho de Segurança da ONU se reúne hoje para debater ataque dos EUA contra Cuba A crise entre Estados Unidos e Cuba tem servido para o presidente Lula reforçar seu papel de antagonista de Donald Trump na América La…",
+    "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-reforca-papel-de-antagonista-de-trump-e-brasil-vai-participar-de-reuniao-do-conselho-de-seguranca-da-onu-sobre-ataque-a-cuba.ghtml",
+    "time": "2026-12-29T12:10:35.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde",
+    "d": "Desemprego cai a 5%, menor taxa histórica, mas ainda atinge 5,5 milhões de brasileiros A taxa de desemprego ficou em 5% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. Os dados são da…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
+    "time": "2026-12-29T12:00:23.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Dólar recua e Ibovespa avança de olho no cenário externo e nos dados de desemprego no Brasil",
+    "d": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novo…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml",
+    "time": "2026-12-29T12:00:00.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "d": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T11:22:35.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "d": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+    "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T11:19:52.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+    "d": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident Good morning. On Monday, a few hours after the US targeted Havana with airstrikes, Miguel Díaz-…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+    "time": "2026-12-29T11:09:31.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
+    "d": "Conhecido como a 'inflação do aluguel', IGP-M fecha 2026 em alta de 6,73% O Índice Geral de Preços – Mercado (IGP-M), popularmente conhecido como a inflação do aluguel, encerrou 2026 em alta, revertendo a queda de 1,0…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml",
+    "time": "2026-12-29T11:08:04.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "A morte misteriosa de jovem de 19 anos que inspirou um dos 'livros do ano'",
+    "d": "Fascinante livro do jornalista e autor norte-americano Patrick Radden Keefe sobre a morte real de Zac Brettler, aos 19 anos, foi um dos sucessos literários mais aclamados do ano.",
+    "link": "https://www.bbc.com/portuguese/articles/cxvggp801lv5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T10:26:41.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Como Rússia e China podem se beneficiar de ataque dos EUA a Cuba",
+    "d": "Atuação militar americana pode acelerar mudança nas relações entre EUA e países latino-americanos, segundo analistas.",
+    "link": "https://www.bbc.com/portuguese/articles/cjqlldq7wnqko?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T08:56:32.000Z"
   },
   {
     "cat": "brasil",
@@ -48,100 +312,12 @@
     "time": "2026-12-29T08:00:00.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-    "d": "One survivor was recovered after the plane came down on Monday, authorities say.",
-    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T07:58:59.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "CNN Brasil",
-    "h": "Juros apertam caixa e reforçam cenário de risco ao varejo em 2027; analistas alertam para recuperações e fechamento de operações",
-    "d": "Especialistas ouvidos pelo CNN Money destacam necessidade de manter olhar atento sobre geração de caixa das empresas para reconhecer quais possuem resiliência para enfrentar período adverso",
-    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/juros-apertam-caixa-e-reforcam-cenario-de-risco-ao-varejo-em-2027-analistas-alertam-para-recuperacoes-e-fechamento-de-operacoes/",
-    "time": "2026-12-29T06:48:55.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Tuesday briefing: What happened in Cuba, and what comes next?",
-    "d": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack Good morning. Across the wo…",
-    "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
-    "time": "2026-12-29T06:40:41.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Novo ‘simulador de disparos’ deve reforçar perícia no Paraná; equipamento ajuda a identificar arma usada em crimes",
-    "d": "Tanque balístico consegue identificar arma para investigação de disparos criminosos; cidade também terá exames para combater a violência sexual e identificar autores",
-    "link": "https://www.cnnbrasil.com.br/nacional/sul/pr/novo-simulador-de-disparos-deve-reforcar-pericia-no-parana-equipamento-ajuda-a-identificar-arma-usada-em-crimes/",
-    "time": "2026-12-29T06:37:53.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Antes dos dinossauros dominarem a Terra, predador de dentes afiados já caçava à noite há 236 milhões de anos",
-    "d": "Análise de fósseis de 236 milhões de anos aponta que o grupo pode ter começado com caçadores carnívoros ao invés de animais herbívoros",
-    "link": "https://www.cnnbrasil.com.br/ciencia/antes-dos-dinossauros-dominarem-a-terra-predador-de-dentes-afiados-ja-cacava-a-noite-ha-236-milhoes-de-anos/",
-    "time": "2026-12-29T06:33:19.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Em apoio a Cuba, Brasil deve participar de reunião de emergência do Conselho de Segurança da ONU nesta terça (29)",
-    "d": "Itamaraty pediu participação na sessão das Nações Unidas; embora atualmente não integre o colegiado, o Brasil pode ser convidado a participar das discussões, sem direito a voto, conforme decisão da cúpula",
-    "link": "https://www.cnnbrasil.com.br/politica/em-apoio-a-cuba-brasil-deve-participar-de-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-nesta-terca-29/",
-    "time": "2026-12-29T06:30:57.000Z"
-  },
-  {
     "cat": "economia",
     "src": "G1",
     "h": "Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda",
     "d": "Aplicativo da CNH do Brasil Divulgação / Serpro A partir de 1º de janeiro de 2027, os motoristas cadastrados no aplicativo CNH do Brasil deixarão de receber pelo correio os avisos de infrações e multas de trânsito. El…",
     "link": "https://g1.globo.com/carros/noticia/2026/12/29/multas-de-transito-avisos-pelo-celular-vao-substituir-os-enviados-pelo-correio-em-2027-veja-o-que-muda.ghtml",
     "time": "2026-12-29T06:00:19.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "EUA orientam americanos a reconsiderar viagens a Cuba devido à instabilidade",
-    "d": "Em meio ao ataque, Departamento de Estado americano elevou o nível de alerta em relação às visitas ao país para o nível três, o segundo mais alto",
-    "link": "https://www.cnnbrasil.com.br/internacional/eua-orientam-americanos-a-reconsiderar-viagens-a-cuba-devido-a-instabilidade/",
-    "time": "2026-12-29T05:46:35.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-    "d": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks aft…",
-    "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
-    "time": "2026-12-29T05:34:15.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-    "d": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T05:11:42.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Vídeo: Câmeras de segurança registram momento dos ataques dos EUA a Cuba; veja",
-    "d": "Equipamentos de uma academia próximo ao Porto de Havana captaram o som e as imagens das explosões após a ofensiva americana na madrugada de segunda-feira (28)",
-    "link": "https://www.cnnbrasil.com.br/internacional/video-cameras-de-seguranca-registram-momento-dos-ataques-dos-eua-a-cuba-veja/",
-    "time": "2026-12-29T05:06:21.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "À CNN, filha de Fidel Castro diz que ataques dos EUA trazem “esperança” de derrubar o regime de Cuba",
-    "d": "Crítica da administração cubana e exilada do país desde 1993, Alina Fernández afirmou que a ofensiva americana é \"ajuda para acabar com a tirania\"",
-    "link": "https://www.cnnbrasil.com.br/internacional/a-cnn-filha-de-fidel-castro-diz-que-ataques-dos-eua-trazem-esperanca-de-derrubar-o-regime-de-cuba/",
-    "time": "2026-12-29T03:51:50.000Z"
   },
   {
     "cat": "economia",
@@ -152,14 +328,6 @@
     "time": "2026-12-29T03:00:00.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Entenda como a imigração cubana pode se tornar mais complicada para os EUA após ataques militares",
-    "d": "Donald Trump está adotando uma postura rigorosa diante da possibilidade de aumento da ida de cubanos para o país",
-    "link": "https://www.cnnbrasil.com.br/internacional/entenda-como-a-imigracao-cubana-pode-se-tornar-mais-complicada-para-os-eua-apos-ataques-militares/",
-    "time": "2026-12-29T02:20:13.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -168,36 +336,12 @@
     "time": "2026-12-29T01:41:10.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-    "d": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” aft…",
-    "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-    "time": "2026-12-29T00:42:34.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "BBC News Brasil",
     "h": "'Biógrafo' de Cuba, Fernando Morais aposta que Trump não deve achar nome na ilha pra negociar: 'Lá não é a Venezuela'",
     "d": "Jornalista e escritor, autor de dois clássicos da reportagem sobre a ilha, Morais diz que o Congresso americano, que toma posse na semana que vem, deverá barrar uma eventual escalada.",
     "link": "https://www.bbc.com/portuguese/articles/cmjww23lwy8lo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T00:36:14.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "O que dizem especialistas sobre a suposta ameaça de drones de Cuba aos EUA — e qual é a capacidade militar da ilha",
-    "d": "Estados Unidos afirmam ter destruído um programa de armamento ofensivo cubano, mas especialistas questionam o alcance da ameaça e destacam a deterioração das Forças Armadas da ilha.",
-    "link": "https://www.bbc.com/portuguese/articles/cm700e4z1l14o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T00:27:46.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "'São 68 anos da mesma ditadura':  cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
-    "d": "Cubano-americanos foram às ruas de Miami com bandeiras, buzinas e gritos de comemoração após a ofensiva americana contra a ilha.",
-    "link": "https://www.bbc.com/portuguese/watch/cwz0034jd70go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T00:20:58.000Z"
   },
   {
     "cat": "internacional",
@@ -240,28 +384,12 @@
     "time": "2026-12-28T22:48:23.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-    "d": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email, free app or daily news podc…",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
-    "time": "2026-12-28T22:24:45.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "G1",
     "h": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi 'violação injustificada' e fala em 'tentativa de assassinato de uma nação'",
     "d": "Cuba acusa EUA de violar direito internacional O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, afirmou nesta segunda-feira (28) que o ataque dos Estados Unidos ao país foi uma \"violação injustificada\". \"O…",
     "link": "https://g1.globo.com/politica/noticia/2026/12/28/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-violacao-injustificada-e-fala-em-tentativa-de-assassinato-de-uma-nacao.ghtml",
     "time": "2026-12-28T21:21:22.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Governo Lula faz reunião de emergência sobre Cuba e calcula riscos na reação a ataque dos EUA",
-    "d": "Nos últimos meses, governo brasileiro avaliava que momento político adverso de Trump poderia levá-lo a fazer incursão sobre Cuba.",
-    "link": "https://www.bbc.com/portuguese/articles/cqj991m8p4elo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T20:55:21.000Z"
   },
   {
     "cat": "internacional",
@@ -278,30 +406,6 @@
     "d": "Filipinas lideram compra de carne suína, mas são 22º destino das exportações do agro A proibição de importação de carne suína nas Filipinas foi ampliada por mais 30 dias e permanecerá em vigor até 25 de fevereiro, anu…",
     "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml",
     "time": "2026-12-28T19:50:18.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-    "d": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-    "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T19:00:14.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Da Revolução Cubana à escalada da pressão de  Washington: a linha do tempo da rivalidade",
-    "d": "Ataque anunciado por Trump é o capítulo mais recente de uma relação marcada por invasão apoiada pela CIA, ameaça de guerra nuclear e mais de seis décadas de embargo",
-    "link": "https://www.bbc.com/portuguese/articles/cqm223rk5574o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T17:40:20.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "As imagens da destruição do bombardeio americano",
-    "d": "Trump alega que seu governo pretendia destruir um arsenal cubano de drones e mísseis que poderia ser usado contra os Estados Unidos. Cuba nega a existência dessa ameaça",
-    "link": "https://www.bbc.com/portuguese/articles/cqn88xd3g954o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T17:32:32.000Z"
   },
   {
     "cat": "brasil",
@@ -328,60 +432,12 @@
     "time": "2026-12-28T16:52:22.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais",
-    "d": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de monitoramento da pasta, 483 municípios e…",
-    "link": "https://g1.globo.com/saude/noticia/2026/12/28/calor-extremo-no-pais-ministerio-da-saude-reforca-orientacoes-para-populacao-se-proteger-veja-quais.ghtml",
-    "time": "2026-12-28T15:21:55.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Aliados de Bolsonaro celebram ataque a Cuba; ministros de Lula e lideranças da esquerda criticam: veja reações",
-    "d": "Cubanos reagem após ataque dos EUA a Cuba em Little Cuba, bairro de Miami REUTERS/Marco Bello Aliados do ex-presidente Jair Bolsonaro (PL) e integrantes do governo do presidente Lula reagiram nesta segunda-feira (28)…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/28/aliados-de-bolsonaro-celebram-ataque-a-cuba-ministros-de-lula-e-liderancas-da-esquerda-criticam-veja-reacoes.ghtml",
-    "time": "2026-12-28T15:06:42.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Após ataque a Cuba, Brasil busca meios de constranger politicamente os EUA",
-    "d": "Os presidentes Lula e Donald Trump Reuters O governo brasileiro busca meios de constranger politicamente os Estados Unidos após o ataque militar a Cuba anunciado nesta segunda-feira (28) pelo presidente americano, Don…",
-    "link": "https://g1.globo.com/politica/blog/julia-duailibi/post/2026/12/28/cuba-brasil-eua-reacao.ghtml",
-    "time": "2026-12-28T14:38:04.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Moraes vê finalidade política e veta visita de Silas Malafaia a Jair Bolsonaro",
-    "d": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), barrou uma visita do pastor Silas Malafaia ao ex-presidente Jair Bolsonaro, que está em prisão domiciliar. Moraes entendeu que o encontro teria finali…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/28/moraes-ve-finalidade-politica-e-veta-visita-de-silas-malafaia-a-jair-bolsonaro.ghtml",
-    "time": "2026-12-28T14:32:06.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Guerra de liminares no STF: Fachin propõe regra para impedir que ministros derrubem ou suspendam decisões de colegas",
-    "d": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, apresentou nesta segunda-feira (28) uma proposta para alterar o regimento interno da Corte e evitar uma nova guerra de liminares, como são chamadas as deci…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/28/fachin-propoe-regra-para-impedir-que-ministros-do-stf-derrubem-ou-suspendam-decisoes-de-colegas.ghtml",
-    "time": "2026-12-28T13:12:28.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "The Guardian",
     "h": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
     "d": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and econo…",
     "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
     "time": "2026-12-28T13:00:20.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Governo Lula e México defendem Cuba; Argentina e Colômbia ficam do lado dos EUA: a divisão na América Latina",
-    "d": "Itamaraty pede fim imediato das hostilidades; México, Irã e Rússia também criticam ação, e na Europa há de condenações a apelos por contenção",
-    "link": "https://www.bbc.com/portuguese/articles/cqx22m7ne741o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T12:50:42.000Z"
   },
   {
     "cat": "economia",
@@ -408,44 +464,12 @@
     "time": "2026-12-28T09:36:50.000Z"
   },
   {
-    "cat": "economia",
-    "src": "G1",
-    "h": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
-    "d": "'Imposto do Pecado' passa a valer em fevereiro O governo federal sancionou, no dia 16 de dezembro, a Lei nº 15.588/2026, que define as regras de cobrança do Imposto Seletivo, conhecido como \"imposto do pecado\". Criado…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
-    "time": "2026-12-28T08:00:00.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
-    "d": "Trabuco anuncia equipe após reunião com Lula Há cerca de dez dias, o economista Samuel Pessôa — pesquisador do Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV-Ibre) e que também trabalha para o banco…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/28/ajustes-fiscais-robustos-ou-gastos-publicos-como-solucao-como-se-divide-a-nova-equipe-de-luiz-carlos-trabuco.ghtml",
-    "time": "2026-12-28T08:00:00.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "Japan executes man who stabbed 19 people to death in a care home",
     "d": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
     "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-28T07:15:27.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "GWM Ora 5 entrega mais por menos e acerta onde o Ora 03 falhou; veja o teste",
-    "d": "GWM Ora 5 André Fogaça/g1 O GWM Ora 03 chegou ao Brasil com um objetivo claro de enfrentar o BYD Dolphin. O resultado foi um fiasco e, de janeiro de 2023 a novembro de 2026, os números da Associação Brasileira do Veíc…",
-    "link": "https://g1.globo.com/carros/noticia/2026/12/28/gwm-ora-5-entrega-mais-por-menos-e-acerta-onde-o-ora-03-falhou-veja-o-teste.ghtml",
-    "time": "2026-12-28T07:00:01.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
-    "d": "Calcula-se que cerca de quatro milhões de mulheres chegaram à menopausa em 2027 na América Latina e no Caribe. Getty Images (via BBC) Nora Castro deixou seu cargo em um importante banco mexicano durante a perimenopaus…",
-    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/28/como-a-menopausa-expulsa-mulheres-de-seus-empregos.ghtml",
-    "time": "2026-12-28T06:00:00.000Z"
   },
   {
     "cat": "internacional",
@@ -464,14 +488,6 @@
     "time": "2026-12-28T03:10:33.000Z"
   },
   {
-    "cat": "economia",
-    "src": "G1",
-    "h": "ANPD abre inscrições para primeiro concurso público com salários de R$ 17,7 mil; veja como participar",
-    "d": "Concurso da ANPD abre 50 vagas com salários de R$ 17,7 mil katemangostar/Freepik As inscrições para o primeiro concurso público da Agência Nacional de Proteção de Dados (ANPD) começam nesta segunda-feira (28), às 10h.…",
-    "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/28/anpd-abre-inscricoes-veja-como-participar.ghtml",
-    "time": "2026-12-28T03:00:01.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
@@ -480,28 +496,12 @@
     "time": "2026-12-28T01:13:42.000Z"
   },
   {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Trump diz que Fed é o 'maior' inimigo dos EUA, à frente de China e Rússia",
-    "d": "O presidente dos Estados Unidos, Donald Trump, durante entrevista coletiva na cúpula do G20, em 15 de dezembro de 2026 Yves Herman/REUTERS O presidente americano, Donald Trump, afirmou, neste domingo (27), que o Feder…",
-    "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml",
-    "time": "2026-12-28T00:17:17.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "BBC News Brasil",
     "h": "Jogadora de futebol de areia e outros brasileiros voltam ao Brasil em acordo que extraditou suposto espião russo",
     "d": "Autoridades russas vinham vinculando, em reuniões reservadas em Brasília, a liberação dos brasileiros à entrega de Sergey Cherkasov há pelo menos cinco meses.",
     "link": "https://www.bbc.com/portuguese/articles/cr622qg2371xo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-27T23:18:50.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "d": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T22:37:54.000Z"
   },
   {
     "cat": "internacional",
@@ -518,14 +518,6 @@
     "d": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Cong…",
     "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
     "time": "2026-12-27T16:48:23.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "d": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T13:34:38.000Z"
   },
   {
     "cat": "internacional",
