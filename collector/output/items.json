@@ -1,19 +1,259 @@
 [
   {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "'Concordar que estou cansada seria concordar que estou cansada de viver', diz Marina após ser preterida por Lula",
-    "d": "Ex-ministra rebateu declaração do presidente de que estaria cansada de ocupar o cargo, agradeceu pelo apoio recebido durante o governo e deixou um alerta sobre o futuro da política ambiental brasileira.",
-    "link": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T12:04:48.000Z"
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+    "d": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T20:15:31.000Z"
   },
   {
     "cat": "brasil",
     "src": "CNN Brasil",
-    "h": "Protestos pró-Netanyahu e ataques a árabes elevam tensão política em Israel",
-    "d": "Ataques a cidadãos árabes e confrontos com a polícia já deixaram centenas de feridos ao longo de três semanas de manifestações",
-    "link": "https://www.cnnbrasil.com.br/internacional/protestos-pro-netanyahu-e-ataques-a-arabes-elevam-tensao-politica-em-israel/",
-    "time": "2026-12-31T12:04:38.000Z"
+    "h": "Clear Ambiental prevê investir R$ 700 milhões em saneamento nos próximos dois anos e mira novas concessões",
+    "d": "Em entrevista à CNN, CEO da companhia afirma que estratégia de expansão está concentrada em municípios de até 150 mil habitantes, sobretudo no Sul e no Sudeste",
+    "link": "https://www.cnnbrasil.com.br/infra/clear-ambiental-preve-investir-r-700-milhoes-em-saneamento-nos-proximos-dois-anos-e-mira-novas-concessoes/",
+    "time": "2026-12-31T19:46:41.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "CNN Brasil",
+    "h": "Cacau recua mais de 3% em Nova York",
+    "d": "Contrato para março atingiu o menor patamar em duas semanas com o avanço dos estoques monitorados pela bolsa",
+    "link": "https://www.cnnbrasil.com.br/agro/cacau-cai-mais-de-3-em-nova-york-impulsionado-pelo-dolar-alto/",
+    "time": "2026-12-31T19:45:47.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Pedidos semanais de auxílio-desemprego nos EUA têm leve alta",
+    "d": "Economistas consultados pela Reuters haviam previsto 190.000 pedidos para a última semana",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pedidos-semanais-de-auxilio-desemprego-nos-eua-tem-leve-alta-11/",
+    "time": "2026-12-31T19:43:25.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann",
+    "d": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada federal Gleisi Hoffmann (PT) revelou nesta quinta-feira (31) que retirou um tumor do intestino em uma cirurgia de emergência e passou por quatro sessões…",
+    "link": "https://g1.globo.com/saude/noticia/2026/12/31/por-que-alguns-pacientes-precisam-de-quimioterapia-mesmo-apos-retirar-o-tumor-do-intestino-como-gleisi-hoffmann.ghtml",
+    "time": "2026-12-31T19:37:09.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã",
+    "d": "Brent, que serve como referência global, acumula alta de 48% no ano, e o petróleo bruto WTI acumula aumento de 41%, após dispararem devido à guerra de EUA e Israel contra o Irã",
+    "link": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-sobe-7-enquanto-trump-avalia-retomar-ataques-ao-ira/",
+    "time": "2026-12-31T19:34:48.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Jorge Viana diz que não haverá retrocessos na política ambiental e que contará com conselhos de Marina Silva",
+    "d": "Ex-senador foi anunciado por Lula como novo ministro do Meio Ambiente; segundo presidente, ex-ministra estaria \"cansada\", fala que foi rebatida pela ambientalista",
+    "link": "https://www.cnnbrasil.com.br/politica/jorge-viana-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-contara-com-conselhos-de-marina-silva/",
+    "time": "2026-12-31T19:26:31.000Z"
+  },
+  {
+    "cat": "comercio",
+    "src": "CNN Brasil",
+    "h": "Companhias aéreas dos EUA pedem para Trump não impor tarifas de 10% sobre aeronaves da Embraer",
+    "d": "American Airlines, Delta Air Lines, United Airlines e Alaska Airlines estão entre companhias aéreas que operam aeronaves da fabricante brasileira",
+    "link": "https://www.cnnbrasil.com.br/economia/money/negocios/companhias-aereas-dos-eua-pedem-para-trump-nao-impor-tarifas-de-10-sobre-aeronaves-da-embraer/",
+    "time": "2026-12-31T19:09:32.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Gleisi anuncia que passou por uma cirurgia de emergência para retirada de tumor no intestino: “Correu tudo bem”",
+    "d": "Deputada federal afirmou que \"tumor foi retirado e não ficou nenhum vestígio\"; parlamentar decidiu tornar tudo pública a condição de saúde quando \"tivesse terminado\" as sessões de quimioterapia",
+    "link": "https://www.cnnbrasil.com.br/politica/gleisi-anuncia-que-passou-por-uma-cirurgia-de-emergencia-para-retirada-de-tumor-no-intestino-correu-tudo-bem/",
+    "time": "2026-12-31T19:05:49.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com 'conselhos' de ex-ministra",
+    "d": "Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o Ministério do Meio Ambiente no quarto mandato, o ex-senador Jorge Viana afirmou nesta quinta-feira (31) que \"não haverá retrocessos\" na política…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
+    "time": "2026-12-31T18:39:08.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'",
+    "d": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada Gleisi Hoffmann (PT-PR) revelou nesta quinta-feira (31) que passou por uma cirurgia de emergência para a retirada de um tumor no intestino e concluiu, n…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml",
+    "time": "2026-12-31T18:35:35.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Cuba releases dissident arrested shortly after US attack on Havana base",
+    "d": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears…",
+    "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+    "time": "2026-12-31T18:24:38.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Mega da Virada 2026: veja quanto renderia o prêmio de R$ 1 bilhão nos principais tipos de investimento",
+    "d": "Sorteio especial de sexta-feira (1º) será realizado às 11h; apostas podem ser feitas até 22h desta quinta-feira (31)",
+    "link": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/mega-da-virada-2026-veja-quanto-renderia-o-premio-de-r-1-bilhao-nos-principais-tipos-de-investimento/",
+    "time": "2026-12-31T18:19:54.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Porto Alegre decreta emergência após vendaval devastar cidade; festa de Réveillon foi cancelada",
+    "d": "Medida foi oficializada em edição extra do Diário Oficial após rajadas de vento destruírem estruturas na capital gaúcha",
+    "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/porto-alegre-decreta-emergencia-apos-vendaval-devastar-cidade-festa-de-reveillon-foi-cancelada/",
+    "time": "2026-12-31T18:08:58.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Com Bruno Samudio, Botafogo divulga lista de jogadores inscritos na Copinha 2027",
+    "d": "O Glorioso, em busca do título inédito, está no Grupo 13 da Copa São Paulo de Futebol Júnior, com sede em Ribeirão Preto",
+    "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/com-bruno-samudio-botafogo-divulga-lista-de-jogadores-inscritos-na-copinha-2027/",
+    "time": "2026-12-31T18:07:28.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Lula pretende indicar secretário da Secom para chefiar ANPD",
+    "d": "João Brant comanda braço de Políticas Digitais do Palácio do Planalto e esteve a frente de projetos de regulação do ambiente digital, como PL das big techs, PL dos streamings e PL da IA",
+    "link": "https://www.cnnbrasil.com.br/politica/lula-pretende-indicar-secretario-da-secom-para-chefiar-anpd/",
+    "time": "2026-12-31T18:07:14.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Governo de SP autoriza uso de climatizadores em hospitais devido a onda de calor",
+    "d": "Medida emergencial da Secretaria de Estado da Saúde busca amenizar efeitos das altas temperaturas em prontos-socorros e quartos de pacientes",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/governo-de-sp-autoriza-uso-de-climatizadores-em-hospitais-devido-a-onda-de-calor/",
+    "time": "2026-12-31T17:56:44.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+    "d": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T17:53:40.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+    "d": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T17:09:13.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+    "d": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security off…",
+    "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+    "time": "2026-12-31T17:05:15.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Como funcionam os fogos de artifício do Ano Novo",
+    "d": "Os sons, cores e formas dos fogos de artifício são criados por reações químicas cuidadosamente planejadas. Mas, apesar do nosso apego emocional, os fogos já não são os únicos a iluminar os céus na noite de Ano Novo.",
+    "link": "https://www.bbc.com/portuguese/articles/c68jj0zx41x0o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T16:48:29.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Lula completa lista de ministros de seu novo mandato; confira nomes",
+    "d": "Número de ministros no quarto mandato de Lula será recorde. Titulares das pastas e secretarias tomarão posse junto com o presidente, em 5 de janeiro.",
+    "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T16:46:19.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
+    "d": "A medida, uma das ações mais drásticas do governo Washington em relação à indústria automobilística em décadas, surge na sequência de preocupações com segurança nacional e empregos.",
+    "link": "https://www.bbc.com/portuguese/articles/cmjeewkpkdd2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T16:44:57.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "A resposta de Marina a Lula após ser preterida no Meio Ambiente: 'Concordar que estou cansada seria concordar que estou cansada de viver'",
+    "d": "Ex-ministra rebateu declaração do presidente de que estaria cansada de ocupar o cargo, agradeceu pelo apoio recebido durante o governo e deixou um alerta sobre o futuro da política ambiental brasileira.",
+    "link": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T15:49:07.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Por que gostamos tanto de resoluções de Ano Novo (e como fazer as suas passarem de janeiro)",
+    "d": "A ciência reconhece que datas como o Ano Novo dão um impulso real para fazer mudanças; mas manter a promessa depende mais do que se faz depois dela.",
+    "link": "https://www.bbc.com/portuguese/articles/c674431nxee3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T15:01:38.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Fachin diz que confiança do povo no Judiciário depende da conduta de magistrados, defende ética e regras claras de remuneração",
+    "d": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou, em uma mensagem de fim de ano, que a confiança da sociedade no Judiciário \"depende da conduta de seus integrantes\" e da \"integridade na a…",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/31/em-mensagem-de-fim-de-ano-fachin-diz-que-confianca-da-sociedade-no-judiciario-depende-da-conduta-de-juizes.ghtml",
+    "time": "2026-12-31T14:45:45.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "China accused of crackdown on unofficial Christian groups in 2026",
+    "d": "Guardian review of data from church and rights groups reveals raids and arrests across the country China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian…",
+    "link": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+    "time": "2026-12-31T14:18:30.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Decisão de Moraes dá fôlego a candidaturas de Marinho e Tereza na disputa contra Alcolumbre no Senado",
+    "d": "Logo depois que foi divulgada a decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), de manter a pena de 27 anos e três meses de prisão do ex-presidente Jair Bolsonaro, os aliados de Rogério Mar…",
+    "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/decisao-de-moraes-da-folego-a-candidaturas-de-marinho-e-tereza-na-disputa-contra-alcolumbre-no-senado.ghtml",
+    "time": "2026-12-31T13:38:29.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca",
+    "d": "A principal recomendação para evitar a ressaca é beber menos álcool. Mas, se houver exagero, uma alimentação adequada pode ajudar a reduzir os sintomas no dia seguinte.",
+    "link": "https://www.bbc.com/portuguese/articles/crx22y42ljx3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T13:29:22.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Lewandowski será convidado para presidir comissão sobre reforma do Judiciário",
+    "d": "O ministro aposentado do Supremo Tribunal Federal (STF) e ex-titular do Ministério da Justiça, Ricardo Lewandowski, será convidado para presidir uma comissão especial que vai tratar sobre a reforma do Judiciário. A id…",
+    "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/lewandowski-sera-convidado-para-presidir-comissao-sobre-reforma-do-judiciario.ghtml",
+    "time": "2026-12-31T13:16:45.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+    "d": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Cabinet papers: Nick Minchin casts dou…",
+    "link": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+    "time": "2026-12-31T13:05:51.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "d": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T12:33:17.000Z"
   },
   {
     "cat": "brasil",
@@ -24,28 +264,12 @@
     "time": "2026-12-31T12:02:18.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Camisa branca com gola encardida: como lavar sem desgastar o tecido?",
-    "d": "Do pré-tratamento à secagem, saiba como remover a sujeira acumulada na gola e nos punhos das camisas brancas, respeitando as características de cada tecido.",
-    "link": "https://www.cnnbrasil.com.br/comportamento/camisa-branca-com-gola-encardida-como-lavar-sem-desgastar-o-tecido/",
-    "time": "2026-12-31T12:00:44.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Governo prorroga desoneração da gasolina até 31 de janeiro",
-    "d": "Desconto nos tributos federais passa a ser de R$ 0,79 por litro, além da desoneração total nas alíquotas cobradas no etanol; Fazenda estima um impacto fiscal de R$ 1,78 bi com a prorrogação",
-    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro/",
-    "time": "2026-12-31T11:41:54.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Polícia faz operação contra vereadores investigados por participação na morte de prefeito de Rio Bonito (RJ)",
-    "d": "Agentes cumprem mandados de busca e apreensão em endereços ligados a dois parlamentares, incluindo gabinetes na Câmara; investigação apura possível articulação política e financeira para o assassinato de Marcos Abrahão",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/policia-faz-operacao-contra-vereadores-investigados-por-participacao-na-morte-de-prefeito-de-rio-bonito-rj/",
-    "time": "2026-12-31T11:30:55.000Z"
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+    "d": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The sn…",
+    "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+    "time": "2026-12-31T12:00:50.000Z"
   },
   {
     "cat": "brasil",
@@ -54,22 +278,6 @@
     "d": "Reprodução/TV Mirante O Ministério da Fazenda informou nesta quinta-feira (31) que o governo decidiu manter a desoneração sobre o etanol e sobre a gasolina até o fim de janeiro. Entretanto, o subsídio para a gasolina…",
     "link": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
     "time": "2026-12-31T11:27:39.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-    "d": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T11:25:36.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-    "d": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
-    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T11:19:18.000Z"
   },
   {
     "cat": "internacional",
@@ -88,17 +296,17 @@
     "time": "2026-12-31T11:00:49.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Alegação de Trump de que Cuba financiou protestos nos EUA tem poucas evidências",
-    "d": "Governo americano acusa regime comunista de financiar grupos de esquerda nos Estados Unidos mas FBI nega investigações sobre o caso",
-    "link": "https://www.cnnbrasil.com.br/internacional/alegacao-de-trump-de-que-cuba-financiou-protestos-nos-eua-tem-poucas-evidencias/",
-    "time": "2026-12-31T10:55:42.000Z"
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "US housing market is in a slump – and next year might not be much better",
+    "d": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act? It’s been a rough year for the housing market. Next year isn’t expected to be much better. The…",
+    "link": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+    "time": "2026-12-31T11:00:48.000Z"
   },
   {
     "cat": "brasil",
     "src": "BBC News Brasil",
-    "h": "Como escolhas de Lula para ministérios posicionam peças para sua sucessão",
+    "h": "Com Camilo e Fonteles, mas sem Haddad e Marina: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
     "d": "Além de organizar a casa para seu novo — e último — governo, Lula também pode estar colocando à prova alguns nomes de olho em sua sucessão, ainda que pareça cedo para falar em 2030.",
     "link": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-31T10:55:14.000Z"
@@ -113,14 +321,6 @@
   },
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Veja momento em que palco da festa de Réveillon cai em Porto Alegre, no RS; festa foi cancelada",
-    "d": "Evento do Ano Novo no Parque Harmonia foi transferido para domingo (3) por falta de segurança após temporal danificar estrutura do palco",
-    "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/veja-momento-em-que-palco-da-festa-de-reveillon-cai-em-porto-alegre-no-rs-festa-foi-cancelada/",
-    "time": "2026-12-31T10:48:34.000Z"
-  },
-  {
-    "cat": "brasil",
     "src": "BBC News Brasil",
     "h": "Fim do mundo? Por que alguns especialistas estão preocupados — e outros não",
     "d": "2026 foi marcado por previsões apocalípticas sobre o fim do mundo. Mas por quê?E quais são as ameaças reais?",
@@ -128,10 +328,10 @@
     "time": "2026-12-31T10:31:49.000Z"
   },
   {
-    "cat": "internacional",
+    "cat": "economia",
     "src": "The Guardian",
     "h": "Trump signs bill banning Chinese car sales in US until at least 2042",
-    "d": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as…",
+    "d": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the Ameri…",
     "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
     "time": "2026-12-31T10:27:05.000Z"
   },
@@ -152,68 +352,12 @@
     "time": "2026-12-31T10:19:44.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Irã diz estar pronto para voltar à guerra enquanto Trump avalia retomar ataques",
-    "d": "Declaração acontece após autoridades informarem que o presidente dos Estados Unidos, Donald Trump, estaria avaliando retomar ofensivas contra o país",
-    "link": "https://www.cnnbrasil.com.br/internacional/ira-reage-trump-guerra/",
-    "time": "2026-12-31T10:14:23.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
     "d": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
     "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-31T10:11:44.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Kiribati é o primeiro país a celebrar chegada de 2027",
-    "d": "Nação insular da Oceania deu as boas-vindas ao Ano Novo às 7h, no horário de Brasília; celebrações pelo mundo se estendem por 26 horas",
-    "link": "https://www.cnnbrasil.com.br/internacional/kiribati-e-o-primeiro-pais-a-celebrar-chegada-de-2027/",
-    "time": "2026-12-31T10:00:28.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Samwel Mailu, do Quênia, vence prova masculina da São Silvestre 2026",
-    "d": "Fundista confirmou favoritismo na 101ª edição da maior corrida de rua da América Latina",
-    "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/samwel-mailu-do-quenia-vence-prova-masculina-da-sao-silvestre-2026/",
-    "time": "2026-12-31T09:57:37.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Sheila Chepkirui, do Quênia, vence prova feminina da São Silvestre 2026",
-    "d": "Fundista confirmou favoritismo na 101ª edição da maior corrida de rua da América Latina",
-    "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/sheila-chepkirui-do-quenia-vence-prova-feminina-da-sao-silvestre-2026/",
-    "time": "2026-12-31T09:54:19.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "A química que fornece as cores dos fogos de artifício do Ano Novo",
-    "d": "Os sons, cores e formas dos fogos de artifício são criados por reações químicas cuidadosamente planejadas. Mas, apesar do nosso apego emocional, os fogos já não são os únicos a iluminar os céus na noite de Ano Novo.",
-    "link": "https://www.bbc.com/portuguese/articles/c68jj0zx41x0o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T09:40:29.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Preço do minério de ferro brasileiro cai 37% em 2026, pressionado pela alta do frete e demanda chinesa mais fraca",
-    "d": "Custo do transporte marítimo entre Brasil e China subiu 58% no ano e afetou principalmente as mineradoras de menor porte, segundo levantamento da Shanghai Metals Market",
-    "link": "https://www.cnnbrasil.com.br/infra/preco-do-minerio-de-ferro-brasileiro-cai-37-em-2026-pressionado-pela-alta-do-frete-e-demanda-chinesa-mais-fraca/",
-    "time": "2026-12-31T09:00:59.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "António Guterres deixa comando da ONU após dez anos no cargo",
-    "d": "Alta funcionária Catherine Pollard assume a chefia de forma interina por dois meses após impasse no Conselho de Segurança",
-    "link": "https://www.cnnbrasil.com.br/internacional/antonio-guterres-encerra-mandato-de-secretario-geral-da-onu-apos-dez-anos-no-cargo/",
-    "time": "2026-12-31T09:00:22.000Z"
   },
   {
     "cat": "internacional",
@@ -274,14 +418,6 @@
   {
     "cat": "internacional",
     "src": "The Guardian",
-    "h": "Chinese engines are powering new wave of Russian drones, experts say",
-    "d": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from…",
-    "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-    "time": "2026-12-31T05:00:43.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
     "h": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
     "d": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged suppo…",
     "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
@@ -337,14 +473,6 @@
   },
   {
     "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Lula completa lista de ministros de seu novo mandato; confira nomes",
-    "d": "Número de ministros no quarto mandato de Lula será recorde. Titulares das pastas e secretarias tomarão posse junto com o presidente, em 5 de janeiro.",
-    "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T02:34:33.000Z"
-  },
-  {
-    "cat": "brasil",
     "src": "G1",
     "h": "Marina rebate Lula após ficar fora do novo governo: 'Concordar que estou cansada seria concordar que cansei de viver'",
     "d": "Marina Silva rebate Lula após ficar fora de ministério A ex-ministra do Meio Ambiente Marina Silva rebateu, nesta quarta-feira (30), uma declaração do presidente Luiz Inácio Lula da Silva (PT) de que ela estaria cansa…",
@@ -362,7 +490,7 @@
   {
     "cat": "brasil",
     "src": "BBC News Brasil",
-    "h": "O que sabe da morte de Diógenes, goleiro do Santos, em acidente de lancha que deixou outras 3 vítimas",
+    "h": "O que se sabe da morte de Diógenes, goleiro do Santos, em acidente de lancha que deixou outras 3 vítimas",
     "d": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses; sua mãe, Vilma Maria Silva; e a babá da criança, Kátia Regina Nunes.",
     "link": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-31T01:10:16.000Z"
@@ -392,14 +520,6 @@
     "time": "2026-12-30T23:51:17.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula",
-    "d": "Da esquerda para a direita, André Janones, Lula e Janja da Silva Reprodução Internet A primeira-dama Janja da Silva anunciou nesta quarta-feira (30), em uma transmissão na internet ao lado do presidente Luiz Inácio Lu…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/30/janja-diz-que-170-delegacoes-estrangeiras-confirmaram-presenca-na-posse-de-lula.ghtml",
-    "time": "2026-12-30T22:54:55.000Z"
-  },
-  {
     "cat": "internacional",
     "src": "The Guardian",
     "h": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
@@ -409,51 +529,11 @@
   },
   {
     "cat": "brasil",
-    "src": "G1",
-    "h": "'É impressionante a capacidade de inventar história que os Estados Unidos têm', diz Lula",
-    "d": "O presidente brasileiro Luiz Inácio Lula da Silva discursa em coletiva de imprensa após a Cúpula de Líderes do G20 em Doral, no hotel Ritz-Carlton Coconut Grove em Miami, Flórida, EUA, em 15 de dezembro de 2026 REUTER…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/30/e-impressionante-a-capacidade-de-inventar-historia-que-os-estados-unidos-tem-diz-lula.ghtml",
-    "time": "2026-12-30T22:24:24.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Lula anuncia que Marcelo Freixo será o próximo ministro dos Direitos Humanos",
-    "d": "Marcelo Freixo durante lançamento de divulgação da \"Marca Brasil\" no aeroporto de Viracopos, em Campinas João Alvarenga / g1 O deputado federal Marcelo Freixo (PT) será o ministro dos Direitos Humanos no 4º mandato do…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-que-marcelo-freixo-sera-o-proximo-ministro-dos-direitos-humanos.ghtml",
-    "time": "2026-12-30T22:10:56.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Governo anuncia que Bruno Moretti permanece ministro do Planejamento no próximo mandato",
-    "d": "O ministro do Planejamento, Bruno Moretti, participa de coletiva sobre o novo ajuste fiscal. Washington Costa/MF O presidente Luiz Inácio Lula da Silva anunciou, nesta quarta-feira (30), que o atual ministro do Planej…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/30/governo-anuncia-que-bruno-moretti-permanece-ministro-do-planejamento-no-proximo-mandato.ghtml",
-    "time": "2026-12-30T22:09:23.000Z"
-  },
-  {
-    "cat": "brasil",
     "src": "BBC News Brasil",
-    "h": "Os argumentos de Moraes para negar redução da pena de Bolsonaro sob nova lei da dosimetria",
+    "h": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
     "d": "Ministro do STF baseia decisão na alegação de que Bolsonaro teria sido líder de organização criminosa. Defesa do ex-presidente afirmou que pretende recorrer, e caso pode ser julgado pela Primeira Turma do STF.",
     "link": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-30T22:07:56.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 17 futuros ministros; veja lista",
-    "d": "O presidente Luiz Inácio Lula da Silva (PT), anunciou nesta quarta-feira (30) mais 21 ministros do futuro governo. Entre eles, estão o governador reeleito do Piauí, Rafael Fonteles (PT), que vai comandar o Ministério…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-rafael-fonteles-jorge-viana-freixo-e-mais-16-futuros-ministros-veja-lista.ghtml",
-    "time": "2026-12-30T22:04:53.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Lula escolhe Jorge Viana como futuro ministro do Meio Ambiente; saiba quem é",
-    "d": "O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quarta-feira (30) que Jorge Viana será o futuro ministro do Meio Ambiente no próximo mandato, que se inicia no dia 5 de janeiro de 2027. A escolha acontece em…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-escolhe-jorge-viana-como-futuro-ministro-do-meio-ambiente-saiba-quem-e.ghtml",
-    "time": "2026-12-30T22:04:35.000Z"
   },
   {
     "cat": "economia",
@@ -472,14 +552,6 @@
     "time": "2026-12-30T19:58:33.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-    "d": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows n…",
-    "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-    "time": "2026-12-30T19:50:05.000Z"
-  },
-  {
     "cat": "economia",
     "src": "G1",
     "h": "Da ordenha ao queijo: veja os cuidados para produzir leite de qualidade",
@@ -488,36 +560,12 @@
     "time": "2026-12-30T19:34:22.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Como Marco Rubio, filho de imigrantes cubanos, influi na política 'linha dura' de Trump para a América Latina",
-    "d": "Filho de imigrantes cubanos, Marco Rubio já foi um dos principais críticos de Trump. Agora, como secretário de Estado, ele tem a missão de negociar com Cuba.",
-    "link": "https://www.bbc.com/portuguese/articles/c8933krld9rgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T18:08:30.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-    "d": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-    "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T18:02:06.000Z"
-  },
-  {
     "cat": "economia",
     "src": "The Guardian",
     "h": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
     "d": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customer…",
     "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
     "time": "2026-12-30T17:57:32.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-    "d": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T16:27:31.000Z"
   },
   {
     "cat": "economia",
@@ -534,14 +582,6 @@
     "d": "As entry-level jobs become harder to find, young people are using their online followings to attract clients and bypass the traditional career path When Anushka Tyagi, 21, took a gap year after high school, she never…",
     "link": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
     "time": "2026-12-30T11:00:18.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "BBC News Brasil",
-    "h": "O conglomerado secreto que domina a economia de Cuba",
-    "d": "Integrada às Forças Armadas, holding Gaesa gerencia cerca de 40% do PIB e constrói luxuosos hotéis, em contraste com extrema escassez e apagões. Mas para onde vão os lucros da empresa?",
-    "link": "https://www.bbc.com/portuguese/articles/cmn889x61ldqo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T10:51:29.000Z"
   },
   {
     "cat": "economia",
@@ -598,13 +638,5 @@
     "d": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Cong…",
     "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
     "time": "2026-12-27T16:48:23.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "AI is everywhere. Why aren’t more businesses embracing it?  | Eduardo Porter",
-    "d": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at brea…",
-    "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-    "time": "2026-12-26T13:00:23.000Z"
   }
 ]
