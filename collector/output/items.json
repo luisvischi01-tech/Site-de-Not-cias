@@ -1,27 +1,307 @@
 [
   {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "'Concordar que estou cansada seria concordar que estou cansada de viver', diz Marina após ser preterida por Lula",
+    "d": "Ex-ministra rebateu declaração do presidente de que estaria cansada de ocupar o cargo, agradeceu pelo apoio recebido durante o governo e deixou um alerta sobre o futuro da política ambiental brasileira.",
+    "link": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T12:04:48.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Protestos pró-Netanyahu e ataques a árabes elevam tensão política em Israel",
+    "d": "Ataques a cidadãos árabes e confrontos com a polícia já deixaram centenas de feridos ao longo de três semanas de manifestações",
+    "link": "https://www.cnnbrasil.com.br/internacional/protestos-pro-netanyahu-e-ataques-a-arabes-elevam-tensao-politica-em-israel/",
+    "time": "2026-12-31T12:04:38.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
+    "d": "Especialista afirma que Trump não conseguiu rachar a elite cubana e o ataque desta segunda não deve mudar esse cenário. Poder no país é constituído por aliança institucional entre o Partido Comunista, a cúpula militar…",
+    "link": "https://www.bbc.com/portuguese/articles/cmy44l7llv49o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T12:02:18.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Camisa branca com gola encardida: como lavar sem desgastar o tecido?",
+    "d": "Do pré-tratamento à secagem, saiba como remover a sujeira acumulada na gola e nos punhos das camisas brancas, respeitando as características de cada tecido.",
+    "link": "https://www.cnnbrasil.com.br/comportamento/camisa-branca-com-gola-encardida-como-lavar-sem-desgastar-o-tecido/",
+    "time": "2026-12-31T12:00:44.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Governo prorroga desoneração da gasolina até 31 de janeiro",
+    "d": "Desconto nos tributos federais passa a ser de R$ 0,79 por litro, além da desoneração total nas alíquotas cobradas no etanol; Fazenda estima um impacto fiscal de R$ 1,78 bi com a prorrogação",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro/",
+    "time": "2026-12-31T11:41:54.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Polícia faz operação contra vereadores investigados por participação na morte de prefeito de Rio Bonito (RJ)",
+    "d": "Agentes cumprem mandados de busca e apreensão em endereços ligados a dois parlamentares, incluindo gabinetes na Câmara; investigação apura possível articulação política e financeira para o assassinato de Marcos Abrahão",
+    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/policia-faz-operacao-contra-vereadores-investigados-por-participacao-na-morte-de-prefeito-de-rio-bonito-rj/",
+    "time": "2026-12-31T11:30:55.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10  por litro",
+    "d": "Reprodução/TV Mirante O Ministério da Fazenda informou nesta quinta-feira (31) que o governo decidiu manter a desoneração sobre o etanol e sobre a gasolina até o fim de janeiro. Entretanto, o subsídio para a gasolina…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
+    "time": "2026-12-31T11:27:39.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+    "d": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T11:25:36.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+    "d": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T11:19:18.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+    "d": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+    "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T11:08:35.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+    "d": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doub…",
+    "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+    "time": "2026-12-31T11:00:49.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Alegação de Trump de que Cuba financiou protestos nos EUA tem poucas evidências",
+    "d": "Governo americano acusa regime comunista de financiar grupos de esquerda nos Estados Unidos mas FBI nega investigações sobre o caso",
+    "link": "https://www.cnnbrasil.com.br/internacional/alegacao-de-trump-de-que-cuba-financiou-protestos-nos-eua-tem-poucas-evidencias/",
+    "time": "2026-12-31T10:55:42.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Como escolhas de Lula para ministérios posicionam peças para sua sucessão",
+    "d": "Além de organizar a casa para seu novo — e último — governo, Lula também pode estar colocando à prova alguns nomes de olho em sua sucessão, ainda que pareça cedo para falar em 2030.",
+    "link": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T10:55:14.000Z"
+  },
+  {
     "cat": "internacional",
     "src": "BBC News",
     "h": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
     "d": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
     "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T04:03:45.000Z"
+    "time": "2026-12-31T10:52:37.000Z"
   },
   {
     "cat": "brasil",
     "src": "CNN Brasil",
-    "h": "Trump avalia novos ataques ao Irã, dizem fontes",
-    "d": "Presidente americano convocou reunião com altos membros do gabinete na quarta-feira (30); encontro acontece dois dias após a ofensiva contra Cuba",
-    "link": "https://www.cnnbrasil.com.br/internacional/trump-avalia-novos-ataques-ao-ira/",
-    "time": "2026-12-31T03:29:27.000Z"
+    "h": "Veja momento em que palco da festa de Réveillon cai em Porto Alegre, no RS; festa foi cancelada",
+    "d": "Evento do Ano Novo no Parque Harmonia foi transferido para domingo (3) por falta de segurança após temporal danificar estrutura do palco",
+    "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/veja-momento-em-que-palco-da-festa-de-reveillon-cai-em-porto-alegre-no-rs-festa-foi-cancelada/",
+    "time": "2026-12-31T10:48:34.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "Fim do mundo? Por que alguns especialistas estão preocupados — e outros não",
+    "d": "2026 foi marcado por previsões apocalípticas sobre o fim do mundo. Mas por quê?E quais são as ameaças reais?",
+    "link": "https://www.bbc.com/portuguese/articles/crgqq9xz2zpeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T10:31:49.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Trump signs bill banning Chinese car sales in US until at least 2042",
+    "d": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as…",
+    "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+    "time": "2026-12-31T10:27:05.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+    "d": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T10:26:02.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "G1",
+    "h": "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
+    "d": "drazen_zigic/Freepik Contestado por empresários no Brasil, o chamado \"split payment\", em criação para viabilizar o recolhimento de tributos sobre o consumo em tempo real para o governo, estados e municípios nas operaç…",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
+    "time": "2026-12-31T10:19:44.000Z"
   },
   {
     "cat": "brasil",
     "src": "CNN Brasil",
-    "h": "Mega da Virada 2026: sorteio de sexta-feira (1º) promete prêmio de R$ 1 bilhão",
-    "d": "Sorteio será realizado no Espaço da Sorte, localizado na Avenida Paulista, em São Paulo, às 11h do primeiro dia de 2027; apostas regulares podem ser registradas até 22h desta quinta (31)",
-    "link": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026/",
-    "time": "2026-12-31T03:01:47.000Z"
+    "h": "Irã diz estar pronto para voltar à guerra enquanto Trump avalia retomar ataques",
+    "d": "Declaração acontece após autoridades informarem que o presidente dos Estados Unidos, Donald Trump, estaria avaliando retomar ofensivas contra o país",
+    "link": "https://www.cnnbrasil.com.br/internacional/ira-reage-trump-guerra/",
+    "time": "2026-12-31T10:14:23.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+    "d": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+    "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T10:11:44.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Kiribati é o primeiro país a celebrar chegada de 2027",
+    "d": "Nação insular da Oceania deu as boas-vindas ao Ano Novo às 7h, no horário de Brasília; celebrações pelo mundo se estendem por 26 horas",
+    "link": "https://www.cnnbrasil.com.br/internacional/kiribati-e-o-primeiro-pais-a-celebrar-chegada-de-2027/",
+    "time": "2026-12-31T10:00:28.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Samwel Mailu, do Quênia, vence prova masculina da São Silvestre 2026",
+    "d": "Fundista confirmou favoritismo na 101ª edição da maior corrida de rua da América Latina",
+    "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/samwel-mailu-do-quenia-vence-prova-masculina-da-sao-silvestre-2026/",
+    "time": "2026-12-31T09:57:37.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Sheila Chepkirui, do Quênia, vence prova feminina da São Silvestre 2026",
+    "d": "Fundista confirmou favoritismo na 101ª edição da maior corrida de rua da América Latina",
+    "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/sheila-chepkirui-do-quenia-vence-prova-feminina-da-sao-silvestre-2026/",
+    "time": "2026-12-31T09:54:19.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "BBC News Brasil",
+    "h": "A química que fornece as cores dos fogos de artifício do Ano Novo",
+    "d": "Os sons, cores e formas dos fogos de artifício são criados por reações químicas cuidadosamente planejadas. Mas, apesar do nosso apego emocional, os fogos já não são os únicos a iluminar os céus na noite de Ano Novo.",
+    "link": "https://www.bbc.com/portuguese/articles/c68jj0zx41x0o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T09:40:29.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "Preço do minério de ferro brasileiro cai 37% em 2026, pressionado pela alta do frete e demanda chinesa mais fraca",
+    "d": "Custo do transporte marítimo entre Brasil e China subiu 58% no ano e afetou principalmente as mineradoras de menor porte, segundo levantamento da Shanghai Metals Market",
+    "link": "https://www.cnnbrasil.com.br/infra/preco-do-minerio-de-ferro-brasileiro-cai-37-em-2026-pressionado-pela-alta-do-frete-e-demanda-chinesa-mais-fraca/",
+    "time": "2026-12-31T09:00:59.000Z"
+  },
+  {
+    "cat": "brasil",
+    "src": "CNN Brasil",
+    "h": "António Guterres deixa comando da ONU após dez anos no cargo",
+    "d": "Alta funcionária Catherine Pollard assume a chefia de forma interina por dois meses após impasse no Conselho de Segurança",
+    "link": "https://www.cnnbrasil.com.br/internacional/antonio-guterres-encerra-mandato-de-secretario-geral-da-onu-apos-dez-anos-no-cargo/",
+    "time": "2026-12-31T09:00:22.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "d": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T08:35:33.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+    "d": "Perdão de dívidas, aumento do teto e mais funcionários no MEI: veja novas regras A contribuição mensal do microempreendedor individual (MEI) será reajustada a partir de janeiro de 2027, acompanhando o aumento do salár…",
+    "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+    "time": "2026-12-31T08:00:00.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "De novas picapes a SUVs híbridos: veja mais de 30 carros confirmados para o Brasil em 2027",
+    "d": "Chevrolet Joy EV chega às lojas em 2027 para encarar o BYD Dolphin. Reprodução A lista de lançamentos de 2027 vai de hatches compactos a picapes e SUVs. Algumas marcas já apresentaram as novidades, mas só começam a en…",
+    "link": "https://g1.globo.com/carros/noticia/2026/12/31/veja-mais-de-30-carros-confirmados-para-o-brasil-em-2027.ghtml",
+    "time": "2026-12-31T08:00:00.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Trump signs legislation to ban Chinese cars from US market",
+    "d": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T07:20:23.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "BBC News",
+    "h": "Former Liberia vice-president ordered back to prison over drug charges",
+    "d": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+    "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T06:48:52.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "After 30 years, is the ANC’s domination of South African politics fading?",
+    "d": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once migh…",
+    "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+    "time": "2026-12-31T06:00:44.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042",
+    "d": "Toyota nacionaliza montagem de baterias de híbrido no Brasil com criação de centro técnico em Sorocaba (SP) Marcel Scinocca/g1 O presidente Donald Trump sancionou, nesta quarta-feira, uma lei que proíbe carros chinese…",
+    "link": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml",
+    "time": "2026-12-31T05:42:25.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Chinese engines are powering new wave of Russian drones, experts say",
+    "d": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from…",
+    "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+    "time": "2026-12-31T05:00:43.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+    "d": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged suppo…",
+    "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+    "time": "2026-12-31T05:00:42.000Z"
+  },
+  {
+    "cat": "economia",
+    "src": "G1",
+    "h": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+    "d": "g1 no É de Casa: Veja como proteger seus dados em caso de roubo ou perda de celular 🍾 Vai curtir o Réveillon em algum show ou festa? Em meio à diversão, também surge a preocupação com a segurança dos pertences, espec…",
+    "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/31/reveillon-na-praia-veja-como-proteger-seu-celular-durante-os-shows-da-virada.ghtml",
+    "time": "2026-12-31T05:00:01.000Z"
+  },
+  {
+    "cat": "internacional",
+    "src": "The Guardian",
+    "h": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+    "d": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the emp…",
+    "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+    "time": "2026-12-31T04:49:39.000Z"
   },
   {
     "cat": "economia",
@@ -74,82 +354,18 @@
   {
     "cat": "internacional",
     "src": "BBC News",
-    "h": "California's Rose Parade postponed for first time ever over relentless storm",
-    "d": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T02:19:56.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Temporais deixam dois mortos no Rio Grande do Sul; Porto Alegre cancela festa de Réveillon",
-    "d": "Festa de Ano Novo foi remarcada para domingo (3); rajadas de vento na capital superaram 107 km/h na região do Aeroporto Internacional Salgado Filho",
-    "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/rio-grande-do-sul-registra-duas-mortes-durante-temporais-porto-alegre-cancela-festa-de-reveillon/",
-    "time": "2026-12-31T02:11:17.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Marina Silva deseja sorte a Jorge Viana no Ministério do Meio Ambiente e discorda de fala de Lula sobre estar cansada",
-    "d": "\"Concordar com a ideia de que estou cansada de me dedicar a uma causa pela qual lutei e luto a minha vida inteira equivaleria a concordar com a ideia de que cansei de viver\", escreveu a ex-ministra",
-    "link": "https://www.cnnbrasil.com.br/politica/marina-silva-deseja-sorte-a-jorge-viana-no-ministerio-do-meio-ambiente-e-discorda-de-fala-de-lula-sobre-estar-cansada/",
-    "time": "2026-12-31T01:58:34.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    "h": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
     "d": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-31T01:52:39.000Z"
   },
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Jovem que deixou amigo em montanha é resgatada no mesmo local quase um ano depois; dupla que a conheceu na trilha não a abandonou",
-    "d": "Thayane Smith está grávida de cinco meses e desceu parte da trilha, no mesmo lugar do ano passado, com apoio de dez bombeiros; amigo ficou quatro dias desaparecido em janeiro",
-    "link": "https://www.cnnbrasil.com.br/nacional/sul/pr/jovem-que-deixou-amigo-no-pico-parana-precisa-de-resgate-quase-um-ano-depois-dupla-que-conheceu-na-trilha-nao-a-deixou-para-tras/",
-    "time": "2026-12-31T01:38:53.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Lancha pega fogo em São Sebastião, no litoral norte de SP",
-    "d": "Cinco ocupantes precisaram pular na água para escapar das chamas e nadar até a faixa de areia; ninguém ficou ferido",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/lancha-pega-fogo-em-sao-sebastiao-no-litoral-norte-de-sp/",
-    "time": "2026-12-31T01:16:54.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Bishop says more than 30 Christians beheaded in Mozambique",
-    "d": "The latest attacks have drawn condemnation from countries around the world.",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T01:16:09.000Z"
-  },
-  {
-    "cat": "brasil",
     "src": "BBC News Brasil",
-    "h": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
+    "h": "O que sabe da morte de Diógenes, goleiro do Santos, em acidente de lancha que deixou outras 3 vítimas",
     "d": "Além do jogador, o acidente também matou seu filho, Miguel, de 11 meses; sua mãe, Vilma Maria Silva; e a babá da criança, Kátia Regina Nunes.",
     "link": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-31T01:10:16.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Trump se reúne com autoridades para discutir próximos passos em relação ao Irã",
-    "d": "Encontro de alto nível inclui o secretário de Defesa, Pete Hegseth, e o presidente do Estado-Maior Conjunto, Dan Caine",
-    "link": "https://www.cnnbrasil.com.br/internacional/trump-se-reune-com-autoridades-para-discutir-proximos-passos-em-relacao-ao-ira/",
-    "time": "2026-12-31T00:28:32.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Lula oficializa ministérios ligados à agropecuária com nomes ligados ao setor produtivo e aliados",
-    "d": "Domingos Neto e Murilo Galdino assumirão Agricultura e Pesca, respectivamente, enquanto Fernanda Machiaveli permanecerá no Desenvolvimento Agrário",
-    "link": "https://www.cnnbrasil.com.br/agro/lula-oficializa-ministerios-ligados-a-agropecuaria-com-nomes-ligados-ao-setor-produtivo-e-aliados/",
-    "time": "2026-12-31T00:27:10.000Z"
   },
   {
     "cat": "economia",
@@ -161,59 +377,11 @@
   },
   {
     "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Diplomata cubano nega conversas entre Havana e Washington neste momento",
-    "d": "Fala acontece após o presidente dos Estados Unidos, Donald Trump, afirmar que o secretário de Estado, Marco Rubio, está “tendo conversas muito boas” com autoridades cubanas",
-    "link": "https://www.cnnbrasil.com.br/internacional/diplomata-cubano-nega-conversas-entre-havana-e-washington-neste-momento/",
-    "time": "2026-12-31T00:16:58.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Incêndio atinge comunidade na Vila Prudente em São Paulo",
-    "d": "Corpo de Bombeiros controlou as chamas na Favela Morro do Péu e confirmou que não houve vítimas no local; perícia analisa causas do incêndio",
-    "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/incendio-atinge-comunidade-na-vila-prudente-em-sao-paulo/",
-    "time": "2026-12-31T00:11:54.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Petrobras prorroga até março limite de crédito à Braskem",
-    "d": "Aditivo contratual estende prazo até março de 2027 e permite compra de matérias-primas em maior volume",
-    "link": "https://www.cnnbrasil.com.br/infra/petrobras-prorroga-ate-marco-limite-de-credito-a-braskem/",
-    "time": "2026-12-31T00:04:46.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "CNN Brasil",
-    "h": "Temporais e onda de calor afetam aviação brasileira; saiba o que fazer em caso de voo cancelado",
-    "d": "Passageiros devem manter dados de contato atualizados, consultar o status do voo e utilizar os canais digitais para gerenciar as reservas e possíveis remarcações; Anac orienta que a empresa deve oferecer alimentação a…",
-    "link": "https://www.cnnbrasil.com.br/nacional/brasil/temporais-ventanias-e-onda-de-calor-afeta-aviacao-brasileira-saiba-o-que-fazer-em-caso-de-voo-cancelado/",
-    "time": "2026-12-31T00:03:43.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-    "d": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unfair dismissal from F…",
-    "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
-    "time": "2026-12-31T00:01:34.000Z"
-  },
-  {
-    "cat": "brasil",
     "src": "G1",
     "h": "Lula reduz em 18% a presença de mulheres no ministério de seu novo mandato",
     "d": "Presidente da República, Luiz Inácio Lula da Silva Ricardo Stuckert / PR O novo governo do presidente Luiz Inácio Lula da Silva (PT) terá menos mulheres no comando de ministérios do que em 2023, quando começou o terce…",
     "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-reduz-em-18percent-a-presenca-de-mulheres-no-novo-mandato.ghtml",
     "time": "2026-12-30T23:58:58.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Com Camilo e Fonteles, mas sem Haddad: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
-    "d": "Além de organizar a casa para seu novo — e último — governo, Lula também pode estar colocando à prova alguns nomes de olho em sua sucessão, ainda que pareça cedo para falar em 2030.",
-    "link": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T23:53:04.000Z"
   },
   {
     "cat": "brasil",
@@ -266,7 +434,7 @@
   {
     "cat": "brasil",
     "src": "BBC News Brasil",
-    "h": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
+    "h": "Os argumentos de Moraes para negar redução da pena de Bolsonaro sob nova lei da dosimetria",
     "d": "Ministro do STF baseia decisão na alegação de que Bolsonaro teria sido líder de organização criminosa. Defesa do ex-presidente afirmou que pretende recorrer, e caso pode ser julgado pela Primeira Turma do STF.",
     "link": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-30T22:07:56.000Z"
@@ -288,36 +456,12 @@
     "time": "2026-12-30T22:04:35.000Z"
   },
   {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Lula anuncia deputado Paulo Pimenta como futuro ministro da Previdência Social",
-    "d": "O presidente Luiz Inácio Lula da Silva (PT) anunciou o deputado federal Paulo Pimenta (PT-RS) como o futuro ministro da Previdência Social. O parlamentar vai substituir na função o atual titular da pasta, Wolney Queir…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-deputado-paulo-pimenta-como-futuro-ministro-da-previdencia-social.ghtml",
-    "time": "2026-12-30T22:03:58.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "G1",
-    "h": "Lula anuncia João Campos como futuro ministro da Ciência e Tecnologia",
-    "d": "Presidente Lula e João Campos, prefeito de Recife Reprodução/Redes Sociais O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quarta-feira (30) o presidente do Partido Socialista Brasileiro (PSB) João Campos,…",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-como-futuro-ministro-da-ciencia-e-tecnologia.ghtml",
-    "time": "2026-12-30T22:03:34.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-    "d": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T21:03:27.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "'Como seguir em frente depois de perder a vida que amávamos?': o recomeço de dublê após grave acidente nas filmagens de 'Resident Evil'",
-    "d": "Olivia Jackson conta como aceitou as lesões que mudaram sua vida em um acidente durante suas filmagens como dublê.",
-    "link": "https://www.bbc.com/portuguese/articles/ckq667rmlz91o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T20:21:32.000Z"
+    "cat": "economia",
+    "src": "The Guardian",
+    "h": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+    "d": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for fu…",
+    "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+    "time": "2026-12-30T21:20:02.000Z"
   },
   {
     "cat": "internacional",
@@ -344,44 +488,12 @@
     "time": "2026-12-30T19:34:22.000Z"
   },
   {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-    "d": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the emp…",
-    "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-    "time": "2026-12-30T19:22:49.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-    "d": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T18:49:24.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar",
-    "d": "David Parkes, juntamente com sua esposa e filho, estão proibidos por tempo indeterminado de manter animais.",
-    "link": "https://www.bbc.com/portuguese/articles/c50mm9n2z1lko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T18:16:26.000Z"
-  },
-  {
     "cat": "brasil",
     "src": "BBC News Brasil",
     "h": "Como Marco Rubio, filho de imigrantes cubanos, influi na política 'linha dura' de Trump para a América Latina",
     "d": "Filho de imigrantes cubanos, Marco Rubio já foi um dos principais críticos de Trump. Agora, como secretário de Estado, ele tem a missão de negociar com Cuba.",
     "link": "https://www.bbc.com/portuguese/articles/c8933krld9rgo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-30T18:08:30.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "NHS using private ambulance firms to respond to millions of 999 calls",
-    "d": "Exclusive: Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Why does the NHS use private ambulances? Overstretched NHS ambulance services are so short of crews…",
-    "link": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
-    "time": "2026-12-30T18:08:23.000Z"
   },
   {
     "cat": "internacional",
@@ -394,26 +506,10 @@
   {
     "cat": "economia",
     "src": "The Guardian",
-    "h": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
-    "d": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company Kering When the French billionaire François-Henri Pinault was looking for a new chief executive t…",
-    "link": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
-    "time": "2026-12-30T18:02:05.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
     "h": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
     "d": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customer…",
     "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
     "time": "2026-12-30T17:57:32.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-    "d": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio, his secretary of state, is having “extremely…",
-    "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
-    "time": "2026-12-30T16:48:18.000Z"
   },
   {
     "cat": "internacional",
@@ -425,139 +521,11 @@
   },
   {
     "cat": "economia",
-    "src": "The Guardian",
-    "h": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
-    "d": "The funds may be used for crisis and suicide lifelines, youth mental health programs, and youth-focused initiatives Snap agreed on Wednesday to pay up to $500m to settle a lawsuit brought by dozens of states that clai…",
-    "link": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
-    "time": "2026-12-30T16:26:17.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-    "d": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T16:12:12.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
-    "d": "Experts urge the 4 million-plus households that are on standard tariffs but do not have smart meters to take action Millions of Britons risk paying higher energy bills than they need to in the new year if they do not…",
-    "link": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
-    "time": "2026-12-30T16:02:53.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-    "d": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T15:32:19.000Z"
-  },
-  {
-    "cat": "brasil",
-    "src": "BBC News Brasil",
-    "h": "Cacique Raoni, Bonnie Tyler, Clint Eastwood, Zuenir Ventura, Warren Buffett... As mortes que marcaram 2026",
-    "d": "Nesta retrospectiva, relembramos a trajetória de algumas das personalidades que morreram em 2026, suas contribuições em diferentes áreas e o legado que deixaram",
-    "link": "https://www.bbc.com/portuguese/articles/cxm227033npqo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T15:30:23.000Z"
-  },
-  {
-    "cat": "economia",
     "src": "G1",
     "h": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma",
     "d": "O economista Bráulio Borges, do FGV Ibre, que chegou a ser anunciado na semana passada como subsecretário de Política Econômica (SPE) no quarto mandato do presidente Luiz Inácio Lula da Silva, informou que não mais as…",
     "link": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
     "time": "2026-12-30T15:20:55.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
-    "d": "A economia brasileira fechou 12,75 mil empregos formais em novembro deste ano, informou nesta quarta-feira (30) o Ministério do Trabalho e Emprego (MTE). Ao todo, segundo o governo federal, foram registradas em novemb…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
-    "time": "2026-12-30T13:37:23.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
-    "d": "Building a home now costs £76,000 more than it did in 2020. The government must work with developers, revive social housing and unpick fussy regulations Labour’s 10-year plan is intended to create hope for the future.…",
-    "link": "https://www.theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations",
-    "time": "2026-12-30T13:00:21.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
-    "d": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items Aldi’s festive takings flatlined this December in Great Britain despite making a record number of trans…",
-    "link": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
-    "time": "2026-12-30T12:53:11.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "The Guardian",
-    "h": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
-    "d": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has awarded herself £276m in pay and dividends, ta…",
-    "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
-    "time": "2026-12-30T12:18:25.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
-    "d": "Estatais acumulam rombo de R$ 11,8 bilhões O Banco Central informou nesta quarta-feira (30) que as empresas estatais federais registraram um déficit de R$ 11,8 bilhões de janeiro a novembro deste ano. 🔎O termo \"défic…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
-    "time": "2026-12-30T12:11:14.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Dia 31 de dezembro é feriado? Entenda o que diz a lei",
-    "d": "Por que algumas pessoas trabalham e outras folgam no dia 31 de dezembro Já está em clima de virada? Atenção: dia 31 de dezembro não é um feriado. A data, no entanto, é considerada ponto facultativo a partir das 14h. O…",
-    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/dia-31-de-dezembro-e-feriado-entenda-o-que-diz-a-lei.ghtml",
-    "time": "2026-12-30T12:03:26.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Dólar sobe mais de 4% em 2026 e fecha a R$ 5,72; Ibovespa também avança acima de 4% no ano",
-    "d": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novo…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
-    "time": "2026-12-30T12:00:11.000Z"
-  },
-  {
-    "cat": "comercio",
-    "src": "BBC News Brasil",
-    "h": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
-    "d": "Em 2023, o Dalai Lama reconheceu publicamente a criança como a mais recente reencarnação de Bogd, a figura mais importante do budismo tibetano na Mongólia.",
-    "link": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T11:46:01.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
-    "d": "As contas do setor público consolidado apresentaram um déficit primário de R$ 12,4 bilhões em novembro, informou o Banco Central nesta quarta-feira (30). 🔎 O déficit primário ocorre quando as receitas com tributos e…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml",
-    "time": "2026-12-30T11:37:56.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "Resident investigated after eight killed in German building collapse",
-    "d": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-    "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T11:30:30.000Z"
-  },
-  {
-    "cat": "economia",
-    "src": "G1",
-    "h": "O conglomerado secreto que domina a economia de Cuba",
-    "d": "Raúl Castro em 2016, durante seu mandato como presidente de Cuba Chesnot/Getty Images via BBC Os Estados Unidos lançaram, na madrugada de segunda-feira (28), um ataque contra o porto de Havana. O presidente americano,…",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/30/o-conglomerado-secreto-que-domina-a-economia-de-cuba.ghtml",
-    "time": "2026-12-30T11:22:06.000Z"
   },
   {
     "cat": "economia",
@@ -578,42 +546,26 @@
   {
     "cat": "economia",
     "src": "The Guardian",
-    "h": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
-    "d": "Average price of home was £270,693 in December, a drop of 0.4% from month earlier, according to Nationwide House price growth flatlined in 2026, in the weakest performance for the UK housing market since January 2024,…",
-    "link": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
-    "time": "2026-12-30T08:50:31.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "BBC News",
-    "h": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-    "d": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-    "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T08:25:19.000Z"
+    "h": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+    "d": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is probably violating the constitution by letting Wall Street firms pay $100,000 a month to recei…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+    "time": "2026-12-29T21:59:52.000Z"
   },
   {
     "cat": "economia",
     "src": "The Guardian",
-    "h": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
-    "d": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK economy in 2027 Rece…",
-    "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
-    "time": "2026-12-30T08:00:15.000Z"
+    "h": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+    "d": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack…",
+    "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "time": "2026-12-29T17:50:11.000Z"
   },
   {
-    "cat": "internacional",
+    "cat": "economia",
     "src": "The Guardian",
-    "h": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
-    "d": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an offici…",
-    "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
-    "time": "2026-12-30T05:40:44.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "China nearing completion of new military runway in disputed South China Sea",
-    "d": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts say China is on track to complete a runway in 2027 on a large island military base in the disputed South Ch…",
-    "link": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
-    "time": "2026-12-30T04:00:10.000Z"
+    "h": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+    "d": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest s…",
+    "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+    "time": "2026-12-29T11:00:50.000Z"
   },
   {
     "cat": "internacional",
@@ -648,19 +600,11 @@
     "time": "2026-12-27T16:48:23.000Z"
   },
   {
-    "cat": "internacional",
+    "cat": "economia",
     "src": "The Guardian",
-    "h": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-    "d": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian stat…",
-    "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-    "time": "2026-12-27T11:27:19.000Z"
-  },
-  {
-    "cat": "internacional",
-    "src": "The Guardian",
-    "h": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-    "d": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the…",
-    "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-    "time": "2026-12-26T07:15:27.000Z"
+    "h": "AI is everywhere. Why aren’t more businesses embracing it?  | Eduardo Porter",
+    "d": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at brea…",
+    "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+    "time": "2026-12-26T13:00:23.000Z"
   }
 ]
